@@ -1,132 +1,80 @@
-import React, { useState } from "react";
-import {
-  SafeAreaView, ScrollView, StatusBar, StyleSheet, Text,
-  TouchableOpacity, View,
-} from "react-native";
+import React, { useEffect, useMemo, useState } from "react";
+import { SafeAreaView, ScrollView, StatusBar, StyleSheet, Text, TextInput, TouchableOpacity, View, Alert } from "react-native";
+import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Ionicons } from "@expo/vector-icons";
 
-const C = {
-  bg: "#090B0F", panel: "#12161E", panel2: "#191F29", line: "#252D39",
-  text: "#F4F6F8", muted: "#8792A2", dim: "#586273",
-  lime: "#C8F169", limeSoft: "#26351B", orange: "#F2A66D",
-};
+const C={bg:"#090B0F",panel:"#12161E",panel2:"#191F29",line:"#252D39",text:"#F4F6F8",muted:"#8792A2",dim:"#586273",lime:"#C8F169",limeSoft:"#26351B"};
+type Tab="today"|"train"|"progress";
+type SetRow={id:string;reps:string;weight:string;done:boolean};
+type Exercise={id:string;name:string;muscles:string;sets:SetRow[]};
+type SavedSession={id:string;title:string;date:string;completed:number;total:number};
+const KEY="@muscle-map/workout-history-v1";
+const plans=[{id:"upper",title:"Upper body strength",meta:"CHEST · BACK · SHOULDERS",time:"55 MIN"},{id:"lower",title:"Lower body foundation",meta:"LEGS · GLUTES · CORE",time:"50 MIN"},{id:"full",title:"Full body express",meta:"FULL BODY",time:"30 MIN"}];
+const library=[{name:"Barbell bench press",muscles:"Chest · Triceps · Front delts"},{name:"Lat pulldown",muscles:"Lats · Biceps"},{name:"Seated cable row",muscles:"Mid back · Biceps"},{name:"Dumbbell shoulder press",muscles:"Shoulders · Triceps"},{name:"Goblet squat",muscles:"Quadriceps · Glutes"},{name:"Romanian deadlift",muscles:"Hamstrings · Glutes"},{name:"Plank",muscles:"Core"},{name:"Dumbbell biceps curl",muscles:"Biceps"}];
+const id=()=>Math.random().toString(36).slice(2,9);
+const exercise=(name:string,muscles:string):Exercise=>({id:id(),name,muscles,sets:[1,2,3].map(()=>({id:id(),reps:"10",weight:"",done:false}))});
+function Eyebrow({children}:{children:React.ReactNode}){return <Text style={s.eyebrow}>{children}</Text>}
+function Heading({title}:{title:string}){return <Text style={s.heading}>{title}</Text>}
+function Button({title,onPress,secondary=false,disabled=false}:{title:string;onPress:()=>void;secondary?:boolean;disabled?:boolean}){return <TouchableOpacity disabled={disabled} onPress={onPress} style={[s.button,secondary&&s.buttonSecondary,disabled&&{opacity:.4}]}><Text style={[s.buttonText,secondary&&s.buttonTextSecondary]}>{title}</Text><Ionicons name="arrow-forward" size={17} color={secondary?C.text:C.bg}/></TouchableOpacity>}
+function PlanCard({item,onPress}:{item:typeof plans[number];onPress:()=>void}){return <TouchableOpacity onPress={onPress} style={s.plan}><View style={s.planIcon}><Ionicons name="barbell-outline" size={21} color={C.lime}/></View><View style={{flex:1}}><Text style={s.planTitle}>{item.title}</Text><Text style={s.planMeta}>{item.meta} · {item.time}</Text></View><Ionicons name="chevron-forward" size={18} color={C.dim}/></TouchableOpacity>}
 
-type Tab = "today" | "train" | "progress";
-
-const workouts = [
-  { title: "Upper body strength", meta: "CHEST · BACK · SHOULDERS", time: "55 MIN", level: "INTERMEDIATE", icon: "barbell-outline" as const },
-  { title: "Lower body foundation", meta: "LEGS · GLUTES · CORE", time: "50 MIN", level: "ALL LEVELS", icon: "fitness-outline" as const },
-  { title: "Full body express", meta: "FULL BODY", time: "30 MIN", level: "ALL LEVELS", icon: "flash-outline" as const },
-];
-
-function Eyebrow({ children }: { children: React.ReactNode }) {
-  return <Text style={s.eyebrow}>{children}</Text>;
+export default function App(){
+ const [tab,setTab]=useState<Tab>("today");
+ const [items,setItems]=useState<Exercise[]|null>(null);
+ const [title,setTitle]=useState("My workout");
+ const [history,setHistory]=useState<SavedSession[]>([]);
+ const [catalog,setCatalog]=useState(false);
+ const [seconds,setSeconds]=useState(60);
+ const [running,setRunning]=useState(false);
+ const [saved,setSaved]=useState(false);
+ useEffect(()=>{AsyncStorage.getItem(KEY).then(v=>{if(v){try{setHistory(JSON.parse(v) as SavedSession[])}catch{setHistory([])}}}).catch(()=>{});},[]);
+ useEffect(()=>{if(!running)return;const t=setInterval(()=>setSeconds(v=>{if(v<=1){setRunning(false);return 0}return v-1}),1000);return()=>clearInterval(t)},[running]);
+ const completed=useMemo(()=>items?.reduce((n,e)=>n+e.sets.filter(x=>x.done).length,0)??0,[items]);
+ const total=useMemo(()=>items?.reduce((n,e)=>n+e.sets.length,0)??0,[items]);
+ const start=(key:string)=>{const list=key==="lower"?[exercise("Goblet squat","Quadriceps · Glutes"),exercise("Romanian deadlift","Hamstrings · Glutes"),exercise("Plank","Core")]:key==="full"?[exercise("Goblet squat","Quadriceps · Glutes"),exercise("Dumbbell shoulder press","Shoulders · Triceps"),exercise("Lat pulldown","Lats · Biceps")]:[exercise("Barbell bench press","Chest · Triceps · Front delts"),exercise("Lat pulldown","Lats · Biceps"),exercise("Dumbbell shoulder press","Shoulders · Triceps")];setItems(list);setTitle(plans.find(x=>x.id===key)?.title??"My workout");setCatalog(false);setSaved(false);setSeconds(60);setRunning(false)};
+ const update=(eid:string,sid:string,patch:Partial<SetRow>)=>setItems(old=>old?.map(e=>e.id!==eid?e:{...e,sets:e.sets.map(x=>x.id===sid?{...x,...patch}:x)})??null);
+ const add=(name:string,muscles:string)=>{setItems(old=>[...(old??[]),exercise(name,muscles)]);setCatalog(false)};
+ const save=async()=>{if(!items?.length){Alert.alert("Add an exercise","Your workout needs at least one exercise.");return}const record={id:id(),title,date:new Date().toISOString(),completed,total};const next=[record,...history].slice(0,50);try{await AsyncStorage.setItem(KEY,JSON.stringify(next));setHistory(next);setSaved(true);Alert.alert("Workout saved","Your session has been added to training history.")}catch{Alert.alert("Could not save","Please try again.")}};
+ const home=()=> <View>
+  <View style={s.greeting}><View><Eyebrow>YOUR TRAINING SPACE</Eyebrow><Text style={s.greetTitle}>Let's get{"\n"}<Text style={s.lime}>stronger.</Text></Text></View><View style={s.avatar}><Ionicons name="person" size={21} color={C.lime}/></View></View>
+  <View style={s.hero}><Eyebrow>READY WHEN YOU ARE · TODAY</Eyebrow><Text style={s.heroTitle}>Make every{"\n"}rep count.</Text><Text style={s.heroSub}>Train with purpose. Track what matters.</Text><TouchableOpacity onPress={()=>setTab("train")} style={s.heroAction}><Text style={s.heroActionText}>FIND A WORKOUT</Text><Ionicons name="arrow-forward" color={C.bg} size={17}/></TouchableOpacity></View>
+  <Heading title="Your training"/><View style={s.stats}><View style={s.stat}><Text style={s.statValue}>{history.length}</Text><Text style={s.statLabel}>SAVED SESSIONS</Text></View><View style={s.stat}><Text style={s.statValue}>{history.reduce((n,x)=>n+x.completed,0)}</Text><Text style={s.statLabel}>SETS COMPLETED</Text></View></View>
+  <Heading title="Start moving"/>{plans.map(x=><PlanCard key={x.id} item={x} onPress={()=>start(x.id)}/>)}<Button title="Build my own workout" secondary onPress={()=>{setItems([]);setTitle("My workout");setCatalog(true);setSaved(false)}}/>
+ </View>;
+ const train=()=> <View><Eyebrow>TRAINING LIBRARY</Eyebrow><Text style={s.pageTitle}>Choose your{"\n"}<Text style={s.lime}>next challenge.</Text></Text><Text style={s.sub}>Pick a session or build your own from the exercise library.</Text><Button title="Create my workout" onPress={()=>{setItems([]);setTitle("My workout");setCatalog(true);setSaved(false)}}/><Heading title="Training plans"/>{plans.map(x=><PlanCard key={x.id} item={x} onPress={()=>start(x.id)}/>)}</View>;
+ const progress=()=> <View><Eyebrow>YOUR JOURNEY</Eyebrow><Text style={s.pageTitle}>Progress, not{"\n"}<Text style={s.lime}>perfection.</Text></Text><View style={s.progressCard}><Text style={s.statLabel}>SAVED WORKOUTS</Text><Text style={s.progressBig}>{history.length}</Text><Text style={s.sub}>Your saved sessions will appear here.</Text></View><Heading title="Recent sessions"/>{history.length===0?<Text style={s.empty}>No saved workouts yet. Your first session is waiting.</Text>:history.map(h=><View key={h.id} style={s.history}><View style={{flex:1}}><Text style={s.planTitle}>{h.title}</Text><Text style={s.planMeta}>{new Date(h.date).toLocaleDateString()} · {h.completed}/{h.total} SETS</Text></View><Ionicons name="checkmark-circle" color={C.lime} size={21}/></View>)}</View>;
+ return <SafeAreaView style={s.safe}><StatusBar barStyle="light-content" backgroundColor={C.bg}/><View style={s.top}><View style={s.brandIcon}><Ionicons name="fitness" size={20} color={C.bg}/></View><View style={{flex:1}}><Text style={s.brand}>MUSCLE MAP</Text><Text style={s.brandSub}>TRAIN SMARTER</Text></View><Text style={s.beta}>BETA 0.2</Text></View>
+ <ScrollView style={{flex:1}} contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
+ {items!==null?<View>
+  <TouchableOpacity onPress={()=>{setItems(null);setCatalog(false);setRunning(false)}} style={s.back}><Ionicons name="arrow-back" size={18} color={C.lime}/><Text style={s.backText}>BACK TO TRAINING</Text></TouchableOpacity>
+  <Eyebrow>WORKOUT BUILDER</Eyebrow><Text style={s.pageTitle}>{title}</Text><Text style={s.sub}>Log your sets, adjust your load and rest between efforts.</Text>
+  <View style={s.summary}><View><Text style={s.summaryNumber}>{completed}/{total}</Text><Text style={s.statLabel}>SETS COMPLETED</Text></View><View style={s.summaryTrack}><View style={[s.fill,{width:(total?completed/total*100:0)+"%"}]}/></View></View>
+  {items.map((e,i)=><View key={e.id} style={s.exerciseCard}><View style={s.exerciseHead}><View style={s.exerciseNum}><Text style={{color:C.lime,fontWeight:"900",fontSize:10}}>{String(i+1).padStart(2,"0")}</Text></View><View style={{flex:1}}><Text style={s.exerciseName}>{e.name}</Text><Text style={s.muscles}>{e.muscles}</Text></View><TouchableOpacity onPress={()=>setItems(old=>old?.filter(x=>x.id!==e.id)??null)}><Ionicons name="trash-outline" color={C.dim} size={18}/></TouchableOpacity></View>
+   <View style={s.tableHead}><Text style={{width:35}}>SET</Text><Text style={{flex:1}}>KG</Text><Text style={{flex:1}}>REPS</Text><Text style={{width:38,textAlign:"right"}}>DONE</Text></View>
+   {e.sets.map((x,j)=><View key={x.id} style={[s.setRow,x.done&&s.setDone]}><Text style={s.setIndex}>{j+1}</Text><TextInput value={x.weight} onChangeText={v=>update(e.id,x.id,{weight:v.replace(/[^0-9.]/g,"")})} keyboardType="decimal-pad" placeholder="—" placeholderTextColor={C.dim} style={s.input}/><TextInput value={x.reps} onChangeText={v=>update(e.id,x.id,{reps:v.replace(/[^0-9]/g,"")})} keyboardType="number-pad" style={s.input}/><TouchableOpacity style={[s.check,x.done&&s.checked]} onPress={()=>{update(e.id,x.id,{done:!x.done});if(!x.done){setSeconds(60);setRunning(true)}}}><Ionicons name="checkmark" color={x.done?C.bg:C.dim} size={17}/></TouchableOpacity></View>)}
+   <TouchableOpacity onPress={()=>setItems(old=>old?.map(z=>z.id!==e.id?z:{...z,sets:[...z.sets,{id:id(),reps:"10",weight:"",done:false}]})??null)} style={s.addSet}><Ionicons name="add" color={C.lime} size={16}/><Text style={s.addSetText}>ADD SET</Text></TouchableOpacity>
+  </View>)}
+  {catalog?<View style={s.catalog}><Heading title="Add an exercise"/>{library.map(x=><TouchableOpacity key={x.name} onPress={()=>add(x.name,x.muscles)} style={s.catalogRow}><View style={{flex:1}}><Text style={s.exerciseName}>{x.name}</Text><Text style={s.muscles}>{x.muscles}</Text></View><Ionicons name="add-circle-outline" color={C.lime} size={22}/></TouchableOpacity>)}</View>:<Button title="Add exercise" secondary onPress={()=>setCatalog(true)}/>}
+  <View style={s.timer}><View style={{flex:1}}><Eyebrow>REST TIMER</Eyebrow><Text style={s.timerText}>{String(Math.floor(seconds/60)).padStart(2,"0")}:{String(seconds%60).padStart(2,"0")}</Text><Text style={s.muscles}>Recovery between sets</Text></View><TouchableOpacity onPress={()=>{setSeconds(60);setRunning(false)}} style={s.timerControl}><Ionicons name="refresh" color={C.text} size={17}/></TouchableOpacity><TouchableOpacity onPress={()=>setRunning(v=>!v)} style={s.timerPlay}><Ionicons name={running?"pause":"play"} color={C.bg} size={17}/></TouchableOpacity></View>
+  <Button title={saved?"Saved to history":"Save workout"} disabled={saved||items.length===0} onPress={save}/>
+ </View>:tab==="today"?home():tab==="train"?train():progress()}
+ <Text style={s.footer}>MUSCLE MAP · MOVE WITH PURPOSE</Text>
+ </ScrollView>
+ {items===null?<View style={s.tabs}>{([{id:"today",icon:"home-outline",label:"TODAY"},{id:"train",icon:"barbell-outline",label:"TRAIN"},{id:"progress",icon:"stats-chart-outline",label:"PROGRESS"}] as const).map(x=><TouchableOpacity key={x.id} onPress={()=>setTab(x.id)} style={s.tab}><Ionicons name={x.icon} size={20} color={tab===x.id?C.lime:C.dim}/><Text style={[s.tabText,tab===x.id&&{color:C.lime}]}>{x.label}</Text><View style={[s.indicator,tab===x.id&&{backgroundColor:C.lime}]}/></TouchableOpacity>)}</View>:null}
+ </SafeAreaView>;
 }
-function Heading({ title, right }: { title: string; right?: string }) {
-  return <View style={s.heading}><Text style={s.h2}>{title}</Text>{right ? <Text style={s.link}>{right}</Text> : null}</View>;
-}
-function ActionButton({ title, onPress, secondary = false }: { title: string; onPress: () => void; secondary?: boolean }) {
-  return <TouchableOpacity onPress={onPress} activeOpacity={0.82} style={[s.actionButton, secondary && s.actionSecondary]}><Text style={[s.actionText, secondary && s.actionTextSecondary]}>{title}</Text><Ionicons name="arrow-forward" size={17} color={secondary ? C.text : C.bg} /></TouchableOpacity>;
-}
-function WorkoutCard({ item, onPress }: { item: typeof workouts[number]; onPress: () => void }) {
-  return <TouchableOpacity activeOpacity={0.82} onPress={onPress} style={s.workoutCard}>
-    <View style={s.workoutIcon}><Ionicons name={item.icon} size={22} color={C.lime} /></View>
-    <View style={s.workoutInfo}><Text style={s.workoutTitle}>{item.title}</Text><Text style={s.workoutMeta}>{item.meta}</Text><View style={s.pills}><Text style={s.pill}>{item.time}</Text><Text style={s.pill}>{item.level}</Text></View></View>
-    <Ionicons name="chevron-forward" size={18} color={C.dim} />
-  </TouchableOpacity>;
-}
-
-export default function App() {
-  const [tab, setTab] = useState<Tab>("today");
-  const [started, setStarted] = useState(false);
-  const [selectedWorkout, setSelectedWorkout] = useState<string | null>(null);
-
-  const openWorkout = (title: string) => setSelectedWorkout(title);
-  const activeWorkout = workouts.find((w) => w.title === selectedWorkout);
-
-  const renderToday = () => <View>
-    <View style={s.greeting}><View><Eyebrow>MONDAY · YOUR TRAINING SPACE</Eyebrow><Text style={s.greetingTitle}>Let's get{ "\n" }<Text style={s.lime}>stronger.</Text></Text></View><View style={s.avatar}><Ionicons name="person" size={21} color={C.lime} /></View></View>
-    <View style={s.hero}>
-      <View style={s.heroTop}><View style={s.liveDot} /><Text style={s.heroEyebrow}>YOUR NEXT SESSION</Text><Text style={s.heroDuration}>55 MIN</Text></View>
-      <Text style={s.heroTitle}>Upper body{ "\n" }strength</Text>
-      <Text style={s.heroSub}>Build strength. Move with purpose.</Text>
-      <View style={s.heroBottom}><View><Text style={s.heroSmall}>PLANNED FOCUS</Text><Text style={s.heroFocus}>Chest · Back · Shoulders</Text></View><TouchableOpacity onPress={() => openWorkout("Upper body strength")} style={s.playButton}><Ionicons name="play" size={18} color={C.bg} /></TouchableOpacity></View>
-      <View pointerEvents="none" style={s.heroRing1}/><View pointerEvents="none" style={s.heroRing2}/>
-    </View>
-    <Heading title="Your activity" right="THIS WEEK" />
-    <View style={s.statsRow}>
-      <View style={s.statCard}><Text style={s.statValue}>03<Text style={s.statUnit}> / 4</Text></Text><Text style={s.statLabel}>WORKOUTS</Text><View style={s.progressTrack}><View style={[s.progressFill,{width:"75%"}]}/></View></View>
-      <View style={s.statCard}><Text style={s.statValue}>2.5<Text style={s.statUnit}> h</Text></Text><Text style={s.statLabel}>TRAINING TIME</Text><View style={s.progressTrack}><View style={[s.progressFill,{width:"60%"}]}/></View></View>
-    </View>
-    <Heading title="Made for your goals" right="VIEW ALL" />
-    <View style={s.goalRow}><View style={s.goalIcon}><Ionicons name="trending-up" size={19} color={C.lime}/></View><View style={{flex:1}}><Text style={s.goalTitle}>Build strength</Text><Text style={s.goalSub}>A balanced approach to getting stronger.</Text></View><Ionicons name="chevron-forward" size={18} color={C.dim}/></View>
-    <ActionButton title="Explore training plans" onPress={() => setTab("train")} secondary />
-  </View>;
-
-  const renderTrain = () => <View>
-    <Eyebrow>YOUR TRAINING LIBRARY</Eyebrow>
-    <Text style={s.pageTitle}>Find your{ "\n" }<Text style={s.lime}>next challenge.</Text></Text>
-    <Text style={s.pageSub}>Choose a session that fits your day, your energy and your goals.</Text>
-    <View style={s.filterRow}><View style={s.filterActive}><Text style={s.filterActiveText}>ALL</Text></View><View style={s.filter}><Text style={s.filterText}>STRENGTH</Text></View><View style={s.filter}><Text style={s.filterText}>FULL BODY</Text></View></View>
-    {workouts.map((item) => <WorkoutCard key={item.title} item={item} onPress={() => openWorkout(item.title)} />)}
-    <View style={s.note}><Ionicons name="information-circle-outline" size={18} color={C.muted}/><Text style={s.noteText}>Sample sessions for the first prototype. Your personal plan and workout history will be added next.</Text></View>
-  </View>;
-
-  const renderProgress = () => <View>
-    <Eyebrow>YOUR JOURNEY</Eyebrow>
-    <Text style={s.pageTitle}>Progress, not{ "\n" }<Text style={s.lime}>perfection.</Text></Text>
-    <Text style={s.pageSub}>A clear view of the habits that help you move forward.</Text>
-    <View style={s.progressHero}><Text style={s.progressHeroLabel}>WEEKLY CONSISTENCY</Text><Text style={s.progressBig}>75<Text style={s.progressPercent}>%</Text></Text><View style={s.progressTrackLarge}><View style={[s.progressFill,{width:"75%"}]}/></View><Text style={s.progressHint}>3 of 4 planned sessions completed</Text></View>
-    <Heading title="Your training rhythm" />
-    <View style={s.days}>{["M","T","W","T","F","S","S"].map((d,i)=><View key={i} style={s.dayCol}><View style={[s.dayDot,i===0||i===1||i===3 ? s.dayDone : null]}>{i===0||i===1||i===3 ? <Ionicons name="checkmark" size={14} color={C.bg}/> : null}</View><Text style={s.dayLabel}>{d}</Text></View>)}</View>
-    <View style={s.note}><Ionicons name="sparkles-outline" size={18} color={C.lime}/><Text style={s.noteText}>Progress insights will become personal once workout logging is connected.</Text></View>
-  </View>;
-
-  return <SafeAreaView style={s.safe}>
-    <StatusBar barStyle="light-content" backgroundColor={C.bg}/>
-    <View style={s.topbar}><View style={s.brandMark}><Ionicons name="fitness" size={20} color={C.bg}/></View><View style={{flex:1}}><Text style={s.brand}>MUSCLE MAP</Text><Text style={s.brandSub}>TRAIN SMARTER</Text></View><TouchableOpacity style={s.bell} onPress={() => setTab("progress")}><Ionicons name="stats-chart-outline" size={19} color={C.text}/></TouchableOpacity></View>
-    <ScrollView style={s.scroll} contentContainerStyle={s.content} showsVerticalScrollIndicator={false}>
-      {selectedWorkout && activeWorkout ? <View>
-        <TouchableOpacity onPress={() => setSelectedWorkout(null)} style={s.back}><Ionicons name="arrow-back" size={18} color={C.lime}/><Text style={s.backText}>BACK TO {tab === "today" ? "TODAY" : "TRAINING"}</Text></TouchableOpacity>
-        <Eyebrow>WORKOUT PREVIEW · SAMPLE</Eyebrow><Text style={s.pageTitle}>{activeWorkout.title}</Text><Text style={s.pageSub}>{activeWorkout.meta} · {activeWorkout.time}</Text>
-        <View style={s.detailPanel}><Text style={s.detailTitle}>Session overview</Text><Text style={s.detailText}>A structured session with a warm-up, main exercises and a cool-down. Exercise selection and training loads will be personalized in a later version.</Text><View style={s.detailLine}/><Text style={s.detailTitle}>Before you begin</Text><Text style={s.detailText}>Choose loads you can control with good technique. Stop if you experience unusual pain and seek qualified guidance when needed.</Text></View>
-        <ActionButton title={started ? "SESSION STARTED" : "Start workout"} onPress={() => setStarted(true)}/>
-        {started ? <Text style={s.startedText}>Your demo session is active. Workout tracking is coming in the next milestone.</Text> : null}
-      </View> : tab === "today" ? renderToday() : tab === "train" ? renderTrain() : renderProgress()}
-      <Text style={s.footer}>MUSCLE MAP  ·  MOVE WITH PURPOSE</Text>
-    </ScrollView>
-    <View style={s.tabbar}>{([{id:"today",icon:"home-outline",label:"TODAY"},{id:"train",icon:"barbell-outline",label:"TRAIN"},{id:"progress",icon:"stats-chart-outline",label:"PROGRESS"}] as const).map((item)=><TouchableOpacity key={item.id} onPress={()=>{setSelectedWorkout(null);setTab(item.id);}} style={s.tabItem}><Ionicons name={item.icon} size={20} color={tab===item.id?C.lime:C.dim}/><Text style={[s.tabLabel,tab===item.id&&s.tabLabelActive]}>{item.label}</Text><View style={[s.tabIndicator,tab===item.id&&s.tabIndicatorActive]}/></TouchableOpacity>)}</View>
-  </SafeAreaView>;
-}
-
-const s = StyleSheet.create({
-  safe:{flex:1,backgroundColor:C.bg}, scroll:{flex:1}, content:{paddingHorizontal:21,paddingTop:12,paddingBottom:30},
-  topbar:{height:62,paddingHorizontal:21,flexDirection:"row",alignItems:"center",gap:11,borderBottomWidth:1,borderBottomColor:"#171C24"},
-  brandMark:{width:38,height:38,borderRadius:12,backgroundColor:C.lime,alignItems:"center",justifyContent:"center"},
-  brand:{color:C.text,fontSize:13,fontWeight:"900",letterSpacing:2},brandSub:{color:C.dim,fontSize:8,fontWeight:"800",letterSpacing:1.7,marginTop:3},
-  bell:{width:38,height:38,borderRadius:12,backgroundColor:C.panel,alignItems:"center",justifyContent:"center",borderWidth:1,borderColor:C.line},
-  eyebrow:{color:C.muted,fontSize:9,fontWeight:"800",letterSpacing:1.7,marginBottom:12},
-  greeting:{flexDirection:"row",justifyContent:"space-between",alignItems:"center",marginBottom:23},
-  greetingTitle:{color:C.text,fontSize:37,lineHeight:40,fontWeight:"900",letterSpacing:-1.5},lime:{color:C.lime},
-  avatar:{width:43,height:43,borderRadius:15,backgroundColor:C.panel2,borderWidth:1,borderColor:C.line,alignItems:"center",justifyContent:"center"},
-  hero:{backgroundColor:"#171E18",borderRadius:24,borderWidth:1,borderColor:"#35432B",padding:20,minHeight:250,marginBottom:29,overflow:"hidden"},
-  heroTop:{flexDirection:"row",alignItems:"center",gap:8},liveDot:{width:7,height:7,borderRadius:4,backgroundColor:C.lime},heroEyebrow:{color:C.lime,fontSize:9,fontWeight:"900",letterSpacing:1.3,flex:1},heroDuration:{color:"#A7B39A",fontSize:9,fontWeight:"800",letterSpacing:1},
-  heroTitle:{color:C.text,fontSize:32,lineHeight:35,fontWeight:"900",letterSpacing:-1,marginTop:22},heroSub:{color:"#A5B09F",fontSize:12,marginTop:9},
-  heroBottom:{flexDirection:"row",alignItems:"flex-end",justifyContent:"space-between",marginTop:23},heroSmall:{color:"#839079",fontSize:8,fontWeight:"900",letterSpacing:1.4},heroFocus:{color:C.text,fontSize:12,fontWeight:"700",marginTop:6},
-  playButton:{width:46,height:46,borderRadius:16,backgroundColor:C.lime,alignItems:"center",justifyContent:"center"},
-  heroRing1:{position:"absolute",width:190,height:190,borderRadius:95,borderWidth:1,borderColor:"#2B3A27",right:-95,top:32},heroRing2:{position:"absolute",width:130,height:130,borderRadius:65,borderWidth:1,borderColor:"#34432D",right:-65,top:62},
-  heading:{flexDirection:"row",justifyContent:"space-between",alignItems:"center",marginBottom:13,marginTop:2},h2:{color:C.text,fontSize:18,fontWeight:"800",letterSpacing:-.4},link:{color:C.lime,fontSize:9,fontWeight:"900",letterSpacing:1.1},
-  statsRow:{flexDirection:"row",gap:11,marginBottom:29},statCard:{flex:1,backgroundColor:C.panel,borderRadius:17,borderWidth:1,borderColor:C.line,padding:15},statValue:{color:C.text,fontSize:26,fontWeight:"900",letterSpacing:-1},statUnit:{color:C.muted,fontSize:14,fontWeight:"700"},statLabel:{color:C.muted,fontSize:8,fontWeight:"900",letterSpacing:1.2,marginTop:5,marginBottom:13},
-  progressTrack:{height:4,backgroundColor:"#2A313D",borderRadius:4,overflow:"hidden"},progressFill:{height:4,backgroundColor:C.lime,borderRadius:4},
-  goalRow:{flexDirection:"row",alignItems:"center",gap:12,backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:17,padding:14,marginBottom:14},goalIcon:{width:38,height:38,borderRadius:12,backgroundColor:C.limeSoft,alignItems:"center",justifyContent:"center"},goalTitle:{color:C.text,fontSize:13,fontWeight:"800"},goalSub:{color:C.muted,fontSize:10,marginTop:4},
-  actionButton:{height:53,backgroundColor:C.lime,borderRadius:16,alignItems:"center",justifyContent:"center",flexDirection:"row",gap:10,marginTop:8},actionSecondary:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line},actionText:{color:C.bg,fontSize:12,fontWeight:"900",letterSpacing:.6},actionTextSecondary:{color:C.text},
-  pageTitle:{color:C.text,fontSize:36,lineHeight:39,fontWeight:"900",letterSpacing:-1.3,marginBottom:10},pageSub:{color:C.muted,fontSize:12,lineHeight:19,marginBottom:22,maxWidth:310},
-  filterRow:{flexDirection:"row",gap:8,marginBottom:17},filterActive:{backgroundColor:C.lime,paddingHorizontal:15,paddingVertical:9,borderRadius:20},filterActiveText:{color:C.bg,fontSize:9,fontWeight:"900",letterSpacing:1},filter:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line,paddingHorizontal:13,paddingVertical:9,borderRadius:20},filterText:{color:C.muted,fontSize:9,fontWeight:"800",letterSpacing:.7},
-  workoutCard:{flexDirection:"row",alignItems:"center",backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:18,padding:14,marginBottom:10,gap:12},workoutIcon:{width:44,height:44,borderRadius:14,backgroundColor:C.limeSoft,alignItems:"center",justifyContent:"center"},workoutInfo:{flex:1},workoutTitle:{color:C.text,fontSize:13,fontWeight:"800"},workoutMeta:{color:C.muted,fontSize:8,fontWeight:"800",letterSpacing:1,marginTop:5},pills:{flexDirection:"row",gap:6,marginTop:9},pill:{color:"#A6AFBC",fontSize:8,fontWeight:"800",backgroundColor:C.panel2,paddingHorizontal:7,paddingVertical:4,borderRadius:5},
-  note:{flexDirection:"row",gap:9,backgroundColor:C.panel,borderRadius:14,padding:13,marginTop:12,borderWidth:1,borderColor:C.line},noteText:{color:C.muted,fontSize:10,lineHeight:16,flex:1},
-  progressHero:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:20,padding:19,marginBottom:25},progressHeroLabel:{color:C.muted,fontSize:9,fontWeight:"900",letterSpacing:1.3},progressBig:{color:C.text,fontSize:53,fontWeight:"900",letterSpacing:-2,marginTop:8},progressPercent:{color:C.lime,fontSize:25},progressTrackLarge:{height:7,backgroundColor:"#2A313D",borderRadius:5,overflow:"hidden",marginTop:8},progressHint:{color:C.muted,fontSize:10,marginTop:11},
-  days:{flexDirection:"row",justifyContent:"space-between",backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:18,paddingVertical:17,paddingHorizontal:13},dayCol:{alignItems:"center",gap:9},dayDot:{width:27,height:27,borderRadius:10,backgroundColor:C.panel2,borderWidth:1,borderColor:C.line,alignItems:"center",justifyContent:"center"},dayDone:{backgroundColor:C.lime,borderColor:C.lime},dayLabel:{color:C.muted,fontSize:9,fontWeight:"800"},
-  back:{flexDirection:"row",alignItems:"center",gap:8,marginBottom:25},backText:{color:C.lime,fontSize:9,fontWeight:"900",letterSpacing:1.1},detailPanel:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:18,padding:17,marginBottom:18},detailTitle:{color:C.text,fontSize:14,fontWeight:"800",marginBottom:8},detailText:{color:C.muted,fontSize:11,lineHeight:18},detailLine:{height:1,backgroundColor:C.line,marginVertical:16},startedText:{color:C.lime,fontSize:11,lineHeight:17,marginTop:13},
-  footer:{color:C.dim,fontSize:8,fontWeight:"900",letterSpacing:1.6,textAlign:"center",marginTop:30,marginBottom:8},
-  tabbar:{height:68,backgroundColor:"#0E1117",borderTopWidth:1,borderTopColor:"#202631",flexDirection:"row",paddingHorizontal:17},tabItem:{flex:1,alignItems:"center",justifyContent:"center",gap:4},tabLabel:{color:C.dim,fontSize:8,fontWeight:"900",letterSpacing:1},tabLabelActive:{color:C.lime},tabIndicator:{position:"absolute",top:0,width:24,height:2,borderRadius:2},tabIndicatorActive:{backgroundColor:C.lime},
+const s=StyleSheet.create({
+ safe:{flex:1,backgroundColor:C.bg},content:{paddingHorizontal:20,paddingTop:13,paddingBottom:30},
+ top:{height:62,paddingHorizontal:21,flexDirection:"row",alignItems:"center",gap:11,borderBottomWidth:1,borderBottomColor:"#171C24"},brandIcon:{width:38,height:38,borderRadius:12,backgroundColor:C.lime,alignItems:"center",justifyContent:"center"},brand:{color:C.text,fontSize:13,fontWeight:"900",letterSpacing:2},brandSub:{color:C.dim,fontSize:8,fontWeight:"800",letterSpacing:1.7,marginTop:3},beta:{color:C.lime,backgroundColor:C.limeSoft,fontSize:8,fontWeight:"900",padding:7,borderRadius:8,overflow:"hidden"},
+ eyebrow:{color:C.muted,fontSize:9,fontWeight:"800",letterSpacing:1.6,marginBottom:11},greeting:{flexDirection:"row",justifyContent:"space-between",alignItems:"center",marginBottom:22},greetTitle:{color:C.text,fontSize:37,lineHeight:40,fontWeight:"900",letterSpacing:-1.5},lime:{color:C.lime},avatar:{width:43,height:43,borderRadius:15,backgroundColor:C.panel2,borderWidth:1,borderColor:C.line,alignItems:"center",justifyContent:"center"},
+ hero:{backgroundColor:"#171E18",borderRadius:23,borderWidth:1,borderColor:"#35432B",padding:20,minHeight:230,marginBottom:26,justifyContent:"center"},heroTitle:{color:C.text,fontSize:35,lineHeight:38,fontWeight:"900",letterSpacing:-1,marginTop:12},heroSub:{color:"#A5B09F",fontSize:12,marginTop:9},heroAction:{height:43,alignSelf:"flex-start",paddingHorizontal:14,backgroundColor:C.lime,borderRadius:13,flexDirection:"row",alignItems:"center",gap:10,marginTop:22},heroActionText:{color:C.bg,fontSize:9,fontWeight:"900",letterSpacing:1},
+ heading:{color:C.text,fontSize:18,fontWeight:"800",marginTop:12,marginBottom:13},stats:{flexDirection:"row",gap:10,marginBottom:20},stat:{flex:1,backgroundColor:C.panel,borderRadius:16,borderWidth:1,borderColor:C.line,padding:15},statValue:{color:C.text,fontSize:27,fontWeight:"900"},statLabel:{color:C.muted,fontSize:8,fontWeight:"900",letterSpacing:1.1,marginTop:5},
+ plan:{flexDirection:"row",alignItems:"center",backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:17,padding:13,marginBottom:9,gap:12},planIcon:{width:43,height:43,borderRadius:13,backgroundColor:C.limeSoft,alignItems:"center",justifyContent:"center"},planTitle:{color:C.text,fontSize:13,fontWeight:"800"},planMeta:{color:C.muted,fontSize:8,fontWeight:"800",letterSpacing:.6,marginTop:5},
+ button:{height:52,backgroundColor:C.lime,borderRadius:15,alignItems:"center",justifyContent:"center",flexDirection:"row",gap:10,marginTop:12},buttonSecondary:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line},buttonText:{color:C.bg,fontSize:11,fontWeight:"900",letterSpacing:.6},buttonTextSecondary:{color:C.text},
+ pageTitle:{color:C.text,fontSize:35,lineHeight:39,fontWeight:"900",letterSpacing:-1.2,marginBottom:9},sub:{color:C.muted,fontSize:11,lineHeight:18,marginBottom:19},
+ tabs:{height:67,backgroundColor:"#0E1117",borderTopWidth:1,borderTopColor:"#202631",flexDirection:"row",paddingHorizontal:16},tab:{flex:1,alignItems:"center",justifyContent:"center",gap:4},tabText:{color:C.dim,fontSize:8,fontWeight:"900",letterSpacing:1},indicator:{position:"absolute",top:0,width:24,height:2,borderRadius:2},footer:{color:C.dim,fontSize:8,fontWeight:"900",letterSpacing:1.4,textAlign:"center",marginTop:27,marginBottom:8},
+ back:{flexDirection:"row",alignItems:"center",gap:8,marginBottom:23},backText:{color:C.lime,fontSize:9,fontWeight:"900",letterSpacing:1.1},summary:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:16,padding:14,marginBottom:15,flexDirection:"row",alignItems:"center",gap:15},summaryNumber:{color:C.text,fontSize:22,fontWeight:"900"},summaryTrack:{flex:1,height:6,backgroundColor:C.panel2,borderRadius:5,overflow:"hidden"},fill:{height:6,backgroundColor:C.lime,borderRadius:5},
+ exerciseCard:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:17,padding:13,marginBottom:12},exerciseHead:{flexDirection:"row",alignItems:"center",gap:10,marginBottom:14},exerciseNum:{width:32,height:32,borderRadius:10,backgroundColor:C.limeSoft,alignItems:"center",justifyContent:"center"},exerciseName:{color:C.text,fontSize:13,fontWeight:"800"},muscles:{color:C.muted,fontSize:9,marginTop:4},tableHead:{flexDirection:"row",alignItems:"center",paddingHorizontal:5,paddingBottom:7},setRow:{height:43,flexDirection:"row",alignItems:"center",paddingHorizontal:5,borderTopWidth:1,borderTopColor:"#202631",gap:7},setDone:{backgroundColor:"#172016"},setIndex:{width:28,color:C.muted,fontSize:11,fontWeight:"800"},input:{flex:1,height:33,backgroundColor:C.panel2,borderRadius:8,color:C.text,textAlign:"center",fontSize:12,padding:0,borderWidth:1,borderColor:C.line},check:{width:30,height:30,borderRadius:9,borderWidth:1,borderColor:C.line,alignItems:"center",justifyContent:"center"},checked:{backgroundColor:C.lime,borderColor:C.lime},addSet:{flexDirection:"row",alignItems:"center",gap:5,alignSelf:"flex-start",paddingTop:11},addSetText:{color:C.lime,fontSize:8,fontWeight:"900",letterSpacing:1},catalog:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:17,padding:13,marginTop:14},catalogRow:{flexDirection:"row",alignItems:"center",paddingVertical:12,borderTopWidth:1,borderTopColor:C.line},
+ timer:{flexDirection:"row",alignItems:"center",backgroundColor:"#171E18",borderWidth:1,borderColor:"#35432B",borderRadius:17,padding:16,marginTop:18},timerText:{color:C.text,fontSize:29,fontWeight:"900",letterSpacing:1,marginTop:-4},timerControl:{width:39,height:39,borderRadius:13,backgroundColor:C.panel2,alignItems:"center",justifyContent:"center",marginRight:9},timerPlay:{width:39,height:39,borderRadius:13,backgroundColor:C.lime,alignItems:"center",justifyContent:"center"},
+ progressCard:{backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:18,padding:18,marginBottom:20},progressBig:{color:C.lime,fontSize:48,fontWeight:"900"},history:{flexDirection:"row",alignItems:"center",padding:15,backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:15,marginBottom:9},empty:{color:C.muted,fontSize:12,lineHeight:19,backgroundColor:C.panel,padding:16,borderRadius:14}
 });
