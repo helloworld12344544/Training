@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "MUSCLE MAP",
+    "slug": "muscle-map",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0B0D12"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.musclemap.app"
+    },
+    "android": {
+      "package": "com.musclemap.app",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
