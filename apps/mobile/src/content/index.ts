@@ -162,3 +162,5 @@ export type { StoppaniEquipmentItem, StoppaniEquipmentGroup } from "./stoppani-e
 
 export { stoppaniSplitFrameworksSource, stoppaniSplitFrameworks, stoppaniSplitSelectionByExperience } from "./stoppani-split-frameworks";
 export type { StoppaniSplitFramework } from "./stoppani-split-frameworks";
+
+export { stoppaniProgrammingPrinciplesSource, stoppaniHypertrophyProgrammingPrinciples, stoppaniSplitProgressionByExperience, stoppaniAuthorClaimCautions } from "./stoppani-programming-principles";
