@@ -30,3 +30,11 @@ export type {
   StoppaniSplitRecommendation,
   StoppaniMuscleSection
 } from "./stoppani-lower-body-core";
+
+export {
+  stoppaniMethodsSource,
+  stoppaniAbdominalSplitTable,
+  stoppaniTrainingMethods,
+  stoppaniChapter6Framework
+} from "./stoppani-training-methods";
+export type { StoppaniTrainingMethod } from "./stoppani-training-methods";
