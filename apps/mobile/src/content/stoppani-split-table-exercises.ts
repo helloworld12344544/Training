@@ -24,7 +24,7 @@ export const stoppaniSplitTablesSource: ContentSourceReference = {
 };
 
 export type StoppaniSplitTableExercise = {
-  table: "5.8" | "5.9";
+  table: "5.2" | "5.8" | "5.9";
   session: string;
   muscleGroup: string;
   exercise: string;
@@ -36,7 +36,7 @@ export type StoppaniSplitTableExercise = {
 };
 
 const row = (
-  table: "5.8" | "5.9",
+  table: "5.2" | "5.8" | "5.9",
   session: string,
   muscleGroup: string,
   exercise: string,
