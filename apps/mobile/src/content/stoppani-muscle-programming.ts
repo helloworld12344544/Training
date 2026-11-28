@@ -19,7 +19,7 @@ export const stoppaniMuscleProgrammingSource: ContentSourceReference = {
     chapter: "Глава 5 — Тактика увеличения мышечной массы",
     section: "Тренировка грудных мышц, плеч, спины, трапециевидных мышц, трицепсов и бицепсов"
   },
-  verificationStatus: "image_checked",
+  verificationStatus: "text_checked",
   rightsNotes: "Собственные краткие структурированные заметки. Таблицы и иллюстрации книги не копируются."
 };
 
