@@ -15,7 +15,7 @@ export const stoppaniMuscleProgrammingSource: ContentSourceReference = {
   identifier: "ISBN 978-5-699-40344-8",
   sourceType: "textbook",
   locator: {
-    page: "61–70",
+    page: "60–70",
     chapter: "Глава 5 — Тактика увеличения мышечной массы",
     section: "Тренировка грудных мышц, плеч, спины, трапециевидных мышц, трицепсов и бицепсов"
   },
