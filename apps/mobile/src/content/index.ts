@@ -144,3 +144,5 @@ export {
 } from "./stoppani-abs-fullbody-glossary-final";
 
 export { stoppaniStaticTrainingSource, stoppaniStaticTrainingExercises } from "./stoppani-static-training-exercises";
+
+export { stoppaniExerciseDeduplication } from "./stoppani-exercise-deduplication";
