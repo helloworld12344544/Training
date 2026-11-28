@@ -132,3 +132,13 @@ export {
   stoppaniAbsExerciseCatalogStart,
   stoppaniQuarter3KeyPoints
 } from "./stoppani-exercise-catalog-quarter3";
+
+export {
+  stoppaniAbsExerciseCatalogCompletion,
+  stoppaniFullBodyExerciseCatalog,
+  stoppaniWeightConversionAppendix,
+  stoppaniGlossaryConcepts,
+  stoppaniBibliographyReferences,
+  stoppaniAuthorAndEditionNotes,
+  stoppaniBookCompletionNotes
+} from "./stoppani-abs-fullbody-glossary-final";
