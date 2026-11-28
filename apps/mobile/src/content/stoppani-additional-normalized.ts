@@ -39,7 +39,7 @@ export const stoppaniAdditionalNormalizedExercises: StoppaniAdditionalNormalized
     "aliases": [],
     "category": "strength",
     "equipment": [
-      "fitball"
+      "medicine_ball"
     ],
     "summary": {},
     "setupSteps": [],
@@ -141,8 +141,7 @@ export const stoppaniAdditionalNormalizedExercises: StoppaniAdditionalNormalized
     "aliases": [],
     "category": "strength",
     "equipment": [
-      "fitball",
-      "pull_up_bar"
+      "fitball"
     ],
     "summary": {},
     "setupSteps": [],
@@ -340,7 +339,7 @@ export const stoppaniAdditionalNormalizedExercises: StoppaniAdditionalNormalized
     "aliases": [],
     "category": "strength",
     "equipment": [
-      "fitball"
+      "medicine_ball"
     ],
     "summary": {},
     "setupSteps": [],
@@ -414,7 +413,7 @@ export const stoppaniAdditionalNormalizedExercises: StoppaniAdditionalNormalized
     "aliases": [],
     "category": "strength",
     "equipment": [
-      "fitball"
+      "medicine_ball"
     ],
     "summary": {},
     "setupSteps": [],
