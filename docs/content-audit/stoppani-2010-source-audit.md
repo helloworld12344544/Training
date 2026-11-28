@@ -100,3 +100,16 @@ Do not mark the Stoppani content as `expert_reviewed`, do not merge the branch i
 - content is converted to the shared model,
 - a qualified reviewer has checked anatomy, biomechanics, and safety,
 - typecheck and app tests have been run.
+
+
+## Normalized catalogue registry update — 2026-11-28
+
+A unified typed registry is now available as `stoppaniNormalizedExerciseCatalogue` from `apps/mobile/src/content/stoppani-normalized-catalogue.ts`, exported through the content index.
+
+Current registry count: **216** catalogue records:
+- 143 entries, pages 275–378;
+- 73 entries, pages 248–274 and 379–401.
+
+The eight static examples from page 187 are maintained separately because they describe isometric modes. The dedicated calf cards also remain in their original module and are linked through the conservative deduplication map, not duplicated into this 216-entry registry.
+
+The normalized registry standardizes the shared content shape, stable IDs, source-page IDs, and explicitly named equipment. It deliberately leaves technique, movement pattern, and muscle involvement empty when the catalogue listing alone does not support those fields. All records remain draft. This is a structured first conversion, not a claim that every exercise has been fully researched or expert-reviewed.
