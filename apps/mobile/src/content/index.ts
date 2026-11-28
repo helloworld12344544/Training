@@ -97,3 +97,14 @@ export {
   stoppaniStrengthTrainingPrinciples,
   stoppaniPages151to160KeyPoints
 } from "./stoppani-strength-training";
+
+export {
+  stoppaniMainLiftsSource,
+  stoppaniBenchPressStrength,
+  stoppaniSquatStrength,
+  stoppaniDeadliftStrength,
+  stoppaniCoreStrength,
+  stoppaniStrengthChapter9Introduction,
+  stoppaniTrainingToFailure,
+  stoppaniPages161to170KeyPoints
+} from "./stoppani-main-lifts";
