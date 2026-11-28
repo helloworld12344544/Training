@@ -45,3 +45,10 @@ export {
   stoppaniPages91to100KeyPoints
 } from "./stoppani-advanced-methods";
 export type { StoppaniAdvancedMethod } from "./stoppani-advanced-methods";
+
+export {
+  stoppaniRestSelectionMethodsSource,
+  stoppaniRestSelectionMethods,
+  stoppaniPages101to110KeyPoints
+} from "./stoppani-rest-selection-methods";
+export type { StoppaniRestSelectionMethod } from "./stoppani-rest-selection-methods";
