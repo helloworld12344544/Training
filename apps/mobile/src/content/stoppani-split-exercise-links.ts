@@ -22,7 +22,7 @@ export type StoppaniSplitExerciseLink = {
 
 export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-001",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -35,7 +35,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-002",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -48,7 +48,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-003",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -61,7 +61,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-004",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -74,7 +74,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-005",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -87,7 +87,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-006",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -100,7 +100,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-007",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -113,7 +113,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-008",
     "table": "5.2",
     "session": "Понедельник",
     "muscleGroup": "Все основные группы",
@@ -126,7 +126,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-009",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -139,7 +139,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-010",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -152,7 +152,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-011",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -165,7 +165,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-012",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -178,7 +178,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-013",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -191,7 +191,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-014",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -204,7 +204,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-015",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -217,7 +217,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-016",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -230,7 +230,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-017",
     "table": "5.2",
     "session": "Среда",
     "muscleGroup": "Все основные группы",
@@ -243,7 +243,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-018",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -256,7 +256,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-019",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -269,7 +269,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-020",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -282,7 +282,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-021",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -295,7 +295,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-022",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -308,7 +308,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-023",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -321,7 +321,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-024",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -334,7 +334,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t52-p49-01",
+    "rowId": "stoppani-split-row-025",
     "table": "5.2",
     "session": "Пятница",
     "muscleGroup": "Все основные группы",
@@ -347,7 +347,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-026",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Грудь",
@@ -360,7 +360,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-027",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Спина",
@@ -373,7 +373,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-028",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Плечи",
@@ -386,7 +386,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-029",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -399,7 +399,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-030",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Плечи",
@@ -412,7 +412,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-031",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Бицепсы",
@@ -425,7 +425,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-032",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Икроножные мышцы",
@@ -438,7 +438,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t51-p48-01",
+    "rowId": "stoppani-split-row-033",
     "table": "5.1",
     "session": "Одна тренировка",
     "muscleGroup": "Брюшной пресс",
@@ -451,7 +451,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-034",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -464,7 +464,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-035",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -477,7 +477,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-036",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -490,7 +490,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-037",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -503,7 +503,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-038",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Плечи",
@@ -516,7 +516,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-039",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Плечи",
@@ -529,7 +529,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-040",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Трапециевидные мышцы",
@@ -542,7 +542,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-041",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Бицепсы",
@@ -555,7 +555,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-042",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Бицепсы",
@@ -568,7 +568,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-043",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Трицепсы",
@@ -581,7 +581,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-044",
     "table": "5.3",
     "session": "Понедельник",
     "muscleGroup": "Трицепсы",
@@ -594,7 +594,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-045",
     "table": "5.3",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -607,7 +607,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-046",
     "table": "5.3",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -620,7 +620,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-047",
     "table": "5.3",
     "session": "Вторник",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -633,7 +633,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-048",
     "table": "5.3",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -646,7 +646,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-049",
     "table": "5.3",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -659,7 +659,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-050",
     "table": "5.3",
     "session": "Вторник",
     "muscleGroup": "Брюшной пресс",
@@ -672,7 +672,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-051",
     "table": "5.3",
     "session": "Вторник",
     "muscleGroup": "Брюшной пресс",
@@ -685,7 +685,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-052",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Грудь",
@@ -698,7 +698,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-053",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Грудь",
@@ -711,7 +711,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-054",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Спина",
@@ -724,7 +724,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-055",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Спина",
@@ -737,7 +737,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-056",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -750,7 +750,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-057",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -763,7 +763,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-058",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Трапециевидные мышцы",
@@ -776,7 +776,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-059",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Бицепсы",
@@ -789,7 +789,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-060",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Бицепсы",
@@ -802,7 +802,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-061",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Трицепсы",
@@ -815,7 +815,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-062",
     "table": "5.3",
     "session": "Четверг",
     "muscleGroup": "Трицепсы",
@@ -828,7 +828,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-063",
     "table": "5.3",
     "session": "Пятница",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -841,7 +841,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-064",
     "table": "5.3",
     "session": "Пятница",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -854,7 +854,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-065",
     "table": "5.3",
     "session": "Пятница",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -867,7 +867,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-066",
     "table": "5.3",
     "session": "Пятница",
     "muscleGroup": "Икроножные мышцы",
@@ -880,7 +880,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-067",
     "table": "5.3",
     "session": "Пятница",
     "muscleGroup": "Икроножные мышцы",
@@ -893,7 +893,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-068",
     "table": "5.3",
     "session": "Пятница",
     "muscleGroup": "Брюшной пресс",
@@ -906,7 +906,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t53-p50-01",
+    "rowId": "stoppani-split-row-069",
     "table": "5.3",
     "session": "Пятница",
     "muscleGroup": "Брюшной пресс",
@@ -919,7 +919,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-070",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -932,7 +932,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-071",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -945,7 +945,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-072",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -958,7 +958,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-073",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -971,7 +971,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-074",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Плечи",
@@ -984,7 +984,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-075",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Плечи",
@@ -997,7 +997,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-076",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Трапециевидные мышцы",
@@ -1010,7 +1010,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-077",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -1023,7 +1023,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-078",
     "table": "5.4",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -1036,7 +1036,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-079",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1049,7 +1049,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-080",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1062,7 +1062,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-081",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -1075,7 +1075,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-082",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -1088,7 +1088,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Связь взята из ранее утверждённого conservative deduplication map."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-083",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -1101,7 +1101,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-084",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Бицепсы",
@@ -1114,7 +1114,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-085",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Бицепсы",
@@ -1127,7 +1127,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-086",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Трицепсы",
@@ -1140,7 +1140,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-087",
     "table": "5.4",
     "session": "Вторник",
     "muscleGroup": "Трицепсы",
@@ -1153,7 +1153,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-088",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Грудь",
@@ -1166,7 +1166,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-089",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Грудь",
@@ -1179,7 +1179,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-090",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Спина",
@@ -1192,7 +1192,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-091",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Спина",
@@ -1205,7 +1205,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-092",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -1218,7 +1218,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-093",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -1231,7 +1231,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-094",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Трапециевидные мышцы",
@@ -1244,7 +1244,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-095",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Брюшной пресс",
@@ -1257,7 +1257,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-096",
     "table": "5.4",
     "session": "Четверг",
     "muscleGroup": "Брюшной пресс",
@@ -1270,7 +1270,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-097",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1283,7 +1283,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-098",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1296,7 +1296,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-099",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -1309,7 +1309,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-100",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Икроножные мышцы",
@@ -1322,7 +1322,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-101",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Икроножные мышцы",
@@ -1335,7 +1335,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-102",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -1348,7 +1348,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-103",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -1361,7 +1361,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-104",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -1374,7 +1374,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t54-p51-01",
+    "rowId": "stoppani-split-row-105",
     "table": "5.4",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -1387,7 +1387,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-106",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -1400,7 +1400,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-107",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -1413,7 +1413,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-108",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -1426,7 +1426,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-109",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Плечи",
@@ -1439,7 +1439,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-110",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Плечи",
@@ -1452,7 +1452,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-111",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Плечи",
@@ -1465,7 +1465,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-112",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Трапециевидные мышцы",
@@ -1478,7 +1478,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-113",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Трицепсы",
@@ -1491,7 +1491,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-114",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Трицепсы",
@@ -1504,7 +1504,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-115",
     "table": "5.5",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -1517,7 +1517,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-116",
     "table": "5.5",
     "session": "Среда",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1530,7 +1530,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-117",
     "table": "5.5",
     "session": "Среда",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1543,7 +1543,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-118",
     "table": "5.5",
     "session": "Среда",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1556,7 +1556,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-119",
     "table": "5.5",
     "session": "Среда",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -1569,7 +1569,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-120",
     "table": "5.5",
     "session": "Среда",
     "muscleGroup": "Икроножные мышцы",
@@ -1582,7 +1582,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-121",
     "table": "5.5",
     "session": "Среда",
     "muscleGroup": "Икроножные мышцы",
@@ -1595,7 +1595,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-122",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -1608,7 +1608,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-123",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -1621,7 +1621,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-124",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -1634,7 +1634,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-125",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -1647,7 +1647,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-126",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -1660,7 +1660,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-127",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -1673,7 +1673,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-128",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Предплечья",
@@ -1686,7 +1686,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-129",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Брюшной пресс",
@@ -1699,7 +1699,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t55-p53-01",
+    "rowId": "stoppani-split-row-130",
     "table": "5.5",
     "session": "Пятница",
     "muscleGroup": "Брюшной пресс",
@@ -1712,7 +1712,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-131",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -1725,7 +1725,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-132",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -1738,7 +1738,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-133",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -1751,7 +1751,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-134",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -1764,7 +1764,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-135",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Трицепсы",
@@ -1777,7 +1777,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-136",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Трицепсы",
@@ -1790,7 +1790,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-137",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Трицепсы",
@@ -1803,7 +1803,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-138",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -1816,7 +1816,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-139",
     "table": "5.6",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -1829,7 +1829,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-140",
     "table": "5.6",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1842,7 +1842,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-141",
     "table": "5.6",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1855,7 +1855,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-142",
     "table": "5.6",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -1868,7 +1868,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-143",
     "table": "5.6",
     "session": "Вторник",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -1881,7 +1881,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-144",
     "table": "5.6",
     "session": "Вторник",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -1894,7 +1894,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-145",
     "table": "5.6",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -1908,7 +1908,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-146",
     "table": "5.6",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -1921,7 +1921,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-147",
     "table": "5.6",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -1934,7 +1934,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-148",
     "table": "5.6",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -1947,7 +1947,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-149",
     "table": "5.6",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -1960,7 +1960,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-150",
     "table": "5.6",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -1973,7 +1973,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-151",
     "table": "5.6",
     "session": "Четверг",
     "muscleGroup": "Трапециевидные мышцы",
@@ -1986,7 +1986,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-152",
     "table": "5.6",
     "session": "Четверг",
     "muscleGroup": "Брюшной пресс",
@@ -1999,7 +1999,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-153",
     "table": "5.6",
     "session": "Четверг",
     "muscleGroup": "Брюшной пресс",
@@ -2012,7 +2012,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-154",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -2025,7 +2025,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-155",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -2038,7 +2038,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-156",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -2051,7 +2051,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-157",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Спина",
@@ -2064,7 +2064,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-158",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -2077,7 +2077,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-159",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -2090,7 +2090,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-160",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -2103,7 +2103,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-161",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Предплечья",
@@ -2116,7 +2116,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t56-p54-01",
+    "rowId": "stoppani-split-row-162",
     "table": "5.6",
     "session": "Пятница",
     "muscleGroup": "Предплечья",
@@ -2129,7 +2129,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-163",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2142,7 +2142,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-164",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2155,7 +2155,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-165",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2168,7 +2168,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-166",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2181,7 +2181,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-167",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -2194,7 +2194,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-168",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -2207,7 +2207,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-169",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -2220,7 +2220,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-170",
     "table": "5.7",
     "session": "Понедельник",
     "muscleGroup": "Спина",
@@ -2233,7 +2233,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-171",
     "table": "5.7",
     "session": "Вторник",
     "muscleGroup": "Плечи",
@@ -2246,7 +2246,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-172",
     "table": "5.7",
     "session": "Вторник",
     "muscleGroup": "Плечи",
@@ -2259,7 +2259,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-173",
     "table": "5.7",
     "session": "Вторник",
     "muscleGroup": "Плечи",
@@ -2272,7 +2272,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-174",
     "table": "5.7",
     "session": "Вторник",
     "muscleGroup": "Плечи",
@@ -2285,7 +2285,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-175",
     "table": "5.7",
     "session": "Вторник",
     "muscleGroup": "Трапециевидные мышцы",
@@ -2298,7 +2298,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-176",
     "table": "5.7",
     "session": "Вторник",
     "muscleGroup": "Брюшной пресс",
@@ -2311,7 +2311,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-177",
     "table": "5.7",
     "session": "Вторник",
     "muscleGroup": "Брюшной пресс",
@@ -2324,7 +2324,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-178",
     "table": "5.7",
     "session": "Четверг",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2337,7 +2337,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-179",
     "table": "5.7",
     "session": "Четверг",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2350,7 +2350,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-180",
     "table": "5.7",
     "session": "Четверг",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2363,7 +2363,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-181",
     "table": "5.7",
     "session": "Четверг",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2376,7 +2376,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-182",
     "table": "5.7",
     "session": "Четверг",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -2389,7 +2389,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-183",
     "table": "5.7",
     "session": "Четверг",
     "muscleGroup": "Икроножные мышцы",
@@ -2402,7 +2402,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Связь взята из ранее утверждённого conservative deduplication map."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-184",
     "table": "5.7",
     "session": "Четверг",
     "muscleGroup": "Икроножные мышцы",
@@ -2415,7 +2415,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-185",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -2428,7 +2428,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-186",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -2441,7 +2441,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-187",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -2454,7 +2454,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-188",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Предплечья",
@@ -2468,7 +2468,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-189",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Предплечья",
@@ -2481,7 +2481,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-190",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -2494,7 +2494,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-191",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -2507,7 +2507,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-192",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -2520,7 +2520,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-193",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Брюшной пресс",
@@ -2533,7 +2533,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t57-p55-01",
+    "rowId": "stoppani-split-row-194",
     "table": "5.7",
     "session": "Пятница",
     "muscleGroup": "Брюшной пресс",
@@ -2546,7 +2546,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-195",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2559,7 +2559,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-196",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2573,7 +2573,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-197",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2586,7 +2586,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-198",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2599,7 +2599,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-199",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Грудь",
@@ -2612,7 +2612,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-200",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -2625,7 +2625,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-02",
+    "rowId": "stoppani-split-row-201",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -2639,7 +2639,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-202",
     "table": "5.8",
     "session": "Понедельник",
     "muscleGroup": "Брюшной пресс",
@@ -2652,7 +2652,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-203",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2665,7 +2665,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-204",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2678,7 +2678,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-205",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2691,7 +2691,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-206",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -2704,7 +2704,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-207",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -2717,7 +2717,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-208",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -2731,7 +2731,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-209",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -2744,7 +2744,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-210",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -2758,7 +2758,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Связь взята из ранее утверждённого conservative deduplication map."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-211",
     "table": "5.8",
     "session": "Вторник",
     "muscleGroup": "Икроножные мышцы",
@@ -2771,7 +2771,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-212",
     "table": "5.8",
     "session": "Среда",
     "muscleGroup": "Спина",
@@ -2784,7 +2784,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-213",
     "table": "5.8",
     "session": "Среда",
     "muscleGroup": "Спина",
@@ -2798,7 +2798,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-214",
     "table": "5.8",
     "session": "Среда",
     "muscleGroup": "Спина",
@@ -2811,7 +2811,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-215",
     "table": "5.8",
     "session": "Среда",
     "muscleGroup": "Спина",
@@ -2824,7 +2824,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-216",
     "table": "5.8",
     "session": "Среда",
     "muscleGroup": "Спина",
@@ -2837,7 +2837,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-217",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -2850,7 +2850,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-218",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -2864,7 +2864,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-219",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -2877,7 +2877,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-220",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -2890,7 +2890,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-221",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Плечи",
@@ -2903,7 +2903,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-222",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Трапециевидные мышцы",
@@ -2916,7 +2916,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-223",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Трапециевидные мышцы",
@@ -2930,7 +2930,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-224",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Брюшной пресс",
@@ -2943,7 +2943,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-225",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Брюшной пресс",
@@ -2957,7 +2957,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-226",
     "table": "5.8",
     "session": "Четверг",
     "muscleGroup": "Брюшной пресс",
@@ -2970,7 +2970,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-227",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -2983,7 +2983,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-228",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -2996,7 +2996,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-229",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -3009,7 +3009,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-230",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Трицепсы",
@@ -3022,7 +3022,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-231",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -3035,7 +3035,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-232",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -3048,7 +3048,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-233",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -3061,7 +3061,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-234",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Бицепсы",
@@ -3074,7 +3074,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-235",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Предплечья",
@@ -3087,7 +3087,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t58-p57-01",
+    "rowId": "stoppani-split-row-236",
     "table": "5.8",
     "session": "Пятница",
     "muscleGroup": "Предплечья",
@@ -3100,7 +3100,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-237",
     "table": "5.9",
     "session": "Понедельник 08:00",
     "muscleGroup": "Грудь",
@@ -3113,7 +3113,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-238",
     "table": "5.9",
     "session": "Понедельник 08:00",
     "muscleGroup": "Грудь",
@@ -3126,7 +3126,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-239",
     "table": "5.9",
     "session": "Понедельник 08:00",
     "muscleGroup": "Грудь",
@@ -3139,7 +3139,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-02",
+    "rowId": "stoppani-split-row-240",
     "table": "5.9",
     "session": "Понедельник 08:00",
     "muscleGroup": "Грудь",
@@ -3153,7 +3153,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-241",
     "table": "5.9",
     "session": "Понедельник 18:00",
     "muscleGroup": "Трицепсы",
@@ -3166,7 +3166,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-242",
     "table": "5.9",
     "session": "Понедельник 18:00",
     "muscleGroup": "Трицепсы",
@@ -3179,7 +3179,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-243",
     "table": "5.9",
     "session": "Понедельник 18:00",
     "muscleGroup": "Трицепсы",
@@ -3192,7 +3192,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-244",
     "table": "5.9",
     "session": "Понедельник 18:00",
     "muscleGroup": "Трицепсы",
@@ -3205,7 +3205,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-245",
     "table": "5.9",
     "session": "Понедельник 18:00",
     "muscleGroup": "Брюшной пресс",
@@ -3218,7 +3218,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-246",
     "table": "5.9",
     "session": "Понедельник 18:00",
     "muscleGroup": "Брюшной пресс",
@@ -3231,7 +3231,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-247",
     "table": "5.9",
     "session": "Вторник 08:00",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -3244,7 +3244,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-248",
     "table": "5.9",
     "session": "Вторник 08:00",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -3257,7 +3257,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-249",
     "table": "5.9",
     "session": "Вторник 08:00",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -3270,7 +3270,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-250",
     "table": "5.9",
     "session": "Вторник 08:00",
     "muscleGroup": "Четырёхглавые мышцы бедра",
@@ -3283,7 +3283,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-251",
     "table": "5.9",
     "session": "Вторник 18:00",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -3296,7 +3296,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-252",
     "table": "5.9",
     "session": "Вторник 18:00",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -3309,7 +3309,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-253",
     "table": "5.9",
     "session": "Вторник 18:00",
     "muscleGroup": "Двуглавые мышцы бедра",
@@ -3322,7 +3322,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-254",
     "table": "5.9",
     "session": "Вторник 18:00",
     "muscleGroup": "Икроножные мышцы",
@@ -3335,7 +3335,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-255",
     "table": "5.9",
     "session": "Вторник 18:00",
     "muscleGroup": "Икроножные мышцы",
@@ -3348,7 +3348,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-256",
     "table": "5.9",
     "session": "Четверг 08:00",
     "muscleGroup": "Плечи",
@@ -3361,7 +3361,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-257",
     "table": "5.9",
     "session": "Четверг 08:00",
     "muscleGroup": "Плечи",
@@ -3374,7 +3374,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-258",
     "table": "5.9",
     "session": "Четверг 08:00",
     "muscleGroup": "Плечи",
@@ -3387,7 +3387,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-259",
     "table": "5.9",
     "session": "Четверг 08:00",
     "muscleGroup": "Плечи",
@@ -3400,7 +3400,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-260",
     "table": "5.9",
     "session": "Четверг 18:00",
     "muscleGroup": "Трапециевидные мышцы",
@@ -3413,7 +3413,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-261",
     "table": "5.9",
     "session": "Четверг 18:00",
     "muscleGroup": "Трапециевидные мышцы",
@@ -3426,7 +3426,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-262",
     "table": "5.9",
     "session": "Четверг 18:00",
     "muscleGroup": "Брюшной пресс",
@@ -3439,7 +3439,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-263",
     "table": "5.9",
     "session": "Четверг 18:00",
     "muscleGroup": "Брюшной пресс",
@@ -3452,7 +3452,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-264",
     "table": "5.9",
     "session": "Пятница 08:00",
     "muscleGroup": "Спина",
@@ -3465,7 +3465,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-265",
     "table": "5.9",
     "session": "Пятница 08:00",
     "muscleGroup": "Спина",
@@ -3478,7 +3478,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-266",
     "table": "5.9",
     "session": "Пятница 08:00",
     "muscleGroup": "Спина",
@@ -3491,7 +3491,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-267",
     "table": "5.9",
     "session": "Пятница 08:00",
     "muscleGroup": "Спина",
@@ -3504,7 +3504,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-268",
     "table": "5.9",
     "session": "Пятница 18:00",
     "muscleGroup": "Бицепсы",
@@ -3517,7 +3517,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-269",
     "table": "5.9",
     "session": "Пятница 18:00",
     "muscleGroup": "Бицепсы",
@@ -3530,7 +3530,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-270",
     "table": "5.9",
     "session": "Пятница 18:00",
     "muscleGroup": "Бицепсы",
@@ -3543,7 +3543,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-271",
     "table": "5.9",
     "session": "Пятница 18:00",
     "muscleGroup": "Бицепсы",
@@ -3556,7 +3556,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-272",
     "table": "5.9",
     "session": "Пятница 18:00",
     "muscleGroup": "Предплечья",
@@ -3569,7 +3569,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "mappingNote": "Единственное точное совпадение нормализованного названия; техника и вариант оборудования отдельно не подтверждались."
   },
   {
-    "rowId": "stoppani-t59-p58-01",
+    "rowId": "stoppani-split-row-273",
     "table": "5.9",
     "session": "Пятница 18:00",
     "muscleGroup": "Предплечья",
