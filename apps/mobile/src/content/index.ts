@@ -152,3 +152,5 @@ export type { StoppaniNormalizedExercise } from "./stoppani-quarter3-normalized"
 
 export { stoppaniAdditionalNormalizedExercises, stoppaniAdditionalNormalizationNotes } from "./stoppani-additional-normalized";
 export type { StoppaniAdditionalNormalizedExercise } from "./stoppani-additional-normalized";
+
+export { stoppaniNormalizedExerciseCatalogue, stoppaniNormalizedCatalogueAudit } from "./stoppani-normalized-catalogue";
