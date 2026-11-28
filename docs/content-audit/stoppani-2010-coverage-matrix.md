@@ -11,9 +11,9 @@ Jim Stoppani, *Мышцы и сила. Большая энциклопедия*,
 | Printed/PDF pages | Source section | Current project representation | State / remaining work |
 |---|---|---|---|
 | 1–8 | Front matter and contents | Bibliographic details in source modules and audit | Bibliographic extraction exists; several blank leaves visually checked |
-| 9–14 | Chapter 1 — key concepts | No dedicated chapter module | **Not yet structured**; extract definitions of strength types, muscle actions, and SAID principle from the source |
-| 15–24 | Chapter 2 — training variables | No dedicated chapter module | **Not yet structured**; extract program variables, loading, repetition ranges, rest, speed, and recovery exactly as presented |
-| 25–30 | Chapter 3 — training cycles | No dedicated chapter module | **Not yet structured**; extract linear, reverse-linear, undulating periodization and cycle examples; tables need page-level checks |
+| 9–14 | Chapter 1 — key concepts | `stoppani-foundations.ts` | Structured source notes added; text-layer checked. Figure 1.1 visual details are not independently transcribed beyond text captions. |
+| 15–24 | Chapter 2 — training variables | `stoppani-foundations.ts` | Seven programming variables and the source tables are structured; PDF page 24 is blank. Some details are summarized rather than fully transcribed. |
+| 25–30 | Chapter 3 — training cycles | `stoppani-foundations.ts` | Classic, reverse-linear and undulating models plus key cycle tables structured from text layer; source values remain author examples, not recommendations. |
 | 31–40 | Chapter 4 — equipment | Partial taxonomy in `stoppani-hypertrophy-programs.ts` (mainly pp. 41–45); some later equipment terms appear in content | **Incomplete**; add equipment families and source-backed descriptions from pp. 31–40, then reconcile with existing taxonomy |
 | 41–45 | Chapter 4 — equipment (continuation) | `stoppaniEquipmentTaxonomy` in `stoppani-hypertrophy-programs.ts` | Structured draft exists; verify taxonomy coverage and table/figure details |
 | 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts` | Structured draft exists; page 46 is blank; verify all table references and terminology |
@@ -46,3 +46,16 @@ The eight image-caption examples on p. 187 are kept in `stoppani-static-training
 ## Editorial state
 
 All newly extracted Stoppani content remains `draft` unless a specific item states otherwise. `image_checked` or `text_checked` means only that the source transcription was checked; it is not an expert endorsement, a medical review, or confirmation that a method is appropriate for every user.
+
+
+## Update — Chapters 1–3 structured
+
+On 2026-11-28, `apps/mobile/src/content/stoppani-foundations.ts` was added and exported from the content index. It contains:
+- definitions distinguishing resistance training, strength training and weight training;
+- the seven strength types listed by the author;
+- concentric, eccentric and isometric muscle work, plus the author's RM terminology;
+- six training principles, including SAID and progressive overload;
+- the seven programming variables discussed in Chapter 2;
+- the three periodization models and selected source tables from Chapter 3.
+
+Verification is based on the PDF text layer for pages 9–23 and 25–30. Page 24 is blank. The material is source-checked at transcription level only; no independent evidence review or expert review has been performed. The full weekly day-by-day values in table 3.5 are not duplicated into the module; the source remains the authority for that detailed example.
