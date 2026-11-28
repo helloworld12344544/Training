@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from "react";
 import { SafeAreaView, ScrollView, StatusBar, StyleSheet, Text, TextInput, TouchableOpacity, View, Alert } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Ionicons } from "@expo/vector-icons";
+import { stoppaniCalfExercises } from "./src/content/stoppani-calf-exercises";
 
 const C={bg:"#090B0F",panel:"#12161E",panel2:"#191F29",line:"#252D39",text:"#F4F6F8",muted:"#8792A2",dim:"#586273",lime:"#C8F169",limeSoft:"#26351B"};
 type Tab="today"|"train"|"progress";
@@ -10,7 +11,7 @@ type Exercise={id:string;name:string;muscles:string;sets:SetRow[]};
 type SavedSession={id:string;title:string;date:string;completed:number;total:number};
 const KEY="@muscle-map/workout-history-v1";
 const plans=[{id:"upper",title:"Upper body strength",meta:"CHEST · BACK · SHOULDERS",time:"55 MIN"},{id:"lower",title:"Lower body foundation",meta:"LEGS · GLUTES · CORE",time:"50 MIN"},{id:"full",title:"Full body express",meta:"FULL BODY",time:"30 MIN"}];
-const library=[{name:"Barbell bench press",muscles:"Chest · Triceps · Front delts"},{name:"Lat pulldown",muscles:"Lats · Biceps"},{name:"Seated cable row",muscles:"Mid back · Biceps"},{name:"Dumbbell shoulder press",muscles:"Shoulders · Triceps"},{name:"Goblet squat",muscles:"Quadriceps · Glutes"},{name:"Romanian deadlift",muscles:"Hamstrings · Glutes"},{name:"Plank",muscles:"Core"},{name:"Dumbbell biceps curl",muscles:"Biceps"}];
+const library=[{name:"Barbell bench press",muscles:"Chest · Triceps · Front delts"},{name:"Lat pulldown",muscles:"Lats · Biceps"},{name:"Seated cable row",muscles:"Mid back · Biceps"},{name:"Dumbbell shoulder press",muscles:"Shoulders · Triceps"},{name:"Goblet squat",muscles:"Quadriceps · Glutes"},{name:"Romanian deadlift",muscles:"Hamstrings · Glutes"},{name:"Plank",muscles:"Core"},{name:"Dumbbell biceps curl",muscles:"Biceps"},...stoppaniCalfExercises.map(x=>({name:x.name,muscles:"Calves · Jim Stoppani"}))];
 const id=()=>Math.random().toString(36).slice(2,9);
 const exercise=(name:string,muscles:string):Exercise=>({id:id(),name,muscles,sets:[1,2,3].map(()=>({id:id(),reps:"10",weight:"",done:false}))});
 function Eyebrow({children}:{children:React.ReactNode}){return <Text style={s.eyebrow}>{children}</Text>}
