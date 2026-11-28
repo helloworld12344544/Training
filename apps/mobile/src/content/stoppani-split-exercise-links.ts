@@ -2033,9 +2033,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "54",
     "sets": 3,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-289-tyaga-ganteli-odnoy-rukoy",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подтверждено по каталогу на с. 289: тяга гантели одной рукой. Единственное число в карточке описывает используемый снаряд; таблица формулирует тот же односторонний вариант."
   },
   {
     "rowId": "stoppani-split-row-156",
@@ -2137,9 +2137,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "55",
     "sets": 3,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-250-zhim-shtangi-v-trenazhere-smita-na-gorizontalnoy-skame",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подтверждено по каталогу на с. 250: жим штанги в тренажёре Смита на горизонтальной скамье. Формулировка таблицы описывает тот же снаряд и положение скамьи."
   },
   {
     "rowId": "stoppani-split-row-164",
@@ -2267,9 +2267,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "55",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-278-podem-ruki-na-nizhnem-bloke-cherez-storonu",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подтверждено по каталогу на с. 278: подъём руки на нижнем блоке через сторону. Таблица уточняет одностороннее выполнение; вариант совпадает по траектории и оборудованию."
   },
   {
     "rowId": "stoppani-split-row-174",
@@ -2806,9 +2806,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "57",
     "sets": 3,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-289-tyaga-ganteli-odnoy-rukoy",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подтверждено по каталогу на с. 289: тяга гантели одной рукой. Единственное число в карточке описывает используемый снаряд; таблица формулирует тот же односторонний вариант."
   },
   {
     "rowId": "stoppani-split-row-215",
