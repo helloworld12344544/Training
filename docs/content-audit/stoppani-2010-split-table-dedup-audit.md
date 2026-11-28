@@ -73,3 +73,7 @@ Exact title equality is only a catalogue linkage signal; it is not a claim that 
 ## Manual review queue
 
 The unresolved links are inventoried by frequency and source table/page in `docs/content-audit/stoppani-2010-split-exercise-link-review-queue.md`. The queue contains 149 rows across 74 distinct labels. It is a review aid only; it does not approve candidate canonical links or change any unresolved row.
+
+### First manual link review
+
+The first 23 unresolved rows across three frequent labels were checked against the original catalogue pages: seated calf raises (10), barbell overhead press (7), and lying leg curls (6). The catalogue shows multiple equipment/posture variants for each generic table label, so all 23 remain unlinked rather than being assigned a guessed canonical ID. Details and source-page evidence are recorded in `stoppani-2010-split-exercise-link-review-queue.md`.
