@@ -88,7 +88,7 @@ Use the shared `ExerciseContent` interface in `packages/shared-types/src/index.t
 
 - Page 187 captions are now transcribed; the photographs do not provide enough evidence to infer hold duration, joint angles, or loading.
 - The table value 1.25 kg = 7 lb is a likely printed error and remains quarantined.
-- The whole catalog has not yet been mechanically converted into individual `ExerciseContent` records.
+- The whole catalog has not yet been mechanically converted into individual `ExerciseContent` records. A first image-verified batch of eight static-training variants from page 187 is now represented in `stoppani-static-training-exercises.ts` and exported from the content index; all remain `draft`.
 - Duplicate detection must compare normalized names plus variant attributes; exact-string matching alone would create false merges.
 - Previously processed ranges 1–10, 91–170, 171–274, and 275–401 still need a systematic page-to-record traceability pass. Earlier ranges 11–90 have not been comprehensively re-audited.
 
