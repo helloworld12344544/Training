@@ -64,3 +64,18 @@ This is a repeated presentation of a catalogue item as a technique example, not 
 - Ambiguous candidates deliberately left separate pending page comparison.
 - No destructive merges or deletions performed.
 - No typecheck, unit test, or app build has been run in this pass.
+
+
+## Normalization batch status — 2026-11-28
+
+Two typed normalized catalogue batches have now been added:
+- `stoppani-quarter3-normalized.ts`: 143 records for pp. 275–378.
+- `stoppani-additional-normalized.ts`: 73 records for chest/shoulder pp. 248–274 and abdominal/full-body pp. 379–401. Repeated technique-example entries were excluded from the 73-card count.
+
+Total newly normalized catalogue entries in these two batches: **216**. All remain `draft`. Names and page locators are source-derived. Equipment is filled only where explicitly identifiable in the title; no muscle roles, movement patterns, setup, or execution steps are invented. The normalized files are exported from `apps/mobile/src/content/index.ts`.
+
+This does not yet mean the entire book catalogue is normalized: earlier sections and the dedicated calf cards still need a unified registry/migration map. Existing calf-card IDs are preserved. Six source labels in the later calf catalogue map to those existing cards as documented above; they are not counted as new normalized cards.
+
+The static-training page-187 set remains its own eight-record batch because those are isometric execution examples, not duplicates of dynamic variants.
+
+No destructive deletion or ID migration was performed. Typecheck/build/tests remain unrun.
