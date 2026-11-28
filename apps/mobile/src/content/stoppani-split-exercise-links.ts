@@ -1460,9 +1460,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "53",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-279-razvedenie-ganteley-v-naklone",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подъём гантелей через стороны в наклоне соответствует записи каталога «Разведение гантелей в наклоне» на с. 279. Не связывать с отдельными вариантами с опорой или лёжа грудью на наклонной скамье (с. 280)."
   },
   {
     "rowId": "stoppani-split-row-112",
@@ -2176,9 +2176,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "55",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-139-svedenie-ruk-v-trenazhere",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Формулировка «Сведение рук в тренажёре „Бабочка“» указывает на машинный вариант сведения рук для грудных мышц; карточка каталога «Сведение рук в тренажёре» на с. 139 фиксирует тот же вариант. Не путать с обратным разведением на «Бабочке» для задней части плеч."
   },
   {
     "rowId": "stoppani-split-row-167",
@@ -2280,9 +2280,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "55",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-279-razvedenie-ganteley-v-naklone",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подъём гантелей через стороны в наклоне соответствует записи каталога «Разведение гантелей в наклоне» на с. 279. Не связывать с отдельными вариантами с опорой или лёжа грудью на наклонной скамье (с. 280)."
   },
   {
     "rowId": "stoppani-split-row-175",
@@ -3395,9 +3395,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "58",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-279-razvedenie-ganteley-v-naklone",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подъём гантелей через стороны в наклоне соответствует записи каталога «Разведение гантелей в наклоне» на с. 279. Не связывать с отдельными вариантами с опорой или лёжа грудью на наклонной скамье (с. 280)."
   },
   {
     "rowId": "stoppani-split-row-260",
@@ -3586,7 +3586,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
 export const stoppaniSplitExerciseLinkAudit = {
   sourceRows: 273,
   exactNameMatches: 121,
-  confirmedExistingMappings: 3,
-  manualReviewRequired: 149,
+  confirmedExistingMappings: 14,
+  manualReviewRequired: 138,
   policy: "No fuzzy matching; no automatic merge; unresolved links remain null."
 } as const;
