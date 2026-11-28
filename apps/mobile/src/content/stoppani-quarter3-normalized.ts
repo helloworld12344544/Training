@@ -16,7 +16,6 @@ export const stoppaniQuarter3NormalizedExercises: StoppaniNormalizedExercise[] =
     "aliases": [],
     "category": "strength",
     "equipment": [
-      "barbell",
       "cable"
     ],
     "summary": {},
