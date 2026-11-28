@@ -142,3 +142,5 @@ export {
   stoppaniAuthorAndEditionNotes,
   stoppaniBookCompletionNotes
 } from "./stoppani-abs-fullbody-glossary-final";
+
+export { stoppaniStaticTrainingSource, stoppaniStaticTrainingExercises } from "./stoppani-static-training-exercises";
