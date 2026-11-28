@@ -167,7 +167,9 @@ export { stoppaniProgrammingPrinciplesSource, stoppaniHypertrophyProgrammingPrin
 
 export {
   stoppaniSplitTablesSource,
+  stoppaniTable51BeginnerFullBodyExercises,
   stoppaniTable52ExperiencedFullBodyExercises,
+  stoppaniTable53ExperiencedUpperLowerExercises,
   stoppaniTable54TwoDayExercises,
   stoppaniTable55ThreeDayExercises,
   stoppaniTable56FourDayExercises,
