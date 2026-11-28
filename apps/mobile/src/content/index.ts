@@ -60,3 +60,10 @@ export {
   stoppaniSequentialTrainingIntro
 } from "./stoppani-exercise-variation";
 export type { StoppaniExerciseVariation } from "./stoppani-exercise-variation";
+
+export {
+  stoppaniTrainingCyclesSource,
+  stoppaniFrequencyMethods,
+  stoppaniLongTermPrograms,
+  stoppaniPages121to130KeyPoints
+} from "./stoppani-training-cycles";
