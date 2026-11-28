@@ -76,3 +76,16 @@ export {
   stoppaniPages131to140KeyPoints
 } from "./stoppani-fatloss-strength";
 export type { StoppaniProgramPhase } from "./stoppani-fatloss-strength";
+
+export {
+  stoppaniSpecializationProgramsSource,
+  stoppaniSuperpumpContinuation,
+  stoppaniChestSpecialization,
+  stoppaniLegSpecialization,
+  stoppaniCalfSpecialization,
+  stoppaniArmSpecialization,
+  stoppaniBackSpecialization,
+  stoppaniShoulderSpecialization,
+  stoppaniPages141to150KeyPoints
+} from "./stoppani-specialization-programs";
+export type { StoppaniSpecializationProgram } from "./stoppani-specialization-programs";
