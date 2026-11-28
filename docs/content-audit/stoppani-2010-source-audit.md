@@ -151,3 +151,17 @@ A second pass compared the exact table text on PDF pages 65 and 75 with the stru
 - **Table 5.10, p. 61:** the Smith-machine substitution footnote is preserved in the chest guide's source notes.
 
 These changes improve transcription fidelity only. They do not validate the author's programming as current evidence-based guidance or an individualized prescription.
+
+
+### Chapter 5 follow-up verification — tables 5.13–5.18 and split tables 5.8–5.9 — 2026-11-28
+
+The original PDF text layer was re-extracted for pp. 47–60 and 67–79. Structured records were checked and corrected as follows:
+
+- **Table 5.13, pp. 67–68 (triceps):** the three-exercise sequence is one compound movement, one overhead or lying extension, then an arm-at-side extension. For four exercises, the third is the alternate overhead/lying extension and the fourth is the arm-at-side extension. The four-exercise conditional branch is now explicit.
+- **Table 5.14, pp. 69–70 (biceps):** for three exercises, the sequence is reverse-grip curl, one long- or short-head emphasis, and brachialis exercise. For four exercises, the third movement emphasizes the other biceps head and the fourth trains brachialis. The previous generic ordering has been made explicit.
+- **Table 5.15, pp. 71–72 (forearms):** the 3-, 4-, 5-day and twice-daily variants use two exercises / 4–8 total sets, one wrist-flexion and one wrist-extension movement, alternating their order between sessions and varying movement types. The table permits omitting separate forearm work for whole-body and upper/lower or two-day splits as described in the surrounding text.
+- **Table 5.17, pp. 76–77 (hamstrings/glutes):** confirmed 1 / 2–4, 2 / 4–8, 2 / 4–8, then 2–3 / 4–12 for four-day, five-day and twice-daily splits. The second exercise remains a knee-flexion movement whether the session uses two or three exercises; the third is another knee-flexion movement when present.
+- **Table 5.18, pp. 78–79 (calves):** confirmed 1 / 3–6, 2 / 6–10, 2 / 6–10, then 2–3 / 6–12 for four-day, five-day and twice-daily splits. When three exercises are used, the second is another gastrocnemius-focused exercise and the third is soleus-focused; the source also suggests occasionally starting with the soleus exercise.
+- **Tables 5.8 and 5.9, pp. 56–58:** the split framework now records the exact day-by-day muscle-group distribution for the five-day split and the morning/evening schedule for the twice-daily split. The full exercise, set and repetition lists have not yet been transcribed into structured records.
+
+These are source-fidelity checks against the Russian 2010 edition's text layer. They do not validate the author's anatomical explanations or programming recommendations as current evidence-based guidance.
