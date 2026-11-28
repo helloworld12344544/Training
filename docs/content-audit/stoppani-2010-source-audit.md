@@ -176,3 +176,8 @@ Pages 57 and 58 were rendered at high resolution and visually checked against th
 - Repeated exercise names in the source are retained as separate rows rather than deduplicated.
 - Where table 5.8 leaves a set-count cell blank for a consecutive exercise, the structured value is `null` and a transcription note explains that the printed cell was blank. No set count is inferred from a neighboring row.
 - All rows remain `draft`. The source table transcription is image-checked; this does not mean the exercise selection or high-volume schedules are endorsed as current recommendations.
+
+
+### Full structured transcription of table 5.2 — 2026-11-28
+
+Page 49 was rendered at high resolution and visually checked. The experienced full-body split (table 5.2) is now represented in `stoppani-split-table-exercises.ts` with all 25 visible exercise rows across Monday, Wednesday and Friday, including the printed set and repetition values. The source lists the exercises without a separate muscle-group column for each row; the structured rows therefore use the neutral group label “Все основные группы” rather than assigning an inferred muscle group to every exercise. All rows remain draft.
