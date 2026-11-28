@@ -179,3 +179,5 @@ export {
   stoppaniSplitTableExerciseRows
 } from "./stoppani-split-table-exercises";
 export type { StoppaniSplitTableExercise } from "./stoppani-split-table-exercises";
+
+export { stoppaniSplitExerciseLinks, stoppaniSplitExerciseLinkAudit } from "./stoppani-split-exercise-links";
