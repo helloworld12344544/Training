@@ -16,9 +16,9 @@ The following PDF pages have no usable text layer. Visual inspection separates g
 | PDF page | Visual result | Editorial action |
 |---:|---|---|
 | 6, 8, 24, 46 | White/blank page | No exercise content to recover |
-| 81 | Anatomical drawing and exercise/photo panels | Image content exists; preserve as image-dependent source, not OCR text |
+| 81 | Anatomical drawing plus three abdominal exercise panels (a–c) | Caption transcribed below; retain image reference and do not infer beyond caption |
 | 168 | White/blank page | No text to recover |
-| 187 | Exercise-photo panel with multiple images and captions | Needs manual image/caption transcription before claiming complete coverage |
+| 187 | Eight static-training photo examples with readable captions | Captions manually transcribed below; page is image-checked |
 | 246 | White/blank page | No text to recover |
 | 264 | White/blank page | No text to recover |
 | 282 | White/blank page | No text to recover |
@@ -30,7 +30,30 @@ The following PDF pages have no usable text layer. Visual inspection separates g
 | 402, 404 | White/blank pages | No text to recover |
 | 410 | White/blank page | No text to recover |
 
-Pages 187 and 81 are not missing pages: they are image-led pages. Page 187 must be manually transcribed from the original captions before that section can be marked source-checked. The 2010 PDF itself contains multiple blank/near-blank leaves; a missing OCR text block is not automatically missing book content.
+Pages 187 and 81 are not missing pages: they are image-led pages.
+
+### Page 81 — figure 5.11 caption
+The printed caption identifies:
+- (a) задние прямые мышцы живота тренируются при помощи сгибания туловища;
+- (b) наружные и внутренние косые мышцы живота тренируются при помощи поворота туловища;
+- (c) поперечные мышцы живота, расположенные под прямыми и косыми мышцами живота, тренируются при помощи подъёма ног в положении лёжа.
+
+The figure labels are visible, but this transcription is limited to the printed caption. It is not a complete anatomical review and does not authorize additional muscle-role claims.
+
+### Page 187 — «Примеры позиций статического тренинга»
+Eight captions are readable:
+1. Статический жим штанги на горизонтальной скамье.
+2. Статическое приседание.
+3. Статическая становая тяга.
+4. Статический жим штанги над головой.
+5. Статическая тяга на тросовом тренажёре в положении сидя.
+6. Статический трицепсовый жим вниз.
+7. Статическое сгибание рук со штангой.
+8. Статический подъём на носки в положении стоя.
+
+Treat these as static/isometric execution examples associated with their respective movement families, not as eight wholly unrelated base movements. Preserve each exact source caption as an alias/source label. The image alone does not specify hold duration, joint angle, loading prescription, or progression.
+
+The 2010 PDF itself contains multiple blank/near-blank leaves; a missing OCR text block is not automatically missing book content.
 
 ## Confirmed table issue — page 403
 
@@ -63,7 +86,7 @@ Use the shared `ExerciseContent` interface in `packages/shared-types/src/index.t
 
 ## Known limitations still open
 
-- Page 187 captions and visual details have not yet been fully transcribed.
+- Page 187 captions are now transcribed; the photographs do not provide enough evidence to infer hold duration, joint angles, or loading.
 - The table value 1.25 kg = 7 lb is a likely printed error and remains quarantined.
 - The whole catalog has not yet been mechanically converted into individual `ExerciseContent` records.
 - Duplicate detection must compare normalized names plus variant attributes; exact-string matching alone would create false merges.
