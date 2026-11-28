@@ -79,3 +79,8 @@ This does not yet mean the entire book catalogue is normalized: earlier sections
 The static-training page-187 set remains its own eight-record batch because those are isometric execution examples, not duplicates of dynamic variants.
 
 No destructive deletion or ID migration was performed. Typecheck/build/tests remain unrun.
+
+
+### Седьмой этап ручной проверки связей
+
+Повторно проверены варианты жима на горизонтальной, наклонной и обратнонаклонной скамье, жим в Смите и скрещивание рук на блоках. Для ряда названий таблиц не указан снаряд; в каталоге соответствующие движения разделены по штанге, гантелям, тренажёру, положению скамьи или положению тела. Новых связей не добавлено, неоднозначные строки оставлены без canonical ID. Полный разбор — в `stoppani-2010-split-exercise-link-review-queue.md`.
