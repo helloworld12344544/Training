@@ -67,3 +67,12 @@ export {
   stoppaniLongTermPrograms,
   stoppaniPages121to130KeyPoints
 } from "./stoppani-training-cycles";
+
+export {
+  stoppaniFatLossAndStrengthSource,
+  stoppaniLeanMassProgram,
+  stoppaniVolumeAndStrengthProgram,
+  stoppaniSuperpumpProgramIntro,
+  stoppaniPages131to140KeyPoints
+} from "./stoppani-fatloss-strength";
+export type { StoppaniProgramPhase } from "./stoppani-fatloss-strength";
