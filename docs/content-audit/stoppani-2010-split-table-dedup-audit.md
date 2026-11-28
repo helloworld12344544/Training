@@ -81,3 +81,7 @@ The first 23 unresolved rows across three frequent labels were checked against t
 ### Second manual link review
 
 A further 25 unresolved rows across five labels were checked against the original exercise catalogue (pp. 266–270, 314–325, 328–340, 348–352): barbell curls (6), squats (5), lying triceps extensions (5), triceps pushdowns (5), and dumbbell overhead presses (4). Each generic split-table label covers multiple catalogue variants, so none was assigned a guessed canonical ID. Detailed variants and row IDs are recorded in `stoppani-2010-split-exercise-link-review-queue.md`.
+
+### Third manual link review
+
+Three specific biceps-program rows were linked to matching catalogue cards after checking the source wording and catalogue entries: one incline-bench curl row (catalogue p. 331) and two seated hammer-curl rows (catalogue p. 339). A distinct prone-on-incline-bench curl row remains unlinked because its body position differs. The registry records these as `confirmed_existing_mapping`; details and row IDs are in the review queue.
