@@ -193,3 +193,13 @@ Pages 51 and 53–55 were rendered at high resolution and visually checked again
 - **Table 5.7, p. 55:** four-day split pairing antagonist groups — 32 exercise rows.
 
 The source's grouping and exercise names are retained as printed, including its terminology for movements. Two repetition cells are not reliably legible in the scan (standing calf raise in table 5.6; first wrist-curl row in table 5.7). These are marked `неразборчиво` with transcription notes instead of guessed values. All entries remain `draft`. This is a source transcription check, not expert review or endorsement of the programs as current individualized training recommendations.
+
+
+### Full structured transcription of split tables 5.1 and 5.3 — 2026-11-28
+
+Pages 48 and 50 were rendered at high resolution and visually checked against the printed Russian edition.
+
+- **Table 5.1, p. 48:** beginner full-body session; all 8 exercise rows, set counts and repetition ranges are now represented.
+- **Table 5.3, p. 50:** experienced upper/lower full-body split; all 36 exercise rows are represented across Monday (upper body), Tuesday (lower body), Thursday (upper body) and Friday (lower body). Muscle-group labels, exercise names, set counts and repetition ranges follow the printed table.
+
+The records were added to `stoppani-split-table-exercises.ts` and exported from the content index. They remain draft and source-attributed. This verifies transcription only; it does not constitute contemporary evidence review or an individualized training recommendation.
