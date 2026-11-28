@@ -148,3 +148,8 @@ Page 49 was rendered at high resolution and visually checked. The 25 exercise ro
 ## Update — Full split tables 5.4–5.7 transcribed
 
 On 2026-11-28, the printed pages for tables 5.4 (p. 51), 5.5 (p. 53), 5.6 (p. 54) and 5.7 (p. 55) were rendered and visually checked. The exercise-row registry now includes all visible rows, session labels, muscle-group labels, set counts, repetition ranges and page locators. The four tables contain 36, 25, 32 and 32 rows respectively. Two repetition cells remain explicitly unresolved because the scan is not legible; neither was inferred. Named exports were added to the content index. All records remain draft; no build or test result is implied by this content update.
+
+
+## Update — Full split tables 5.1 and 5.3 transcribed
+
+Pages 48 and 50 were rendered and visually checked. Table 5.1 (beginner full-body session) contributes 8 structured exercise rows; table 5.3 (experienced upper/lower full-body split) contributes 36 rows across four training days. The module and content index now export both tables. Combined with tables 5.2 and 5.4–5.9, the exercise-row registry covers every split exercise table in Chapter 5. All entries remain draft; source transcription is not expert review or validation of training efficacy.
