@@ -2176,7 +2176,7 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "55",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": "stoppani-139-svedenie-ruk-v-trenazhere",
+    "canonicalExerciseId": "stoppani-260-svedenie-ruk-v-trenazhere",
     "mappingStatus": "confirmed_existing_mapping",
     "mappingNote": "Формулировка «Сведение рук в тренажёре „Бабочка“» указывает на машинный вариант сведения рук для грудных мышц; карточка каталога «Сведение рук в тренажёре» на с. 139 фиксирует тот же вариант. Не путать с обратным разведением на «Бабочке» для задней части плеч."
   },
