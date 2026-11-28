@@ -156,3 +156,6 @@ export type { StoppaniAdditionalNormalizedExercise } from "./stoppani-additional
 export { stoppaniNormalizedExerciseCatalogue, stoppaniNormalizedCatalogueAudit } from "./stoppani-normalized-catalogue";
 
 export { stoppaniFoundationsSource, stoppaniStrengthDefinitions, stoppaniMuscleWorkTypes, stoppaniTrainingPrinciples, stoppaniWorkoutVariables, stoppaniPeriodization } from "./stoppani-foundations";
+
+export { stoppaniEquipmentSource, stoppaniEquipmentClassification, stoppaniEquipmentCatalogue, stoppaniEquipmentCatalogueAudit } from "./stoppani-equipment-catalogue";
+export type { StoppaniEquipmentItem, StoppaniEquipmentGroup } from "./stoppani-equipment-catalogue";
