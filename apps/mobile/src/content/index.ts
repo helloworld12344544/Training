@@ -164,3 +164,11 @@ export { stoppaniSplitFrameworksSource, stoppaniSplitFrameworks, stoppaniSplitSe
 export type { StoppaniSplitFramework } from "./stoppani-split-frameworks";
 
 export { stoppaniProgrammingPrinciplesSource, stoppaniHypertrophyProgrammingPrinciples, stoppaniSplitProgressionByExperience, stoppaniAuthorClaimCautions } from "./stoppani-programming-principles";
+
+export {
+  stoppaniSplitTablesSource,
+  stoppaniTable58FiveDayExercises,
+  stoppaniTable59TwiceDailyExercises,
+  stoppaniSplitTableExerciseRows
+} from "./stoppani-split-table-exercises";
+export type { StoppaniSplitTableExercise } from "./stoppani-split-table-exercises";
