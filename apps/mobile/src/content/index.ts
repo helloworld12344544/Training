@@ -154,3 +154,5 @@ export { stoppaniAdditionalNormalizedExercises, stoppaniAdditionalNormalizationN
 export type { StoppaniAdditionalNormalizedExercise } from "./stoppani-additional-normalized";
 
 export { stoppaniNormalizedExerciseCatalogue, stoppaniNormalizedCatalogueAudit } from "./stoppani-normalized-catalogue";
+
+export { stoppaniFoundationsSource, stoppaniStrengthDefinitions, stoppaniMuscleWorkTypes, stoppaniTrainingPrinciples, stoppaniWorkoutVariables, stoppaniPeriodization } from "./stoppani-foundations";
