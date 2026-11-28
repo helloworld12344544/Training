@@ -14,8 +14,8 @@ Jim Stoppani, *Мышцы и сила. Большая энциклопедия*,
 | 9–14 | Chapter 1 — key concepts | `stoppani-foundations.ts` | Structured source notes added; text-layer checked. Figure 1.1 visual details are not independently transcribed beyond text captions. |
 | 15–24 | Chapter 2 — training variables | `stoppani-foundations.ts` | Seven programming variables and the source tables are structured; PDF page 24 is blank. Some details are summarized rather than fully transcribed. |
 | 25–30 | Chapter 3 — training cycles | `stoppani-foundations.ts` | Classic, reverse-linear and undulating models plus key cycle tables structured from text layer; source values remain author examples, not recommendations. |
-| 31–40 | Chapter 4 — equipment | Partial taxonomy in `stoppani-hypertrophy-programs.ts` (mainly pp. 41–45); some later equipment terms appear in content | **Incomplete**; add equipment families and source-backed descriptions from pp. 31–40, then reconcile with existing taxonomy |
-| 41–45 | Chapter 4 — equipment (continuation) | `stoppaniEquipmentTaxonomy` in `stoppani-hypertrophy-programs.ts` | Structured draft exists; verify taxonomy coverage and table/figure details |
+| 31–40 | Chapter 4 — equipment | `stoppani-equipment-catalogue.ts` | 69-item equipment and accessory registry covers pp. 31–45; legacy taxonomy IDs are mapped. All entries remain draft. |
+| 41–45 | Chapter 4 — equipment (continuation) | `stoppani-equipment-catalogue.ts` and legacy `stoppaniEquipmentTaxonomy` | Unified registry now covers variable resistance, isokinetic and nonstandard devices; legacy export retained for compatibility and mapped to canonical IDs. |
 | 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts` | Structured draft exists; page 46 is blank; verify all table references and terminology |
 | 61–70 | Chapter 5 — muscle-group programming | `stoppani-muscle-programming.ts` | Structured draft exists; image/table verification is not equivalent to expert review |
 | 71–80 | Chapter 5 — lower body and core | `stoppani-lower-body-core.ts` | Structured draft exists; figure 5.11 on p. 81 is image-checked separately |
@@ -59,3 +59,18 @@ On 2026-11-28, `apps/mobile/src/content/stoppani-foundations.ts` was added and e
 - the three periodization models and selected source tables from Chapter 3.
 
 Verification is based on the PDF text layer for pages 9–23 and 25–30. Page 24 is blank. The material is source-checked at transcription level only; no independent evidence review or expert review has been performed. The full weekly day-by-day values in table 3.5 are not duplicated into the module; the source remains the authority for that detailed example.
+
+
+## Update — Chapter 4 equipment catalogue
+
+On 2026-11-28, `apps/mobile/src/content/stoppani-equipment-catalogue.ts` was added and exported. It contains 69 unique records from pp. 31–45, grouped according to the book's four high-level categories:
+- constant resistance;
+- variable resistance;
+- constant velocity;
+- nonstandard and new devices.
+
+The registry covers free weights, specialty implements, benches and racks, unstable supports, strongman implements, improvised loads, bodyweight stations, linear machines, cable machines and attachments, variable-resistance machines, elastic resistance, isokinetic devices and the newer device types described by the author.
+
+The older `stoppaniEquipmentTaxonomy` export remains available to avoid breaking existing imports. `stoppaniLegacyEquipmentIdMap` maps its ten existing IDs to canonical entries in the new registry. The legacy export has not been deleted or silently rewritten.
+
+The source text was checked page by page against the PDF text layer for pp. 31–45. The catalogue preserves historical author descriptions and examples; it does not independently validate equipment safety, manufacturer standards, color resistance scales, or performance claims. All records remain draft.
