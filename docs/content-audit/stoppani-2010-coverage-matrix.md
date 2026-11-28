@@ -16,7 +16,7 @@ Jim Stoppani, *Мышцы и сила. Большая энциклопедия*,
 | 25–30 | Chapter 3 — training cycles | `stoppani-foundations.ts` | Classic, reverse-linear and undulating models plus key cycle tables structured from text layer; source values remain author examples, not recommendations. |
 | 31–40 | Chapter 4 — equipment | `stoppani-equipment-catalogue.ts` | 69-item equipment and accessory registry covers pp. 31–45; legacy taxonomy IDs are mapped. All entries remain draft. |
 | 41–45 | Chapter 4 — equipment (continuation) | `stoppani-equipment-catalogue.ts` and legacy `stoppaniEquipmentTaxonomy` | Unified registry now covers variable resistance, isokinetic and nonstandard devices; legacy export retained for compatibility and mapped to canonical IDs. |
-| 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts`, `stoppani-split-frameworks.ts` | All nine split types (tables 5.1–5.9) have framework records; three detailed templates remain in legacy module. Tables 5.2 and 5.4–5.9 are not yet fully transcribed as exercise-by-exercise programmes. Page 46 is blank. |
+| 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts`, `stoppani-split-frameworks.ts`, `stoppani-programming-principles.ts` | Nine source table examples (5.1–5.9) are mapped at framework level; three exercise templates exist in legacy module. General principles on reps, rest, exercise order, volume variation and split progression are structured. Full table-by-table transcription for 5.2 and 5.4–5.9 remains incomplete. Page 46 is blank. |
 | 61–70 | Chapter 5 — muscle-group programming | `stoppani-muscle-programming.ts` | Structured draft exists; image/table verification is not equivalent to expert review |
 | 71–80 | Chapter 5 — lower body and core | `stoppani-lower-body-core.ts` | Structured draft exists; figure 5.11 on p. 81 is image-checked separately |
 | 81 | Figure 5.11 — abdominal muscles and example movements | Caption and image audit in `stoppani-2010-source-audit.md` | **Image checked**; retain only caption-supported associations, not extra anatomy claims |
@@ -89,3 +89,18 @@ On 2026-11-28, the original PDF text layer for pp. 47–60 was re-extracted and 
 The existing `stoppani-hypertrophy-programs.ts` source reference was corrected to Chapter 5, pp. 47–60; its legacy equipment taxonomy remains for import compatibility. The canonical equipment registry is now in `stoppani-equipment-catalogue.ts`.
 
 All Chapter 5 records remain draft. The source PDF text layer was inspected for pages 47–60; this is source transcription verification only, not modern evidence review or expert review.
+
+
+## Update — Chapter 5 general programming principles
+
+On 2026-11-28, pages 58–60 were checked directly against the PDF text layer and structured in `stoppani-programming-principles.ts`:
+- author-proposed hypertrophy repetition range: 6–12, with 8–10 described as typical for most exercises;
+- short rest intervals described as one to two minutes;
+- multi-joint exercises placed before isolation work in the author's general ordering;
+- wide differences in training volume among experienced athletes, with the author proposing periods of lower and higher volume;
+- periodic changes to the split;
+- the exact training-experience progression table: 1–3 months whole body; 4–9 months upper/lower or two-day; 10–18 months three-day; 19+ months four- or five-day.
+
+The experience progression table is on page 60, not page 59; the source locator in the split framework registry was corrected. The chapter's hormone, metabolic and capillarization explanations are explicitly marked as author claims requiring separate contemporary evidence review, not as established MUSCLE MAP guidance.
+
+The text layer for pp. 47–60 has now been re-extracted and checked for these principles. This does not complete full transcription of the exercise tables 5.2 and 5.4–5.9, and it does not constitute expert review.
