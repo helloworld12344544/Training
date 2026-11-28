@@ -18,7 +18,7 @@ Jim Stoppani, *Мышцы и сила. Большая энциклопедия*,
 | 41–45 | Chapter 4 — equipment (continuation) | `stoppani-equipment-catalogue.ts` and legacy `stoppaniEquipmentTaxonomy` | Unified registry now covers variable resistance, isokinetic and nonstandard devices; legacy export retained for compatibility and mapped to canonical IDs. |
 | 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts`, `stoppani-split-frameworks.ts`, `stoppani-programming-principles.ts` | Nine source table examples (5.1–5.9) are mapped at framework level; three exercise templates exist in legacy module. General principles on reps, rest, exercise order, volume variation and split progression are structured. Full table-by-table transcription for 5.2 and 5.4–5.9 remains incomplete. Page 46 is blank. |
 | 60–70 | Chapter 5 — chest, shoulders, back, trapezius, triceps and biceps | `stoppani-muscle-programming.ts` | Tables 5.10–5.14 checked against PDF text layer; source locator corrected to begin p. 60. Follow-up pass preserves the Smith-machine footnote, separates weekly lower-back guidance from total sets, and encodes the conditional five-exercise quadriceps order; further table/illustration checks remain. |
-| 71–82 | Chapter 5 — forearms, legs, calves and abdominals | `stoppani-lower-body-core.ts` | Tables 5.15–5.19 checked against PDF text layer; table 5.19 on p. 82 added. Figure 5.11 on p. 81 is image-checked separately. The five-exercise quadriceps branches from table 5.16 are now encoded; further table/illustration checks remain. |
+| 71–82 | Chapter 5 — forearms, legs, calves and abdominals | `stoppani-lower-body-core.ts` | Tables 5.15–5.19 checked against PDF text layer; table 5.19 on p. 82 added. Figure 5.11 on p. 81 is image-checked separately. Tables 5.15, 5.17 and 5.18 are rechecked; conditional calf and hamstring sequences are explicit. Full split-table exercise lists remain outstanding. |
 | 81 | Figure 5.11 — abdominal muscles and example movements | Caption and image audit in `stoppani-2010-source-audit.md` | **Image checked**; retain only caption-supported associations, not extra anatomy claims |
 | 82–90 | Chapter 5 conclusion / Chapter 6 opening | `stoppani-training-methods.ts` | Structured draft exists; page 82 table and methods need table-level traceability |
 | 91–170 | Chapters 6–8 | Existing chapter modules: advanced methods, rest/selection methods, exercise variation, training cycles, fat-loss/strength programs, specialization programs, strength training, main lifts | Source notes exist; **not converted into the unified ExerciseContent model** where exercise records are involved; tables and source-page links need systematic traceability |
@@ -124,3 +124,10 @@ A direct re-extraction of PDF pp. 64–65 and p. 75 led to corrections in the pr
 - Table 5.10's Smith-machine substitution footnote is retained in the chest source notes.
 
 This is source transcription fidelity, not scientific endorsement. All affected records remain draft.
+
+
+## Update — Chapter 5 tables 5.13–5.18 and split schedules 5.8–5.9
+
+The PDF text layer for pp. 47–60 and 67–79 was re-extracted. The triceps and biceps conditional exercise order in tables 5.13 and 5.14 was made explicit; forearm, hamstring/glute and calf table logic was checked and refined. The five-day and twice-daily split records now include the source's day-by-day muscle-group distribution.
+
+Remaining gap: the full exercise names, sets and repetitions in split tables 5.8 and 5.9 have not yet been represented as structured records. The split framework currently captures schedule and muscle-group distribution only. All content remains draft and source-attributed.
