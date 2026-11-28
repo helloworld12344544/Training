@@ -17,8 +17,8 @@ Jim Stoppani, *Мышцы и сила. Большая энциклопедия*,
 | 31–40 | Chapter 4 — equipment | `stoppani-equipment-catalogue.ts` | 69-item equipment and accessory registry covers pp. 31–45; legacy taxonomy IDs are mapped. All entries remain draft. |
 | 41–45 | Chapter 4 — equipment (continuation) | `stoppani-equipment-catalogue.ts` and legacy `stoppaniEquipmentTaxonomy` | Unified registry now covers variable resistance, isokinetic and nonstandard devices; legacy export retained for compatibility and mapped to canonical IDs. |
 | 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts`, `stoppani-split-frameworks.ts`, `stoppani-programming-principles.ts` | Nine source table examples (5.1–5.9) are mapped at framework level; three exercise templates exist in legacy module. General principles on reps, rest, exercise order, volume variation and split progression are structured. Full table-by-table transcription for 5.2 and 5.4–5.9 remains incomplete. Page 46 is blank. |
-| 61–70 | Chapter 5 — muscle-group programming | `stoppani-muscle-programming.ts` | Structured draft exists; image/table verification is not equivalent to expert review |
-| 71–80 | Chapter 5 — lower body and core | `stoppani-lower-body-core.ts` | Structured draft exists; figure 5.11 on p. 81 is image-checked separately |
+| 60–70 | Chapter 5 — chest, shoulders, back, trapezius, triceps and biceps | `stoppani-muscle-programming.ts` | Tables 5.10–5.14 checked against PDF text layer; source locator corrected to begin p. 60. Detailed order/conditional branches still need richer structured representation. |
+| 71–82 | Chapter 5 — forearms, legs, calves and abdominals | `stoppani-lower-body-core.ts` | Tables 5.15–5.19 checked against PDF text layer; table 5.19 on p. 82 added. Figure 5.11 on p. 81 is image-checked separately. Some conditional table branches remain summarized. |
 | 81 | Figure 5.11 — abdominal muscles and example movements | Caption and image audit in `stoppani-2010-source-audit.md` | **Image checked**; retain only caption-supported associations, not extra anatomy claims |
 | 82–90 | Chapter 5 conclusion / Chapter 6 opening | `stoppani-training-methods.ts` | Structured draft exists; page 82 table and methods need table-level traceability |
 | 91–170 | Chapters 6–8 | Existing chapter modules: advanced methods, rest/selection methods, exercise variation, training cycles, fat-loss/strength programs, specialization programs, strength training, main lifts | Source notes exist; **not converted into the unified ExerciseContent model** where exercise records are involved; tables and source-page links need systematic traceability |
@@ -104,3 +104,12 @@ On 2026-11-28, pages 58–60 were checked directly against the PDF text layer an
 The experience progression table is on page 60, not page 59; the source locator in the split framework registry was corrected. The chapter's hormone, metabolic and capillarization explanations are explicitly marked as author claims requiring separate contemporary evidence review, not as established MUSCLE MAP guidance.
 
 The text layer for pp. 47–60 has now been re-extracted and checked for these principles. This does not complete full transcription of the exercise tables 5.2 and 5.4–5.9, and it does not constitute expert review.
+
+
+## Update — Chapter 5 source-table verification, pp. 60–82
+
+On 2026-11-28, tables 5.10–5.19 were rechecked against the original PDF text layer. Table 5.19 (abdominal programming, p. 82) was absent from the earlier lower-body/core extraction and has now been added with split-specific exercise counts, total set ranges and exercise-order logic. The lower-body/core source range now includes pp. 71–82. The chest guide's source range now begins on p. 60 because table 5.10 begins there.
+
+The source audit records the table-by-table values and remaining fidelity gaps. Most notably, the five-exercise quadriceps option in table 5.16 has conditional exercise ordering that is currently summarized rather than fully encoded. Some table guidance also has additional recommendations (for example, weekly lower-back work in table 5.12) that should be represented separately from the table's total-set range.
+
+Verification labels for the two chapter 5 programming modules were corrected to `text_checked`; image checking is separately recorded only where an actual rendered image/figure was inspected. This is not expert review or modern evidence validation.
