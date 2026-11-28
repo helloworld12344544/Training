@@ -58,3 +58,14 @@
 ## Ограничения
 
 Это аудит структуры и повторов, не независимая экспертная проверка техники упражнений, биомеханики или тренировочной эффективности. Строки таблиц остаются `draft`. Кандидаты на объединение в карточки не утверждены автоматически.
+
+
+## Linkage to canonical exercise cards — conservative first pass
+
+A separate registry, `apps/mobile/src/content/stoppani-split-exercise-links.ts`, now links each of the 273 source program rows to an existing exercise card where the evidence is sufficient:
+
+- **121** rows: unique exact normalized-name match to one existing catalogue card.
+- **3** rows: reused an explicit mapping already present in the reviewed calf-exercise deduplication map.
+- **149** rows: left with `canonicalExerciseId: null` and `needs_manual_review`.
+
+Exact title equality is only a catalogue linkage signal; it is not a claim that the technique, equipment or biomechanics have been independently verified. No fuzzy matching was used. No source program rows or exercise cards were deleted, merged or rewritten. Repeated program rows each retain their own `rowId`, session, source page and prescription values.
