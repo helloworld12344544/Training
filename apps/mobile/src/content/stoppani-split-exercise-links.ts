@@ -3069,9 +3069,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "57",
     "sets": 2,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-339-sgibanie-ruk-s-gantelyami-molotok-sidya",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подтверждено по каталогу на с. 339: вариант сгибания рук с гантелями «молоток» сидя. Формулировка таблицы добавляет «вдоль тела», что соответствует описанному варианту. Связь подтверждает вариант, но не является независимой биомеханической экспертизой."
   },
   {
     "rowId": "stoppani-split-row-235",
@@ -3525,9 +3525,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "58",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-331-sgibanie-ruk-s-gantelyami-na-naklonnoy-skame",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подтверждено по каталогу на с. 331 и пояснению техники сгибания на наклонной скамье: таблица уточняет положение «сидя на наклонной скамье», совпадающее с описанным вариантом. Не объединять с вариантом лёжа грудью на наклонной скамье."
   },
   {
     "rowId": "stoppani-split-row-270",
@@ -3551,9 +3551,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "58",
     "sets": 2,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-339-sgibanie-ruk-s-gantelyami-molotok-sidya",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Подтверждено по каталогу на с. 339: вариант сгибания рук с гантелями «молоток» сидя. Формулировка таблицы добавляет «вдоль тела», что соответствует описанному варианту. Связь подтверждает вариант, но не является независимой биомеханической экспертизой."
   },
   {
     "rowId": "stoppani-split-row-272",
