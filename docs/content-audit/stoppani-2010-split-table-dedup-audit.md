@@ -89,3 +89,8 @@ Three specific biceps-program rows were linked to matching catalogue cards after
 ### Fourth manual link review
 
 Four specific chest/back/shoulder rows were linked after matching equipment and unilateral execution against catalogue entries: Smith-machine flat bench press (1 row), one-arm dumbbell row (2 rows), and one-arm cable lateral raise (1 row). Similar but underspecified grip, bench-angle, and machine variants remain unlinked. Details are in the manual review queue.
+
+
+### Fifth manual link review
+
+Four further program rows were linked after checking the catalogue variants: three bent-over dumbbell lateral-raise rows map to the general bent-over dumbbell raise card (p. 279), and one chest pec-deck row maps to the machine chest fly card (p. 139). Reverse pec-deck raises were deliberately kept separate from chest fly. Other generic bench-angle, overhead-press, cable-fly and lateral-raise labels remain unlinked where the table does not specify the catalogue variant. Total confirmed links: 135 of 273; 138 remain unlinked. See the review queue for row IDs and decisions.
