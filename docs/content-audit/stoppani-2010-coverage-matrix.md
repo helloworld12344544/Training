@@ -158,3 +158,8 @@ Pages 48 and 50 were rendered and visually checked. Table 5.1 (beginner full-bod
 ## Update — Split-table repetition audit
 
 The nine exercise tables (5.1–5.9) contain 273 source rows and 123 distinct normalized labels. 59 labels recur across rows; repeated occurrences remain separate program prescriptions. Ten rows retain unresolved source cells: two repetition values are illegible on the page scans, and eight set-count cells are blank in table 5.8. A dedicated report, `docs/content-audit/stoppani-2010-split-table-dedup-audit.md`, records the counts, examples, page verification and conservative deduplication policy. No program rows were deleted or merged.
+
+
+## Update — Conservative program-row to exercise-card links
+
+Added `stoppani-split-exercise-links.ts` with one stable link record per split-table source row. Of 273 rows, 121 have a unique exact normalized-name match, 3 reuse an explicit pre-existing calf deduplication mapping, and 149 remain unlinked for manual review. Fuzzy matching and automatic merging are deliberately disabled. This is a first-pass reference link, not validation of exercise technique or safety.
