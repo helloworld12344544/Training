@@ -158,3 +158,21 @@ export const stoppaniEquipmentCatalogueAudit = {
   editorialStatus: "draft",
   note: "Включает оборудование и аксессуары, перечисленные в главе 4; не является современной сравнительной оценкой тренажёров."
 } as const;
+
+
+/**
+ * Legacy IDs from stoppani-hypertrophy-programs.ts mapped to this chapter-level registry.
+ * Keep old exports for compatibility; new consumers should use stoppaniEquipmentCatalogue.
+ */
+export const stoppaniLegacyEquipmentIdMap = {
+  "cam-based-machines": "cam-machine",
+  "lever-machines": "lever-machine",
+  "springs": "spring-resistance",
+  "elastic-bands": "elastic-band",
+  "isokinetic-dynamometers": "isokinetic-dynamometer",
+  "vibration-platforms": "vibration-platform",
+  "electronic-resistance": "electronic-resistance-machine",
+  "pneumatic-resistance": "pneumatic-machine",
+  "hydraulic-resistance": "hydraulic-machine",
+  "flexible-mace": "flexible-mace"
+} as const;
