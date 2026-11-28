@@ -94,3 +94,8 @@ Four specific chest/back/shoulder rows were linked after matching equipment and 
 ### Fifth manual link review
 
 Four further program rows were linked after checking the catalogue variants: three bent-over dumbbell lateral-raise rows map to the general bent-over dumbbell raise card (p. 279), and one chest pec-deck row maps to the machine chest fly card (p. 260). Reverse pec-deck raises were deliberately kept separate from chest fly. Other generic bench-angle, overhead-press, cable-fly and lateral-raise labels remain unlinked where the table does not specify the catalogue variant. Total confirmed links: 135 of 273; 138 remain unlinked. See the review queue for row IDs and decisions.
+
+
+### Sixth manual link review
+
+Five back-exercise rows were linked after checking the original catalogue text: one bilateral Smith-machine bent-over row (p. 286) and four wide-grip lat pulldown rows (p. 294; the source describes an overhand grip wider than shoulder width). Narrow-grip pulldown rows remain unlinked because the source mentions a narrower-grip option but does not give it a separate catalogue card. The wide-grip seated cable row also remains unlinked because the catalogue card does not specify grip width. Total confirmed links: 140 of 273; 133 remain unlinked. Details and row IDs are in the review queue.
