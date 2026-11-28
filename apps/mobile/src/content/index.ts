@@ -108,3 +108,12 @@ export {
   stoppaniTrainingToFailure,
   stoppaniPages161to170KeyPoints
 } from "./stoppani-main-lifts";
+
+export {
+  stoppaniQuarter2Source,
+  stoppaniStrengthMethodsChapter9,
+  stoppaniStrengthCycleChapter10,
+  stoppaniExerciseCatalogChest,
+  stoppaniExerciseCatalogShoulders,
+  stoppaniQuarter2KeyPoints
+} from "./stoppani-strength-methods-and-cycles";
