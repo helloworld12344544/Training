@@ -69,3 +69,7 @@ A separate registry, `apps/mobile/src/content/stoppani-split-exercise-links.ts`,
 - **149** rows: left with `canonicalExerciseId: null` and `needs_manual_review`.
 
 Exact title equality is only a catalogue linkage signal; it is not a claim that the technique, equipment or biomechanics have been independently verified. No fuzzy matching was used. No source program rows or exercise cards were deleted, merged or rewritten. Repeated program rows each retain their own `rowId`, session, source page and prescription values.
+
+## Manual review queue
+
+The unresolved links are inventoried by frequency and source table/page in `docs/content-audit/stoppani-2010-split-exercise-link-review-queue.md`. The queue contains 149 rows across 74 distinct labels. It is a review aid only; it does not approve candidate canonical links or change any unresolved row.
