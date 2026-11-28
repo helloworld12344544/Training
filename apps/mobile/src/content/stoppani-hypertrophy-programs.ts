@@ -3,7 +3,7 @@ import type { ContentSourceReference } from "../../../../packages/shared-types/s
 /**
  * Source-derived training templates and equipment taxonomy.
  * Jim Stoppani, "Мышцы и сила. Большая энциклопедия", Эксмо, 2010.
- * Pages 41–45, 47–60. Draft extraction; see verification notes per item.
+ * Chapter 5, pages 47–60. Equipment taxonomy is retained here as a legacy export;\n * the canonical equipment registry is stoppani-equipment-catalogue.ts.
  *
  * These are historical author-proposed examples, not individualized prescriptions
  * or current clinical guidance. Do not present as expert-reviewed plans.
@@ -18,12 +18,12 @@ export const stoppaniHypertrophySource: ContentSourceReference = {
   identifier: "ISBN 978-5-699-40344-8",
   sourceType: "textbook",
   locator: {
-    page: "41–45, 47–60",
-    chapter: "Глава 4 — Оборудование для силовых тренировок; глава 5 — Тактика увеличения мышечной массы",
-    section: "Типы сопротивления, недельные сплит-программы и тренировка грудных мышц"
+    page: "47–60",
+    chapter: "Глава 5 — Тактика увеличения мышечной массы",
+    section: "Недельные сплит-программы и основы построения программы гипертрофии"
   },
-  verificationStatus: "partially_checked",
-  rightsNotes: "Краткое авторское изложение для MUSCLE MAP. Не воспроизводить защищённые тексты и иллюстрации книги. Страницы 46 и отдельные элементы таблиц требуют повторной сверки."
+  verificationStatus: "text_checked",
+  rightsNotes: "Краткое авторское изложение для MUSCLE MAP. Не воспроизводить защищённые тексты и иллюстрации книги. Страница 46 пустая; полные таблицы сплитов 5.2 и 5.4–5.9 представлены в отдельном структурном реестре и требуют последующей детальной транскрипции."
 };
 
 export type StoppaniExercisePrescription = {
