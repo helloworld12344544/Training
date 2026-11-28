@@ -149,3 +149,6 @@ export { stoppaniExerciseDeduplication } from "./stoppani-exercise-deduplication
 
 export { stoppaniQuarter3NormalizedExercises, stoppaniQuarter3NormalizationNotes } from "./stoppani-quarter3-normalized";
 export type { StoppaniNormalizedExercise } from "./stoppani-quarter3-normalized";
+
+export { stoppaniAdditionalNormalizedExercises, stoppaniAdditionalNormalizationNotes } from "./stoppani-additional-normalized";
+export type { StoppaniAdditionalNormalizedExercise } from "./stoppani-additional-normalized";
