@@ -966,9 +966,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "51",
     "sets": 3,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-286-tyaga-shtangi-v-naklone-v-trenazhere-smita",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "Каталог на с. 286 содержит двуручную тягу штанги в наклоне в тренажёре Смита; в таблице указано то же оборудование и тяга штанги, без указания одноручного варианта. Сопоставление относится к двуручной карточке."
   },
   {
     "rowId": "stoppani-split-row-074",
@@ -1200,9 +1200,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "51",
     "sets": 3,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-294-tyaga-verkhnego-bloka-k-grudi",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "В каталоге на с. 294 исходное положение прямо задаёт хват сверху шире плеч; это совпадает с уточнением «широким хватом» в таблице. Примечание каталога допускает более узкий хват, но это не отдельная карточка."
   },
   {
     "rowId": "stoppani-split-row-092",
@@ -2020,9 +2020,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "54",
     "sets": 3,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-294-tyaga-verkhnego-bloka-k-grudi",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "В каталоге на с. 294 исходное положение прямо задаёт хват сверху шире плеч; это совпадает с уточнением «широким хватом» в таблице. Примечание каталога допускает более узкий хват, но это не отдельная карточка."
   },
   {
     "rowId": "stoppani-split-row-155",
@@ -2228,9 +2228,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "55",
     "sets": 3,
     "repetitions": "10–12",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-294-tyaga-verkhnego-bloka-k-grudi",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "В каталоге на с. 294 исходное положение прямо задаёт хват сверху шире плеч; это совпадает с уточнением «широким хватом» в таблице. Примечание каталога допускает более узкий хват, но это не отдельная карточка."
   },
   {
     "rowId": "stoppani-split-row-171",
@@ -3460,9 +3460,9 @@ export const stoppaniSplitExerciseLinks: StoppaniSplitExerciseLink[] = [
     "sourcePage": "58",
     "sets": 4,
     "repetitions": "8–10",
-    "canonicalExerciseId": null,
-    "mappingStatus": "needs_manual_review",
-    "mappingNote": "Нет единственного точного совпадения в доступных карточках; не сопоставлено по сходству названия."
+    "canonicalExerciseId": "stoppani-294-tyaga-verkhnego-bloka-k-grudi",
+    "mappingStatus": "confirmed_existing_mapping",
+    "mappingNote": "В каталоге на с. 294 исходное положение прямо задаёт хват сверху шире плеч; это совпадает с уточнением «широким хватом» в таблице. Примечание каталога допускает более узкий хват, но это не отдельная карточка."
   },
   {
     "rowId": "stoppani-split-row-265",
