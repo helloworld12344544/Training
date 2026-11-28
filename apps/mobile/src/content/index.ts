@@ -52,3 +52,11 @@ export {
   stoppaniPages101to110KeyPoints
 } from "./stoppani-rest-selection-methods";
 export type { StoppaniRestSelectionMethod } from "./stoppani-rest-selection-methods";
+
+export {
+  stoppaniExerciseVariationSource,
+  stoppaniExerciseVariationMethods,
+  stoppaniPage111to120KeyPoints,
+  stoppaniSequentialTrainingIntro
+} from "./stoppani-exercise-variation";
+export type { StoppaniExerciseVariation } from "./stoppani-exercise-variation";
