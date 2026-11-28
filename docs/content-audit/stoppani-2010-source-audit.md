@@ -181,3 +181,15 @@ Pages 57 and 58 were rendered at high resolution and visually checked against th
 ### Full structured transcription of table 5.2 — 2026-11-28
 
 Page 49 was rendered at high resolution and visually checked. The experienced full-body split (table 5.2) is now represented in `stoppani-split-table-exercises.ts` with all 25 visible exercise rows across Monday, Wednesday and Friday, including the printed set and repetition values. The source lists the exercises without a separate muscle-group column for each row; the structured rows therefore use the neutral group label “Все основные группы” rather than assigning an inferred muscle group to every exercise. All rows remain draft.
+
+
+### Full structured transcription of split tables 5.4–5.7 — 2026-11-28
+
+Pages 51 and 53–55 were rendered at high resolution and visually checked against the PDF. The module `apps/mobile/src/content/stoppani-split-table-exercises.ts` now contains the exercise rows, training session, muscle-group label, printed set count, repetition range and source page for:
+
+- **Table 5.4, p. 51:** two-day split, Monday/Tuesday/Thursday/Friday — 36 exercise rows.
+- **Table 5.5, p. 53:** three-day split, Monday/Wednesday/Friday — 24 exercise rows.
+- **Table 5.6, p. 54:** four-day split pairing large and assisting muscle groups — 31 exercise rows.
+- **Table 5.7, p. 55:** four-day split pairing antagonist groups — 30 exercise rows.
+
+The source's grouping and exercise names are retained as printed, including its terminology for movements. Two repetition cells are not reliably legible in the scan (standing calf raise in table 5.6; first wrist-curl row in table 5.7). These are marked `неразборчиво` with transcription notes instead of guessed values. All entries remain `draft`. This is a source transcription check, not expert review or endorsement of the programs as current individualized training recommendations.
