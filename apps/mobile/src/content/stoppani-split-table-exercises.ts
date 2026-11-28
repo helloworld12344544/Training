@@ -6,7 +6,7 @@ import type { ContentSourceReference } from "../../../../packages/shared-types/s
  * Historical source examples only, not individualized training prescriptions.
  */
 export const stoppaniSplitTablesSource: ContentSourceReference = {
-  id: "stoppani-2010-split-tables-p49-51-p53-58",
+  id: "stoppani-2010-split-tables-p48-58",
   title: "Мышцы и сила. Большая энциклопедия",
   authors: ["Джим Стоппани"],
   publisher: "Эксмо",
@@ -15,7 +15,7 @@ export const stoppaniSplitTablesSource: ContentSourceReference = {
   identifier: "ISBN 978-5-699-40344-8",
   sourceType: "textbook",
   locator: {
-    page: "49, 51, 53–58",
+    page: "48–58",
     chapter: "Глава 5 — Тактика увеличения мышечной массы",
     section: "Таблицы 5.2, 5.4–5.9 — примеры сплит-программ"
   },
@@ -24,25 +24,25 @@ export const stoppaniSplitTablesSource: ContentSourceReference = {
 };
 
 export type StoppaniSplitTableExercise = {
-  table: "5.2" | "5.4" | "5.5" | "5.6" | "5.7" | "5.8" | "5.9";
+  table: "5.1" | "5.2" | "5.3" | "5.4" | "5.5" | "5.6" | "5.7" | "5.8" | "5.9";
   session: string;
   muscleGroup: string;
   exercise: string;
   sets: number | null;
   repetitions: string;
-  sourcePage: "49" | "51" | "53" | "54" | "55" | "57" | "58";
+  sourcePage: "48" | "49" | "50" | "51" | "53" | "54" | "55" | "57" | "58";
   transcriptionNote?: string;
   reviewStatus: "draft";
 };
 
 const row = (
-  table: "5.2" | "5.4" | "5.5" | "5.6" | "5.7" | "5.8" | "5.9",
+  table: "5.1" | "5.2" | "5.3" | "5.4" | "5.5" | "5.6" | "5.7" | "5.8" | "5.9",
   session: string,
   muscleGroup: string,
   exercise: string,
   sets: number | null,
   repetitions: string,
-  sourcePage: "49" | "51" | "53" | "54" | "55" | "57" | "58",
+  sourcePage: "48" | "49" | "50" | "51" | "53" | "54" | "55" | "57" | "58",
   transcriptionNote?: string
 ): StoppaniSplitTableExercise => ({
   table, session, muscleGroup, exercise, sets, repetitions, sourcePage,
@@ -312,12 +312,16 @@ export const stoppaniTable59TwiceDailyExercises: StoppaniSplitTableExercise[] = 
 ];
 
 export const stoppaniSplitTableExerciseRows = [
+  ...stoppaniTable51BeginnerFullBodyExercises,
   ...stoppaniTable52ExperiencedFullBodyExercises,
+  ...stoppaniTable53ExperiencedUpperLowerExercises,
   ...stoppaniTable54TwoDayExercises,
   ...stoppaniTable55ThreeDayExercises,
   ...stoppaniTable56FourDayExercises,
   ...stoppaniTable57AntagonistSplitExercises,
+  ...stoppaniTable51BeginnerFullBodyExercises,
   ...stoppaniTable52ExperiencedFullBodyExercises,
+  ...stoppaniTable53ExperiencedUpperLowerExercises,
   ...stoppaniTable54TwoDayExercises,
   ...stoppaniTable55ThreeDayExercises,
   ...stoppaniTable56FourDayExercises,
