@@ -13,3 +13,10 @@ export type {
   StoppaniProgramTemplate,
   EquipmentResistanceCategory
 } from "./stoppani-hypertrophy-programs";
+
+export {
+  stoppaniMuscleProgrammingSource,
+  stoppaniMuscleGroupGuides,
+  stoppaniPage61to70KeyPoints
+} from "./stoppani-muscle-programming";
+export type { MuscleGroupProgrammingGuide } from "./stoppani-muscle-programming";
