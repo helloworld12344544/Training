@@ -77,3 +77,7 @@ The unresolved links are inventoried by frequency and source table/page in `docs
 ### First manual link review
 
 The first 23 unresolved rows across three frequent labels were checked against the original catalogue pages: seated calf raises (10), barbell overhead press (7), and lying leg curls (6). The catalogue shows multiple equipment/posture variants for each generic table label, so all 23 remain unlinked rather than being assigned a guessed canonical ID. Details and source-page evidence are recorded in `stoppani-2010-split-exercise-link-review-queue.md`.
+
+### Second manual link review
+
+A further 25 unresolved rows across five labels were checked against the original exercise catalogue (pp. 266–270, 314–325, 328–340, 348–352): barbell curls (6), squats (5), lying triceps extensions (5), triceps pushdowns (5), and dumbbell overhead presses (4). Each generic split-table label covers multiple catalogue variants, so none was assigned a guessed canonical ID. Detailed variants and row IDs are recorded in `stoppani-2010-split-exercise-link-review-queue.md`.
