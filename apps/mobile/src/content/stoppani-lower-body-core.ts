@@ -15,7 +15,7 @@ export const stoppaniLowerBodyCoreSource: ContentSourceReference = {
     chapter: "Глава 5 — Тактика увеличения мышечной массы",
     section: "Предплечья, четырёхглавые мышцы бедра, двуглавые мышцы бедра и ягодицы, икроножные мышцы, брюшной пресс"
   },
-  verificationStatus: "image_checked",
+  verificationStatus: "text_checked",
   rightsNotes: "Краткие оригинальные заметки MUSCLE MAP по источнику; текст и иллюстрации книги не воспроизводятся."
 };
 
