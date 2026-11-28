@@ -188,8 +188,8 @@ Page 49 was rendered at high resolution and visually checked. The experienced fu
 Pages 51 and 53–55 were rendered at high resolution and visually checked against the PDF. The module `apps/mobile/src/content/stoppani-split-table-exercises.ts` now contains the exercise rows, training session, muscle-group label, printed set count, repetition range and source page for:
 
 - **Table 5.4, p. 51:** two-day split, Monday/Tuesday/Thursday/Friday — 36 exercise rows.
-- **Table 5.5, p. 53:** three-day split, Monday/Wednesday/Friday — 24 exercise rows.
-- **Table 5.6, p. 54:** four-day split pairing large and assisting muscle groups — 31 exercise rows.
-- **Table 5.7, p. 55:** four-day split pairing antagonist groups — 30 exercise rows.
+- **Table 5.5, p. 53:** three-day split, Monday/Wednesday/Friday — 25 exercise rows.
+- **Table 5.6, p. 54:** four-day split pairing large and assisting muscle groups — 32 exercise rows.
+- **Table 5.7, p. 55:** four-day split pairing antagonist groups — 32 exercise rows.
 
 The source's grouping and exercise names are retained as printed, including its terminology for movements. Two repetition cells are not reliably legible in the scan (standing calf raise in table 5.6; first wrist-curl row in table 5.7). These are marked `неразборчиво` with transcription notes instead of guessed values. All entries remain `draft`. This is a source transcription check, not expert review or endorsement of the programs as current individualized training recommendations.
