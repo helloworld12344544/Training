@@ -11,7 +11,7 @@ export const stoppaniLowerBodyCoreSource: ContentSourceReference = {
   identifier: "ISBN 978-5-699-40344-8",
   sourceType: "textbook",
   locator: {
-    page: "71–80",
+    page: "71–82",
     chapter: "Глава 5 — Тактика увеличения мышечной массы",
     section: "Предплечья, четырёхглавые мышцы бедра, двуглавые мышцы бедра и ягодицы, икроножные мышцы, брюшной пресс"
   },
