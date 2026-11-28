@@ -16,7 +16,7 @@ Jim Stoppani, *Мышцы и сила. Большая энциклопедия*,
 | 25–30 | Chapter 3 — training cycles | `stoppani-foundations.ts` | Classic, reverse-linear and undulating models plus key cycle tables structured from text layer; source values remain author examples, not recommendations. |
 | 31–40 | Chapter 4 — equipment | `stoppani-equipment-catalogue.ts` | 69-item equipment and accessory registry covers pp. 31–45; legacy taxonomy IDs are mapped. All entries remain draft. |
 | 41–45 | Chapter 4 — equipment (continuation) | `stoppani-equipment-catalogue.ts` and legacy `stoppaniEquipmentTaxonomy` | Unified registry now covers variable resistance, isokinetic and nonstandard devices; legacy export retained for compatibility and mapped to canonical IDs. |
-| 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts` | Structured draft exists; page 46 is blank; verify all table references and terminology |
+| 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts`, `stoppani-split-frameworks.ts` | All nine split types (tables 5.1–5.9) have framework records; three detailed templates remain in legacy module. Tables 5.2 and 5.4–5.9 are not yet fully transcribed as exercise-by-exercise programmes. Page 46 is blank. |
 | 61–70 | Chapter 5 — muscle-group programming | `stoppani-muscle-programming.ts` | Structured draft exists; image/table verification is not equivalent to expert review |
 | 71–80 | Chapter 5 — lower body and core | `stoppani-lower-body-core.ts` | Structured draft exists; figure 5.11 on p. 81 is image-checked separately |
 | 81 | Figure 5.11 — abdominal muscles and example movements | Caption and image audit in `stoppani-2010-source-audit.md` | **Image checked**; retain only caption-supported associations, not extra anatomy claims |
@@ -74,3 +74,18 @@ The registry covers free weights, specialty implements, benches and racks, unsta
 The older `stoppaniEquipmentTaxonomy` export remains available to avoid breaking existing imports. `stoppaniLegacyEquipmentIdMap` maps its ten existing IDs to canonical entries in the new registry. The legacy export has not been deleted or silently rewritten.
 
 The source text was checked page by page against the PDF text layer for pp. 31–45. The catalogue preserves historical author descriptions and examples; it does not independently validate equipment safety, manufacturer standards, color resistance scales, or performance claims. All records remain draft.
+
+
+## Update — Chapter 5 split framework audit
+
+On 2026-11-28, the original PDF text layer for pp. 47–60 was re-extracted and compared with the current chapter modules. The following gaps were confirmed:
+- Detailed program templates already exist for table 5.1 (beginner full-body), table 5.3 (upper/lower four-day), and table 5.5 (three-day split).
+- Tables 5.2, 5.4, 5.6, 5.7, 5.8 and 5.9 were not represented as separate framework records in the legacy program module.
+- A new `stoppani-split-frameworks.ts` now records the structure, intended training-experience context, weekly layout, muscle-group distribution and source pages for all nine split types (tables 5.1–5.9), plus the source table for selecting a split by training experience on p. 59.
+- The source's explanatory text distinguishes two different four-day structures: combining large and assisting muscle groups (table 5.6) versus pairing antagonist groups (table 5.7). These remain separate.
+- The text around the three-day split uses potentially confusing push/pull labels when describing the muscle groups. The source wording is retained as a caution rather than silently corrected.
+- The detailed exercise-by-exercise content of tables 5.2 and 5.4–5.9 is still outstanding. The framework records do not claim to replace those full tables.
+
+The existing `stoppani-hypertrophy-programs.ts` source reference was corrected to Chapter 5, pp. 47–60; its legacy equipment taxonomy remains for import compatibility. The canonical equipment registry is now in `stoppani-equipment-catalogue.ts`.
+
+All Chapter 5 records remain draft. The source PDF text layer was inspected for pages 47–60; this is source transcription verification only, not modern evidence review or expert review.
