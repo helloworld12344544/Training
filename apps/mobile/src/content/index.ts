@@ -89,3 +89,11 @@ export {
   stoppaniPages141to150KeyPoints
 } from "./stoppani-specialization-programs";
 export type { StoppaniSpecializationProgram } from "./stoppani-specialization-programs";
+
+export {
+  stoppaniStrengthTrainingSource,
+  stoppaniStrengthTrainingIntroduction,
+  stoppaniStrengthSplits,
+  stoppaniStrengthTrainingPrinciples,
+  stoppaniPages151to160KeyPoints
+} from "./stoppani-strength-training";
