@@ -168,6 +168,10 @@ export { stoppaniProgrammingPrinciplesSource, stoppaniHypertrophyProgrammingPrin
 export {
   stoppaniSplitTablesSource,
   stoppaniTable52ExperiencedFullBodyExercises,
+  stoppaniTable54TwoDayExercises,
+  stoppaniTable55ThreeDayExercises,
+  stoppaniTable56FourDayExercises,
+  stoppaniTable57AntagonistSplitExercises,
   stoppaniTable58FiveDayExercises,
   stoppaniTable59TwiceDailyExercises,
   stoppaniSplitTableExerciseRows
