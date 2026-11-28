@@ -17,8 +17,8 @@ Jim Stoppani, *Мышцы и сила. Большая энциклопедия*,
 | 31–40 | Chapter 4 — equipment | `stoppani-equipment-catalogue.ts` | 69-item equipment and accessory registry covers pp. 31–45; legacy taxonomy IDs are mapped. All entries remain draft. |
 | 41–45 | Chapter 4 — equipment (continuation) | `stoppani-equipment-catalogue.ts` and legacy `stoppaniEquipmentTaxonomy` | Unified registry now covers variable resistance, isokinetic and nonstandard devices; legacy export retained for compatibility and mapped to canonical IDs. |
 | 47–60 | Chapter 5 — hypertrophy programming | `stoppani-hypertrophy-programs.ts`, `stoppani-split-frameworks.ts`, `stoppani-programming-principles.ts` | Nine source table examples (5.1–5.9) are mapped at framework level; three exercise templates exist in legacy module. General principles on reps, rest, exercise order, volume variation and split progression are structured. Full table-by-table transcription for 5.2 and 5.4–5.9 remains incomplete. Page 46 is blank. |
-| 60–70 | Chapter 5 — chest, shoulders, back, trapezius, triceps and biceps | `stoppani-muscle-programming.ts` | Tables 5.10–5.14 checked against PDF text layer; source locator corrected to begin p. 60. Detailed order/conditional branches still need richer structured representation. |
-| 71–82 | Chapter 5 — forearms, legs, calves and abdominals | `stoppani-lower-body-core.ts` | Tables 5.15–5.19 checked against PDF text layer; table 5.19 on p. 82 added. Figure 5.11 on p. 81 is image-checked separately. Some conditional table branches remain summarized. |
+| 60–70 | Chapter 5 — chest, shoulders, back, trapezius, triceps and biceps | `stoppani-muscle-programming.ts` | Tables 5.10–5.14 checked against PDF text layer; source locator corrected to begin p. 60. Follow-up pass preserves the Smith-machine footnote, separates weekly lower-back guidance from total sets, and encodes the conditional five-exercise quadriceps order; further table/illustration checks remain. |
+| 71–82 | Chapter 5 — forearms, legs, calves and abdominals | `stoppani-lower-body-core.ts` | Tables 5.15–5.19 checked against PDF text layer; table 5.19 on p. 82 added. Figure 5.11 on p. 81 is image-checked separately. The five-exercise quadriceps branches from table 5.16 are now encoded; further table/illustration checks remain. |
 | 81 | Figure 5.11 — abdominal muscles and example movements | Caption and image audit in `stoppani-2010-source-audit.md` | **Image checked**; retain only caption-supported associations, not extra anatomy claims |
 | 82–90 | Chapter 5 conclusion / Chapter 6 opening | `stoppani-training-methods.ts` | Structured draft exists; page 82 table and methods need table-level traceability |
 | 91–170 | Chapters 6–8 | Existing chapter modules: advanced methods, rest/selection methods, exercise variation, training cycles, fat-loss/strength programs, specialization programs, strength training, main lifts | Source notes exist; **not converted into the unified ExerciseContent model** where exercise records are involved; tables and source-page links need systematic traceability |
@@ -113,3 +113,14 @@ On 2026-11-28, tables 5.10–5.19 were rechecked against the original PDF text l
 The source audit records the table-by-table values and remaining fidelity gaps. Most notably, the five-exercise quadriceps option in table 5.16 has conditional exercise ordering that is currently summarized rather than fully encoded. Some table guidance also has additional recommendations (for example, weekly lower-back work in table 5.12) that should be represented separately from the table's total-set range.
 
 Verification labels for the two chapter 5 programming modules were corrected to `text_checked`; image checking is separately recorded only where an actual rendered image/figure was inspected. This is not expert review or modern evidence validation.
+
+
+## Update — Chapter 5 table fidelity follow-up
+
+A direct re-extraction of PDF pp. 64–65 and p. 75 led to corrections in the programming records:
+- Table 5.12 lower-back work is stored as an additional weekly recommendation for the relevant splits, separate from the main total-set range; the five-day split retains it as exercise five.
+- Table 5.12 four-day and twice-daily order preserves the alternating third movement and the fourth straight-arm pulldown/pullover slot.
+- Table 5.16 whole-body quadriceps total is corrected to 3–6 sets. The five-exercise variant now retains the source's conditional order branches.
+- Table 5.10's Smith-machine substitution footnote is retained in the chest source notes.
+
+This is source transcription fidelity, not scientific endorsement. All affected records remain draft.
