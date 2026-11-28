@@ -85,3 +85,7 @@ A further 25 unresolved rows across five labels were checked against the origina
 ### Third manual link review
 
 Three specific biceps-program rows were linked to matching catalogue cards after checking the source wording and catalogue entries: one incline-bench curl row (catalogue p. 331) and two seated hammer-curl rows (catalogue p. 339). A distinct prone-on-incline-bench curl row remains unlinked because its body position differs. The registry records these as `confirmed_existing_mapping`; details and row IDs are in the review queue.
+
+### Fourth manual link review
+
+Four specific chest/back/shoulder rows were linked after matching equipment and unilateral execution against catalogue entries: Smith-machine flat bench press (1 row), one-arm dumbbell row (2 rows), and one-arm cable lateral raise (1 row). Similar but underspecified grip, bench-angle, and machine variants remain unlinked. Details are in the manual review queue.
