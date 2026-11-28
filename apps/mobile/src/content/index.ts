@@ -117,3 +117,18 @@ export {
   stoppaniExerciseCatalogShoulders,
   stoppaniQuarter2KeyPoints
 } from "./stoppani-strength-methods-and-cycles";
+
+export {
+  stoppaniExerciseCatalogQuarter3Source,
+  stoppaniShoulderExerciseContinuation,
+  stoppaniBackExerciseCatalog,
+  stoppaniTrapeziusExerciseCatalog,
+  stoppaniTricepsExerciseCatalog,
+  stoppaniBicepsExerciseCatalog,
+  stoppaniForearmExerciseCatalog,
+  stoppaniQuadricepsExerciseCatalog,
+  stoppaniHamstringsGlutesExerciseCatalog,
+  stoppaniCalvesExerciseCatalogContinuation,
+  stoppaniAbsExerciseCatalogStart,
+  stoppaniQuarter3KeyPoints
+} from "./stoppani-exercise-catalog-quarter3";
