@@ -143,3 +143,8 @@ Next source-transcription priority: tables 5.4–5.7.
 ## Update — Full table 5.2 transcription
 
 Page 49 was rendered at high resolution and visually checked. The 25 exercise rows in table 5.2 (experienced full-body split) are now structured in `stoppani-split-table-exercises.ts` with day, exercise title, printed set count, repetitions and page locator. Because the source table does not assign a muscle-group label to every exercise row, the data uses a neutral “all major groups” label rather than inferring individual muscle groups. All rows remain draft.
+
+
+## Update — Full split tables 5.4–5.7 transcribed
+
+On 2026-11-28, the printed pages for tables 5.4 (p. 51), 5.5 (p. 53), 5.6 (p. 54) and 5.7 (p. 55) were rendered and visually checked. The exercise-row registry now includes all visible rows, session labels, muscle-group labels, set counts, repetition ranges and page locators. The four tables contain 36, 24, 31 and 30 rows respectively. Two repetition cells remain explicitly unresolved because the scan is not legible; neither was inferred. Named exports were added to the content index. All records remain draft; no build or test result is implied by this content update.
