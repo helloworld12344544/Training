@@ -165,3 +165,14 @@ The original PDF text layer was re-extracted for pp. 47–60 and 67–79. Struct
 - **Tables 5.8 and 5.9, pp. 56–58:** the split framework now records the exact day-by-day muscle-group distribution for the five-day split and the morning/evening schedule for the twice-daily split. The full exercise, set and repetition lists have not yet been transcribed into structured records.
 
 These are source-fidelity checks against the Russian 2010 edition's text layer. They do not validate the author's anatomical explanations or programming recommendations as current evidence-based guidance.
+
+
+### Full structured transcription of split tables 5.8–5.9 — 2026-11-28
+
+Pages 57 and 58 were rendered at high resolution and visually checked against the PDF, not only extracted from the text layer. A new module, `apps/mobile/src/content/stoppani-split-table-exercises.ts`, stores the exercise rows for both tables with session, muscle group, exercise title, printed set count, repetition range and page locator. The module is exported from the content index.
+
+- **Table 5.8 (p. 57):** the five-day split is transcribed across Monday–Friday: chest and abdominal press; quadriceps, hamstrings and calves; back; shoulders, trapezius and abdominal press; triceps, biceps and forearms.
+- **Table 5.9 (p. 58):** the two-session-per-day split is transcribed for Monday, Tuesday, Thursday and Friday, with morning and evening sessions and all visible exercise rows.
+- Repeated exercise names in the source are retained as separate rows rather than deduplicated.
+- Where table 5.8 leaves a set-count cell blank for a consecutive exercise, the structured value is `null` and a transcription note explains that the printed cell was blank. No set count is inferred from a neighboring row.
+- All rows remain `draft`. The source table transcription is image-checked; this does not mean the exercise selection or high-volume schedules are endorsed as current recommendations.
