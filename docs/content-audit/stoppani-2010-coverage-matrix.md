@@ -163,3 +163,7 @@ The nine exercise tables (5.1–5.9) contain 273 source rows and 123 distinct no
 ## Update — Conservative program-row to exercise-card links
 
 Added `stoppani-split-exercise-links.ts` with one stable link record per split-table source row. Of 273 rows, 121 have a unique exact normalized-name match, 3 reuse an explicit pre-existing calf deduplication mapping, and 149 remain unlinked for manual review. Fuzzy matching and automatic merging are deliberately disabled. This is a first-pass reference link, not validation of exercise technique or safety.
+
+### Очередь ручной проверки связей таблиц сплитов
+
+Неразрешённые 149 строк (74 названия) сгруппированы по частоте и исходным страницам в [очереди ручной проверки](./stoppani-2010-split-exercise-link-review-queue.md). Это не утверждённые соответствия: `canonicalExerciseId` остаётся `null`, пока вариант упражнения не подтверждён по каталогу источника.
