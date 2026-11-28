@@ -153,3 +153,8 @@ On 2026-11-28, the printed pages for tables 5.4 (p. 51), 5.5 (p. 53), 5.6 (p. 54
 ## Update — Full split tables 5.1 and 5.3 transcribed
 
 Pages 48 and 50 were rendered and visually checked. Table 5.1 (beginner full-body session) contributes 8 structured exercise rows; table 5.3 (experienced upper/lower full-body split) contributes 36 rows across four training days. The module and content index now export both tables. Combined with tables 5.2 and 5.4–5.9, the exercise-row registry covers every split exercise table in Chapter 5. All entries remain draft; source transcription is not expert review or validation of training efficacy.
+
+
+## Update — Split-table repetition audit
+
+The nine exercise tables (5.1–5.9) contain 273 source rows and 123 distinct normalized labels. 59 labels recur across rows; repeated occurrences remain separate program prescriptions. Ten rows retain unresolved source cells: two repetition values are illegible on the page scans, and eight set-count cells are blank in table 5.8. A dedicated report, `docs/content-audit/stoppani-2010-split-table-dedup-audit.md`, records the counts, examples, page verification and conservative deduplication policy. No program rows were deleted or merged.
