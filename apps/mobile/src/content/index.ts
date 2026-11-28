@@ -38,3 +38,10 @@ export {
   stoppaniChapter6Framework
 } from "./stoppani-training-methods";
 export type { StoppaniTrainingMethod } from "./stoppani-training-methods";
+
+export {
+  stoppaniAdvancedMethodsSource,
+  stoppaniAdvancedMethods,
+  stoppaniPages91to100KeyPoints
+} from "./stoppani-advanced-methods";
+export type { StoppaniAdvancedMethod } from "./stoppani-advanced-methods";
