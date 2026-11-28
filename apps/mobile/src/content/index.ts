@@ -159,3 +159,6 @@ export { stoppaniFoundationsSource, stoppaniStrengthDefinitions, stoppaniMuscleW
 
 export { stoppaniEquipmentSource, stoppaniEquipmentClassification, stoppaniEquipmentCatalogue, stoppaniEquipmentCatalogueAudit } from "./stoppani-equipment-catalogue";
 export type { StoppaniEquipmentItem, StoppaniEquipmentGroup } from "./stoppani-equipment-catalogue";
+
+export { stoppaniSplitFrameworksSource, stoppaniSplitFrameworks, stoppaniSplitSelectionByExperience } from "./stoppani-split-frameworks";
+export type { StoppaniSplitFramework } from "./stoppani-split-frameworks";
