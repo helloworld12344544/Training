@@ -20,3 +20,13 @@ export {
   stoppaniPage61to70KeyPoints
 } from "./stoppani-muscle-programming";
 export type { MuscleGroupProgrammingGuide } from "./stoppani-muscle-programming";
+
+export {
+  stoppaniLowerBodyCoreSource,
+  stoppaniLowerBodyCoreSections,
+  stoppaniPage71to80KeyPoints
+} from "./stoppani-lower-body-core";
+export type {
+  StoppaniSplitRecommendation,
+  StoppaniMuscleSection
+} from "./stoppani-lower-body-core";
