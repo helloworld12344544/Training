@@ -139,3 +139,15 @@ The PDF text layer was re-extracted directly for pp. 60–82. The following chec
 - Changed source verification labels for pp. 61–70 and pp. 71–82 from `image_checked` to `text_checked`: the verification performed here is primarily a page-by-page text-layer check, not a full image/illustration verification. Figure 5.11 on p. 81 remains separately image-checked in the earlier audit.
 
 All these are source-fidelity checks only. Anatomical, biomechanical and training-effect claims remain author-attributed and require independent contemporary evidence review. The set ranges are not endorsed as current recommendations.
+
+
+### Chapter 5 follow-up fidelity corrections — 2026-11-28
+
+A second pass compared the exact table text on PDF pages 65 and 75 with the structured records:
+
+- **Table 5.12, p. 65:** weekly lower-back work is now represented as a separate additional recommendation for the whole-body, upper/lower or two-day, three-day, four-day and twice-daily variants. It is not silently folded into the table's total-set range. In the five-day variant, the lower-back movement is explicitly the fifth exercise.
+- **Table 5.12, p. 65:** the four-day and twice-daily exercise order now preserves the source's third movement as an alternating choice between the two principal pulling categories, followed by straight-arm pulldown or pullover.
+- **Table 5.16, p. 75:** corrected the whole-body total from 3–4 to **3–6** sets. The five-exercise option now records the conditional third- and fourth-exercise branches from the table instead of collapsing them into a generic multi-joint sequence. The four-exercise and twice-daily sequences are also spelled out.
+- **Table 5.10, p. 61:** the Smith-machine substitution footnote is preserved in the chest guide's source notes.
+
+These changes improve transcription fidelity only. They do not validate the author's programming as current evidence-based guidance or an individualized prescription.
