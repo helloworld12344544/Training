@@ -46,13 +46,14 @@ export default function App(){
   <Heading title="Start moving"/>{plans.map(x=><PlanCard key={x.id} item={x} onPress={()=>start(x.id)}/>)}<Button title="Build my own workout" secondary onPress={()=>{setItems([]);setTitle("My workout");setCatalog(true);setSaved(false)}}/>
  </View>;
  const train=()=> <View><Eyebrow>TRAINING LIBRARY</Eyebrow><Text style={s.pageTitle}>Choose your{"\n"}<Text style={s.lime}>next challenge.</Text></Text><Text style={s.sub}>Pick a session or build your own from the exercise library.</Text><Button title="Create my workout" onPress={()=>{setItems([]);setTitle("My workout");setCatalog(true);setSaved(false)}}/><Heading title="Training plans"/>{plans.map(x=><PlanCard key={x.id} item={x} onPress={()=>start(x.id)}/>)}</View>;
- const bookGroups=["Все",...Array.from(new Set(stoppaniExercises.map(x=>x.group)))];
- const filteredBook=stoppaniExercises.filter(x=>(bookGroup==="Все"||x.group===bookGroup)&&(!bookQuery.trim()||[x.name,x.group,x.category,x.equipment.join(" "),x.movementPattern].join(" ").toLowerCase().includes(bookQuery.trim().toLowerCase())));
+ const bookCatalogExercises=stoppaniExercises.filter(x=>!x.status.startsWith("duplicate_alias_pending_migration:"));
+ const bookGroups=["Все",...Array.from(new Set(bookCatalogExercises.map(x=>x.group)))];
+ const filteredBook=bookCatalogExercises.filter(x=>(bookGroup==="Все"||x.group===bookGroup)&&(!bookQuery.trim()||[x.name,x.group,x.category,x.equipment.join(" "),x.movementPattern].join(" ").toLowerCase().includes(bookQuery.trim().toLowerCase())));
  const book=()=> <View>
   <Eyebrow>LIBRARY · SOURCE: JIM STOPPANI</Eyebrow>
   <Text style={s.pageTitle}>The exercise{"\n"}<Text style={s.lime}>encyclopedia.</Text></Text>
   <Text style={s.sub}>Каталог упражнений из «Мышцы и сила. Большая энциклопедия», Эксмо, 2010. Это исследовательский индекс, а не утверждённые инструкции.</Text>
-  <View style={s.bookStats}><Text style={s.bookCount}>{stoppaniExercises.length}</Text><View style={{flex:1}}><Text style={s.planTitle}>ЗАПИСЕЙ В КАТАЛОГЕ</Text><Text style={s.muscles}>11 разделов · черновые данные</Text></View><Ionicons name="book-open" size={25} color={C.lime}/></View>
+  <View style={s.bookStats}><Text style={s.bookCount}>{bookCatalogExercises.length}</Text><View style={{flex:1}}><Text style={s.planTitle}>УПРАЖНЕНИЙ В КАТАЛОГЕ</Text><Text style={s.muscles}>11 разделов · черновые данные</Text></View><Ionicons name="book-open" size={25} color={C.lime}/></View>
   {selectedBookExercise?<View style={s.exerciseCard}>
    <TouchableOpacity onPress={()=>setSelectedBookExercise(null)} style={s.back}><Ionicons name="arrow-back" size={18} color={C.lime}/><Text style={s.backText}>К КАТАЛОГУ</Text></TouchableOpacity>
    <Eyebrow>{selectedBookExercise.group.toUpperCase()} · СТР. {selectedBookExercise.page??"—"}</Eyebrow>
