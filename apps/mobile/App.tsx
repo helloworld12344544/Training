@@ -2,9 +2,10 @@ import React, { useEffect, useMemo, useState } from "react";
 import { SafeAreaView, ScrollView, StatusBar, StyleSheet, Text, TextInput, TouchableOpacity, View, Alert } from "react-native";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Ionicons } from "@expo/vector-icons";
+import { stoppaniExercises } from "./src/data/stoppani-exercises";
 
 const C={bg:"#090B0F",panel:"#12161E",panel2:"#191F29",line:"#252D39",text:"#F4F6F8",muted:"#8792A2",dim:"#586273",lime:"#C8F169",limeSoft:"#26351B"};
-type Tab="today"|"train"|"progress";
+type Tab="today"|"train"|"book"|"progress";
 type SetRow={id:string;reps:string;weight:string;done:boolean};
 type Exercise={id:string;name:string;muscles:string;sets:SetRow[]};
 type SavedSession={id:string;title:string;date:string;completed:number;total:number};
@@ -27,6 +28,9 @@ export default function App(){
  const [seconds,setSeconds]=useState(60);
  const [running,setRunning]=useState(false);
  const [saved,setSaved]=useState(false);
+ const [bookQuery,setBookQuery]=useState("");
+ const [bookGroup,setBookGroup]=useState("Все");
+ const [selectedBookExercise,setSelectedBookExercise]=useState<(typeof stoppaniExercises)[number]|null>(null);
  useEffect(()=>{AsyncStorage.getItem(KEY).then(v=>{if(v){try{setHistory(JSON.parse(v) as SavedSession[])}catch{setHistory([])}}}).catch(()=>{});},[]);
  useEffect(()=>{if(!running)return;const t=setInterval(()=>setSeconds(v=>{if(v<=1){setRunning(false);return 0}return v-1}),1000);return()=>clearInterval(t)},[running]);
  const completed=useMemo(()=>items?.reduce((n,e)=>n+e.sets.filter(x=>x.done).length,0)??0,[items]);
@@ -42,6 +46,38 @@ export default function App(){
   <Heading title="Start moving"/>{plans.map(x=><PlanCard key={x.id} item={x} onPress={()=>start(x.id)}/>)}<Button title="Build my own workout" secondary onPress={()=>{setItems([]);setTitle("My workout");setCatalog(true);setSaved(false)}}/>
  </View>;
  const train=()=> <View><Eyebrow>TRAINING LIBRARY</Eyebrow><Text style={s.pageTitle}>Choose your{"\n"}<Text style={s.lime}>next challenge.</Text></Text><Text style={s.sub}>Pick a session or build your own from the exercise library.</Text><Button title="Create my workout" onPress={()=>{setItems([]);setTitle("My workout");setCatalog(true);setSaved(false)}}/><Heading title="Training plans"/>{plans.map(x=><PlanCard key={x.id} item={x} onPress={()=>start(x.id)}/>)}</View>;
+ const bookGroups=["Все",...Array.from(new Set(stoppaniExercises.map(x=>x.group)))];
+ const filteredBook=stoppaniExercises.filter(x=>(bookGroup==="Все"||x.group===bookGroup)&&(!bookQuery.trim()||[x.name,x.group,x.category,x.equipment.join(" "),x.movementPattern].join(" ").toLowerCase().includes(bookQuery.trim().toLowerCase())));
+ const book=()=> <View>
+  <Eyebrow>LIBRARY · SOURCE: JIM STOPPANI</Eyebrow>
+  <Text style={s.pageTitle}>The exercise{"\n"}<Text style={s.lime}>encyclopedia.</Text></Text>
+  <Text style={s.sub}>Каталог упражнений из «Мышцы и сила. Большая энциклопедия», Эксмо, 2010. Это исследовательский индекс, а не утверждённые инструкции.</Text>
+  <View style={s.bookStats}><Text style={s.bookCount}>{stoppaniExercises.length}</Text><View style={{flex:1}}><Text style={s.planTitle}>ЗАПИСЕЙ В КАТАЛОГЕ</Text><Text style={s.muscles}>11 разделов · черновые данные</Text></View><Ionicons name="book-open" size={25} color={C.lime}/></View>
+  {selectedBookExercise?<View style={s.exerciseCard}>
+   <TouchableOpacity onPress={()=>setSelectedBookExercise(null)} style={s.back}><Ionicons name="arrow-back" size={18} color={C.lime}/><Text style={s.backText}>К КАТАЛОГУ</Text></TouchableOpacity>
+   <Eyebrow>{selectedBookExercise.group.toUpperCase()} · СТР. {selectedBookExercise.page??"—"}</Eyebrow>
+   <Text style={s.exerciseName}>{selectedBookExercise.name}</Text>
+   <Text style={s.muscles}>{selectedBookExercise.category}</Text>
+   <Heading title="Классификация (черновик)"/>
+   <Text style={s.bookDetail}>Оборудование: {selectedBookExercise.equipment.join(", ")||"требует проверки"}</Text>
+   <Text style={s.bookDetail}>Паттерн: {selectedBookExercise.movementPattern}</Text>
+   <Text style={s.bookDetail}>Статус: {selectedBookExercise.status}</Text>
+   <Text style={s.bookDetail}>Источник: Джим Стоппани, «Мышцы и сила. Большая энциклопедия», Эксмо, 2010. {selectedBookExercise.locator}</Text>
+   <Text style={s.bookWarning}>Важно: карточка пока содержит только данные индекса. Техника, мышцы, суставы и безопасность требуют отдельной проверки по странице источника.</Text>
+   <Button title="Создать тренировку с этим упражнением" onPress={()=>{setItems([exercise(selectedBookExercise.name,"Мышечные группы уточняются")]);setTitle(selectedBookExercise.name);setSelectedBookExercise(null);setTab("train");setSaved(false)}}/>
+  </View>:<>
+   <TextInput value={bookQuery} onChangeText={setBookQuery} placeholder="Поиск упражнения, группы или оборудования" placeholderTextColor={C.dim} style={s.bookSearch}/>
+   <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{marginBottom:12}} contentContainerStyle={{gap:7}}>
+    {bookGroups.map(g=><TouchableOpacity key={g} onPress={()=>setBookGroup(g)} style={[s.bookFilter,bookGroup===g&&s.bookFilterActive]}><Text style={[s.bookFilterText,bookGroup===g&&{color:C.bg}]}>{g}</Text></TouchableOpacity>)}
+   </ScrollView>
+   <Text style={s.muscles}>Найдено: {filteredBook.length} · названия сохранены по источнику</Text>
+   {filteredBook.map(x=><TouchableOpacity key={x.id} onPress={()=>setSelectedBookExercise(x)} style={s.catalogRow}>
+    <View style={s.bookNumber}><Text style={s.bookNumberText}>{x.page??"—"}</Text></View>
+    <View style={{flex:1}}><Text style={s.exerciseName}>{x.name}</Text><Text style={s.muscles}>{x.group} · {x.category}</Text><Text style={s.bookMeta}>{x.equipment.join(" · ")||"Оборудование не определено"} · {x.status==="source_contents_checked_visual_review_pending"?"визуальная проверка ожидается":"черновик"}</Text></View>
+    <Ionicons name="chevron-forward" color={C.dim} size={18}/>
+   </TouchableOpacity>)}
+  </>}
+ </View>;
  const progress=()=> <View><Eyebrow>YOUR JOURNEY</Eyebrow><Text style={s.pageTitle}>Progress, not{"\n"}<Text style={s.lime}>perfection.</Text></Text><View style={s.progressCard}><Text style={s.statLabel}>SAVED WORKOUTS</Text><Text style={s.progressBig}>{history.length}</Text><Text style={s.sub}>Your saved sessions will appear here.</Text></View><Heading title="Recent sessions"/>{history.length===0?<Text style={s.empty}>No saved workouts yet. Your first session is waiting.</Text>:history.map(h=><View key={h.id} style={s.history}><View style={{flex:1}}><Text style={s.planTitle}>{h.title}</Text><Text style={s.planMeta}>{new Date(h.date).toLocaleDateString()} · {h.completed}/{h.total} SETS</Text></View><Ionicons name="checkmark-circle" color={C.lime} size={21}/></View>)}</View>;
  return <SafeAreaView style={s.safe}><StatusBar barStyle="light-content" backgroundColor={C.bg}/><View style={s.top}><View style={s.brandIcon}><Ionicons name="fitness" size={20} color={C.bg}/></View><View style={{flex:1}}><Text style={s.brand}>MUSCLE MAP</Text><Text style={s.brandSub}>TRAIN SMARTER</Text></View><Text style={s.beta}>BETA 0.2</Text></View>
  <ScrollView style={{flex:1}} contentContainerStyle={s.content} keyboardShouldPersistTaps="handled">
@@ -57,14 +93,14 @@ export default function App(){
   {catalog?<View style={s.catalog}><Heading title="Add an exercise"/>{library.map(x=><TouchableOpacity key={x.name} onPress={()=>add(x.name,x.muscles)} style={s.catalogRow}><View style={{flex:1}}><Text style={s.exerciseName}>{x.name}</Text><Text style={s.muscles}>{x.muscles}</Text></View><Ionicons name="add-circle-outline" color={C.lime} size={22}/></TouchableOpacity>)}</View>:<Button title="Add exercise" secondary onPress={()=>setCatalog(true)}/>}
   <View style={s.timer}><View style={{flex:1}}><Eyebrow>REST TIMER</Eyebrow><Text style={s.timerText}>{String(Math.floor(seconds/60)).padStart(2,"0")}:{String(seconds%60).padStart(2,"0")}</Text><Text style={s.muscles}>Recovery between sets</Text></View><TouchableOpacity onPress={()=>{setSeconds(60);setRunning(false)}} style={s.timerControl}><Ionicons name="refresh" color={C.text} size={17}/></TouchableOpacity><TouchableOpacity onPress={()=>setRunning(v=>!v)} style={s.timerPlay}><Ionicons name={running?"pause":"play"} color={C.bg} size={17}/></TouchableOpacity></View>
   <Button title={saved?"Saved to history":"Save workout"} disabled={saved||items.length===0} onPress={save}/>
- </View>:tab==="today"?home():tab==="train"?train():progress()}
+ </View>:tab==="today"?home():tab==="train"?train():tab==="book"?book():progress()}
  <Text style={s.footer}>MUSCLE MAP · MOVE WITH PURPOSE</Text>
  </ScrollView>
- {items===null?<View style={s.tabs}>{([{id:"today",icon:"home-outline",label:"TODAY"},{id:"train",icon:"barbell-outline",label:"TRAIN"},{id:"progress",icon:"stats-chart-outline",label:"PROGRESS"}] as const).map(x=><TouchableOpacity key={x.id} onPress={()=>setTab(x.id)} style={s.tab}><Ionicons name={x.icon} size={20} color={tab===x.id?C.lime:C.dim}/><Text style={[s.tabText,tab===x.id&&{color:C.lime}]}>{x.label}</Text><View style={[s.indicator,tab===x.id&&{backgroundColor:C.lime}]}/></TouchableOpacity>)}</View>:null}
+ {items===null?<View style={s.tabs}>{([{id:"today",icon:"home-outline",label:"TODAY"},{id:"train",icon:"barbell-outline",label:"TRAIN"},{id:"book",icon:"book-outline",label:"BOOK"},{id:"progress",icon:"stats-chart-outline",label:"PROGRESS"}] as const).map(x=><TouchableOpacity key={x.id} onPress={()=>setTab(x.id)} style={s.tab}><Ionicons name={x.icon} size={20} color={tab===x.id?C.lime:C.dim}/><Text style={[s.tabText,tab===x.id&&{color:C.lime}]}>{x.label}</Text><View style={[s.indicator,tab===x.id&&{backgroundColor:C.lime}]}/></TouchableOpacity>)}</View>:null}
  </SafeAreaView>;
 }
 const s=StyleSheet.create({
- safe:{flex:1,backgroundColor:C.bg},content:{paddingHorizontal:20,paddingTop:13,paddingBottom:30},
+ safe:{flex:1,backgroundColor:C.bg},bookStats:{flexDirection:"row",alignItems:"center",backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:16,padding:15,marginBottom:15,gap:13},bookCount:{color:C.lime,fontSize:30,fontWeight:"900"},bookSearch:{height:46,backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:13,paddingHorizontal:14,color:C.text,fontSize:12,marginBottom:12},bookFilter:{paddingHorizontal:12,paddingVertical:9,borderRadius:20,backgroundColor:C.panel,borderWidth:1,borderColor:C.line},bookFilterActive:{backgroundColor:C.lime,borderColor:C.lime},bookFilterText:{color:C.muted,fontSize:10,fontWeight:"800"},bookNumber:{minWidth:38,height:34,borderRadius:10,backgroundColor:C.limeSoft,alignItems:"center",justifyContent:"center",paddingHorizontal:5},bookNumberText:{color:C.lime,fontSize:10,fontWeight:"900"},bookMeta:{color:C.dim,fontSize:8,marginTop:5},bookDetail:{color:C.muted,fontSize:11,lineHeight:18,marginBottom:9},bookWarning:{color:"#D7C68B",fontSize:10,lineHeight:16,backgroundColor:"#282419",padding:12,borderRadius:11,marginTop:10},content:{paddingHorizontal:20,paddingTop:13,paddingBottom:30},
  top:{height:62,paddingHorizontal:21,flexDirection:"row",alignItems:"center",gap:11,borderBottomWidth:1,borderBottomColor:"#171C24"},brandIcon:{width:38,height:38,borderRadius:12,backgroundColor:C.lime,alignItems:"center",justifyContent:"center"},brand:{color:C.text,fontSize:13,fontWeight:"900",letterSpacing:2},brandSub:{color:C.dim,fontSize:8,fontWeight:"800",letterSpacing:1.7,marginTop:3},beta:{color:C.lime,backgroundColor:C.limeSoft,fontSize:8,fontWeight:"900",padding:7,borderRadius:8,overflow:"hidden"},
  eyebrow:{color:C.muted,fontSize:9,fontWeight:"800",letterSpacing:1.6,marginBottom:11},greeting:{flexDirection:"row",justifyContent:"space-between",alignItems:"center",marginBottom:22},greetTitle:{color:C.text,fontSize:37,lineHeight:40,fontWeight:"900",letterSpacing:-1.5},lime:{color:C.lime},avatar:{width:43,height:43,borderRadius:15,backgroundColor:C.panel2,borderWidth:1,borderColor:C.line,alignItems:"center",justifyContent:"center"},
  hero:{backgroundColor:"#171E18",borderRadius:23,borderWidth:1,borderColor:"#35432B",padding:20,minHeight:230,marginBottom:26,justifyContent:"center"},heroTitle:{color:C.text,fontSize:35,lineHeight:38,fontWeight:"900",letterSpacing:-1,marginTop:12},heroSub:{color:"#A5B09F",fontSize:12,marginTop:9},heroAction:{height:43,alignSelf:"flex-start",paddingHorizontal:14,backgroundColor:C.lime,borderRadius:13,flexDirection:"row",alignItems:"center",gap:10,marginTop:22},heroActionText:{color:C.bg,fontSize:9,fontWeight:"900",letterSpacing:1},
