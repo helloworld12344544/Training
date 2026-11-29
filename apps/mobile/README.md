@@ -54,3 +54,10 @@ Technique notes are maintained separately in `src/data/stoppani-exercise-notes.t
 ### Draft anatomy layer
 
 Exercise details also display a separate editorial anatomy hypothesis layer from `src/data/stoppani-exercise-anatomy.ts`: primary/secondary muscles, stabilizers, joint actions and broad contraction phases. It currently covers 202 source-note exercise IDs. These are explicitly unvalidated drafts, not claims from the book or medical/coaching prescriptions. Do not use them to drive training recommendations or 3D activation until visual, anatomical and expert review is complete.
+
+
+### Muscle structure ontology — first pass
+
+The prototype now has a stable anatomical structure dictionary in `src/data/anatomy-muscles.ts` (49 structures/groups), with IDs, broad region keys and cautious functional summaries. The 202 exercise-anatomy records now reference these IDs for primary, secondary and stabilizing roles; the existing readable labels remain for traceability. The exercise detail view resolves those IDs into anatomical structure names.
+
+This is a data-model milestone, not a finished anatomical atlas: some entries intentionally remain functional groups (for example, forearm flexors, core stabilizers and hamstrings) rather than pretending the source mapping identifies individual muscles. Region keys are planned 3D targets only; there are no meshes, surface coordinates or activation weights yet. All mappings require authoritative anatomy/biomechanics review before being used for muscle highlighting or training advice.
