@@ -53,12 +53,22 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 - Technique-derived draft tags were corrected for trunk flexion, reverse crunch/hip lift, knee raises, lateral flexion, trunk rotation, leg raises, flutter kicks, ball transfer and diagonal chops. Page 385 describes a partner ball-pass rotation; page 387–388 describes distinct dumbbell and cable diagonal chops.
 - The index still has 220 source-list entries, not 220 verified unique exercises. All entries remain drafts. Illustration inspection, particularly the exact identity of “Русские скручивания” (p. 385), is still pending.
 
+
+## Mobile app integration — Stoppani source library
+
+- The mobile app now imports the complete 256-row draft index from `apps/mobile/src/data/stoppani-exercises.ts`. The 22 legacy full-body duplicate aliases remain in source data for migration traceability and are filtered from browsing; 234 canonical rows are currently visible across 12 sections. This is not a claim of 234 unique movements.
+- Exercise detail screens render source page/locator, draft equipment and movement tags, and a clear warning when technique notes are not yet available.
+- `apps/mobile/src/data/stoppani-exercise-notes.ts` currently contains 68 source-derived note entries: chest instructions across printed pp. 248–263, selected shoulder press instructions on pp. 266–272, and back exercise instructions across pp. 284–301.
+- Notes include setup and execution summaries, source page, and review status. They are paraphrased source material, not independent coaching prescriptions. The text/OCR was checked for the cited ranges; visual illustration review, technical validation, anatomy mapping, and safety review remain open.
+- Several combined index rows represent multiple source variants (e.g. grips or machine variants). These are explicitly flagged in notes for later splitting; do not assume one index row always equals one distinct exercise.
+- App README documents the current integration boundary and pending review work.
+
 ## Known catalogue discrepancy
 Page 245 states that the exercise section contains 225 exercises. The back-cover/publication text on page 416 explicitly advertises 255 exercises for 11 muscle groups plus whole-body exercises. This confirms both claims appear in the same edition, but does not establish the actual number of unique exercise entries. Reconcile by counting all headings and distinguishing true variations from duplicates.
 
 ## Current work queue
-1. [x] Build first-pass inventory: 220 source-list entries; this is not a unique-exercise count. See [exercise-catalogue-audit.md](book-analysis/exercise-catalogue-audit.md).
-2. [x] Create normalized draft index with stable section/name keys and provisional equipment/movement tags: [exercise-index-draft-v1.md](book-analysis/exercise-index-draft-v1.md). All 220 entries remain draft pending source-page and visual review.
+1. [x] Build first-pass inventory: 256 indexed rows, including 22 legacy duplicate aliases; 234 canonical rows are currently exposed in the app. This is not a unique-exercise count. See [exercise-catalogue-audit.md](book-analysis/exercise-catalogue-audit.md).
+2. [x] Create normalized draft index with stable section/name keys and provisional equipment/movement tags: [exercise-index-draft-v1.md](book-analysis/exercise-index-draft-v1.md). All indexed entries remain draft pending source-page and visual review.
 3. [in progress] Visually audit exercise illustrations and OCR-sensitive technical instructions. OCR/source-instruction pass completed for printed pp. 359–365, 367–372 and 373–388; illustration review remains pending.
 4. Validate anatomy, technique, equipment, regressions and safety against current evidence before production import.
 5. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.11 before importing numerical protocols.
