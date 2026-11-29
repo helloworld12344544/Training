@@ -77,3 +77,10 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - The p. 398 dumbbell-raise description specifies lifting the dumbbells toward the armpits; the source title is retained in the index locator note.
 - The source text pass is complete for the full-body section. Page-image illustrations were not returned in the extracted read, so no visual verification is claimed. Olympic/ballistic lifts and complexes remain draft and require technique, coaching, and safety review.
 - Inventory now contains 242 source-list rows, not 242 verified unique exercises. The book's 225/255 claims remain unresolved.
+
+
+## Targeted source discrepancy review
+
+- Printed p. 361: the exercise titled «Подъём туловища» is described with the trainee kneeling, ankles fixed under a support or held by a partner, then slowly extending at the knees while the trunk and thighs lean forward and returning upright. This is consistent with a Nordic hamstring curl pattern, not a generic trunk extension. The index classification was corrected; exact illustration and equipment variant still need visual review.
+- Printed p. 385: the contents heading says «Русские скручивания», but the instruction describes supine leg wipers: legs raised vertically, hands holding a stable anchor behind the head, and legs lowered alternately to the right and left. A separate standing partner medicine-ball rotation follows. The source title/instruction conflict is preserved as an uncertainty; do not publish the exercise as Russian twists until the original illustration/edition is reconciled.
+- This was a text-level source audit. Page images were not supplied by the PDF reader, so no visual confirmation is claimed.
