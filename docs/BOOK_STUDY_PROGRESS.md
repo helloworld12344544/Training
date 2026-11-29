@@ -117,3 +117,12 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Flagged combined rows for normalization: close-grip bench variants, lying triceps extensions on flat/decline benches, cable pressdown grip variants, standing/lying cable curls, and the three hammer-curl variants.
 - The first quadriceps pages distinguish Jefferson and Zercher squats; the single-leg squat entry notes a dumbbell option. The leg-press subsection begins on p. 353 and is outside this pass.
 - Source text and contents were checked, but PDF page illustrations were not returned. No visual or production-ready validation is claimed.
+
+
+## Source audit — printed pp. 353–402
+
+- Reviewed pages 353–402. Added exact page mappings for quadriceps entries 142–151 (pp. 353–357). Rechecked existing hamstrings/glutes and calves entries 174–192 (pp. 360–372), and core entries 193–220 (pp. 374–388).
+- Preserved the source title “Русские скручивания” for entry 214 and its source-described alternating leg-lowering movement. The user explicitly confirmed this naming; it must not be treated as an OCR/title error or renamed without consent.
+- The full-body chapter starts on p. 389; its contents are on p. 390 and exercise descriptions span pp. 390–401. Added page mappings to legacy rows 152–173; normalized rows 221–242 already map to the same 22 entries. This reveals a duplicate set of 22 full-body rows with divergent IDs/classifications. Keep both for now; resolve in a dedicated ID/deduplication migration, not by silent deletion.
+- No separate exercise description was found on p. 402; the final full-body exercise description ends on p. 401, followed by reference material.
+- OCR/text and contents were checked. Page images were not returned, so visual, anatomical, technical and safety reviews remain pending. Olympic/ballistic lifts and compound complexes require dedicated safety review.
