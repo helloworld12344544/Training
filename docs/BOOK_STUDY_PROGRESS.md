@@ -18,18 +18,21 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 | 2. Разновидности тренировок | 15–24 | Previously processed; needs audit | Verify against original |
 | 3. Тренировочные циклы | 25–30 | Previously processed; needs audit | Verify against original |
 | 4. Оборудование для силовых тренировок | 31–44 | Partial/draft | Existing records require OCR and image audit |
-| 5. Тактика увеличения мышечной массы | 47–82 | Source-checked first pass | See [chapter-05.md](book-analysis/chapter-05.md); image/table audit still open |
-| 6. Программы тренировок для увеличения мышечной массы | 83–120 | Source-checked first pass | See [chapter-06.md](book-analysis/chapter-06.md); table image audit and evidence review open |
-| 7. Периодизированные программы | 121–132 | Partial source-checked | See [chapter-07.md](book-analysis/chapter-07.md); chapter continues from p. 133 |
+| 5. Тактика увеличения мышечной массы | 47–82 | Source-checked first pass | [chapter-05.md](book-analysis/chapter-05.md); image/table audit open |
+| 6. Программы тренировок для увеличения мышечной массы | 83–120 | Source-checked first pass | [chapter-06.md](book-analysis/chapter-06.md); table image audit and evidence review open |
+| 7. Периодизированные программы | 121–150 | Source-checked first pass | [chapter-07.md](book-analysis/chapter-07.md); visual table audit and evidence review open |
+| 8. Тактика увеличения силы мышц | 153–168 | Source-checked first pass | [chapter-08.md](book-analysis/chapter-08.md); table audit and evidence review open |
+| 9. Программы тренировок для увеличения силы мышц | 169–182 | Partial source-checked | [chapter-09.md](book-analysis/chapter-09.md); continue from p. 183 |
 
 ## Known prior catalogue state
 Earlier project notes reported 216 normalized exercise drafts from later pages, including a separate calf-exercise review. These counts have not yet been independently verified against the current repository tree. Do not treat them as approved records or assume they cover all 255 exercises.
 
 ## Current work queue
-1. Continue chapter 7 from printed/PDF page 133.
-2. Re-audit chapter 5 tables and pages 64–77 against page images.
-3. Visually audit chapter 6 tables 6.1–6.33 and chapter 7 tables 7.1–7.4 before importing numerical protocols.
-4. Reconcile every exercise against the advertised 255 total without deleting duplicates prematurely.
-5. Complete anatomy, technique, equipment and media review.
-6. Separate historical author claims from current evidence review.
-7. Run schema validation and content-quality checks before app integration.
+1. Continue chapter 9 from printed/PDF page 183.
+2. Continue sequentially through the strength-training chapters.
+3. Visually audit tables 7.1–7.5, 8.1–8.9 and 9.1–9.7 before importing numerical protocols.
+4. Re-audit chapter 5 tables and pages 64–77; visually audit chapter 6 tables 6.1–6.33.
+5. Reconcile every exercise against the advertised 255 total without deleting duplicates prematurely.
+6. Complete anatomy, technique, equipment and media review.
+7. Separate historical author claims from current evidence review.
+8. Run schema validation and content-quality checks before app integration.
