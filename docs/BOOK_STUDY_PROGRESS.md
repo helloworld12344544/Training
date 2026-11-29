@@ -32,12 +32,13 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 Page 245 states that the exercise section contains 225 exercises. The back-cover/publication text on page 416 explicitly advertises 255 exercises for 11 muscle groups plus whole-body exercises. This confirms both claims appear in the same edition, but does not establish the actual number of unique exercise entries. Reconcile by counting all headings and distinguishing true variations from duplicates.
 
 ## Current work queue
-1. [x] Build first-pass inventory: 220 source-list entries; not a unique-exercise count. See [exercise-catalogue-audit.md](book-analysis/exercise-catalogue-audit.md).
-2. [x] Create normalized draft index with stable section/name keys and provisional equipment/movement tags: [exercise-index-draft-v1.md](book-analysis/exercise-index-draft-v1.md). All 220 entries remain draft pending source-page and visual review.\n3. Visually audit exercise illustrations and OCR-sensitive technical instructions.
-3. Validate anatomy, technique, equipment, regressions and safety against current evidence before production import.
-3. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.11 before importing numerical protocols.
-4. Re-audit chapter 5 tables and pages 64–77; visually audit chapter 6 tables 6.1–6.33.
-5. Reconcile every exercise against the book's stated counts without deleting variants prematurely. The inventory contains 220 source-list entries. The 225/255 claims remain unresolved.
-6. Complete anatomy, technique, equipment and media review.
-7. Separate historical author claims from current evidence review.
-8. Run schema validation and content-quality checks before app integration.
+1. [x] Build first-pass inventory: 220 source-list entries; this is not a unique-exercise count. See [exercise-catalogue-audit.md](book-analysis/exercise-catalogue-audit.md).
+2. [x] Create normalized draft index with stable section/name keys and provisional equipment/movement tags: [exercise-index-draft-v1.md](book-analysis/exercise-index-draft-v1.md). All 220 entries remain draft pending source-page and visual review.
+3. Visually audit exercise illustrations and OCR-sensitive technical instructions.
+4. Validate anatomy, technique, equipment, regressions and safety against current evidence before production import.
+5. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.11 before importing numerical protocols.
+6. Re-audit chapter 5 tables and pages 64–77; visually audit chapter 6 tables 6.1–6.33.
+7. Reconcile every exercise against the book's stated counts without deleting variants prematurely. The inventory contains 220 source-list entries. The 225/255 claims remain unresolved.
+8. Complete anatomy, technique, equipment and media review.
+9. Separate historical author claims from current evidence review.
+10. Run schema validation and content-quality checks before app integration.
