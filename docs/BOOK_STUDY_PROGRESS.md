@@ -150,3 +150,12 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Added `docs/book-analysis/exercise-normalization-audit.md` with draft controlled vocabularies for equipment and movement patterns, legacy-tag retirement guidance, and unresolved classifications.
 - Applied high-confidence movement-tag corrections in the index: rows 19–20, 95–103, 104–129, 130–132, 146–147 and 150–151.
 - Did not globally replace `bodyweight_or_unspecified`; equipment tags need per-row source review. Shared TypeScript types were not changed; no production approval is implied.
+
+
+## Draft anatomy and biomechanics layer
+
+- Added `apps/mobile/src/data/stoppani-exercise-anatomy.ts` with 202 ID-linked draft mappings for primary muscles, secondary muscles, stabilizers, joint actions and broad contraction-phase descriptions.
+- The mapping is an editorial anatomy hypothesis layer, not source-derived Stoppani content. Every entry is marked `anatomy_hypothesis_requires_expert_review`; the mobile exercise detail screen displays this status and a warning.
+- Muscle roles and joint actions are conditional on the exact execution, grip, range of motion, equipment and individual technique. Broad contraction descriptions are not a substitute for phase-by-phase kinematic analysis.
+- The 202 mapped IDs match the 202 current source-note IDs; duplicate/legacy catalogue aliases and entries without source-note coverage are not silently assigned anatomy.
+- Next validation: inspect original page illustrations, split combined exercise variants, verify anatomy against authoritative references, and obtain qualified coaching/biomechanics review before using this layer for programming recommendations or 3D muscle activation.
