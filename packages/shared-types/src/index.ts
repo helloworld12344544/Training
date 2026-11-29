@@ -1,3 +1,26 @@
+/** Draft source index record. This is not a user-facing, approved exercise card. */
+export type ExerciseIndexReviewStatus =
+  | "draft_page_mapping_pending"
+  | "source_contents_checked_visual_review_pending"
+  | "uncertain_visual_review"
+  | "duplicate_candidate"
+  | "ready_for_content_review";
+
+export interface ExerciseIndexEntry {
+  /** Stable source-index key; not yet the production ExerciseContent.id. */
+  exerciseId: string;
+  group: string;
+  category: string;
+  /** Preserve the source wording; editorial display names may be added separately. */
+  sourceTitle: string;
+  printedPage?: number;
+  sourceLocator: string;
+  /** Provisional tags inferred from title; require source/technical review. */
+  equipmentDraft: string[];
+  movementPatternDraft: string;
+  reviewStatus: ExerciseIndexReviewStatus;
+}
+
 export type ExerciseGoal =
   | "strength"
   | "hypertrophy"
