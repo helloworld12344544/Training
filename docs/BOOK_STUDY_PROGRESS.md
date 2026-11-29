@@ -1,6 +1,6 @@
 # Book study progress — Jim Stoppani
 
-Source: Jim Stoppani, «Мышцы и сила. Большая энциклопедия», Эксмо, 2010 (416 printed/PDF pages; source advertises 255 exercises and 11 muscle groups).
+Source: Jim Stoppani, «Мышцы и сила. Большая энциклопедия», Эксмо, 2010 (416 printed/PDF pages; the source contains differing exercise-count claims that still need reconciliation).
 
 ## Ground rules
 - The book is a source, not an automatic authority for current recommendations.
@@ -23,17 +23,18 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 | 7. Периодизированные программы | 121–150 | Source-checked first pass | [chapter-07.md](book-analysis/chapter-07.md); visual table audit and evidence review open |
 | 8. Тактика увеличения силы мышц | 153–168 | Source-checked first pass | [chapter-08.md](book-analysis/chapter-08.md); table audit and evidence review open |
 | 9. Программы тренировок для увеличения силы мышц | 169–218 | Source-checked first pass | [chapter-09.md](book-analysis/chapter-09.md); methods and protocols summarized, table audit open |
-| 10. Тренировочные циклы для увеличения силы мышц | 219–232 | Partial source-checked | [chapter-10.md](book-analysis/chapter-10.md); continue from p. 233 |
+| 10. Тренировочные циклы для увеличения силы мышц | 219–244 | Source-checked first pass | [chapter-10.md](book-analysis/chapter-10.md); general and single-lift cycles summarized, table audit open |
+| Каталог упражнений: грудь и плечи | 245–281 | Partial source-checked | [exercise-catalogue-chest-shoulders.md](book-analysis/exercise-catalogue-chest-shoulders.md); chest section summarized, shoulder section continues |
 
-## Known prior catalogue state
-Earlier project notes reported 216 normalized exercise drafts from later pages, including a separate calf-exercise review. These counts have not yet been independently verified against the current repository tree. Do not treat them as approved records or assume they cover all 255 exercises.
+## Known catalogue discrepancy
+Page 245 states that the exercise section contains 225 exercises, while other project/source notes refer to 255 exercises and 11 muscle groups. Neither count is treated as verified. Reconcile by counting unique exercise descriptions across all muscle-group sections and distinguishing true variations from duplicates.
 
 ## Current work queue
-1. Continue chapter 10 from printed/PDF page 233.
-2. Continue sequentially through the remaining chapters.
-3. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.8 before importing numerical protocols.
+1. Continue the shoulder exercise section from printed/PDF page 282.
+2. Continue the exercise catalogue sequentially through the remaining muscle groups.
+3. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.11 before importing numerical protocols.
 4. Re-audit chapter 5 tables and pages 64–77; visually audit chapter 6 tables 6.1–6.33.
-5. Reconcile every exercise against the advertised 255 total without deleting duplicates prematurely.
+5. Reconcile every exercise against the book's stated counts without deleting variants prematurely.
 6. Complete anatomy, technique, equipment and media review.
 7. Separate historical author claims from current evidence review.
 8. Run schema validation and content-quality checks before app integration.
