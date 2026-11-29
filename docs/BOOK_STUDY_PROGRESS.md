@@ -100,3 +100,11 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Corrected the provisional equipment tag for the Arnold press (entry 37) to dumbbell.
 - Preserved source headings for the two barbell front-raise variants on p. 276; their unusual supported positions need image review before normalization. High-pull entries remain distinct from front/lateral raise categories.
 - This was an OCR/text-level pass only; illustrations were not returned. Visual, technical and safety review remains open.
+
+
+## Exercise-index page mapping — back
+
+- Completed first page mapping for index entries 61–86 using the contents on printed p. 284 and extracted instructions across pp. 284–301.
+- Flagged combined source rows for normalization: barbell grip variants, Smith-machine bilateral/unilateral row, T-bar/chest-supported row, seated cable row/unilateral variant, lat pulldown grip variants, straight-arm cable pulldown bilateral/unilateral, and three lower-back extension variants.
+- Kept the book's stiff-leg deadlift (p. 299) distinct from the Romanian deadlift; the source explicitly contrasts their target emphasis. Barbell bends/good morning (p. 299) are a separate hip-hinge/trunk-extension pattern.
+- This was text/OCR plus contents mapping only. PDF illustrations were not returned; visual and safety review remains pending.
