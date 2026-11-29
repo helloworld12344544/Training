@@ -46,13 +46,20 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 - Printed pp. 367–372 (PDF pages 367–372): calf chapter, contents list and all nine exercise descriptions checked. Entries 184–188 are standing/gastrocnemius-biased calf raises; entries 189–192 are seated/soleus-biased raises. Confirmed equipment setups include lever calf machine, power rack/barbell, Smith machine, leg-press machine, donkey calf machine, seated calf machine, dumbbells/bench/foot platform.
 - These are text/OCR and page-mapping checks only; the PDF page illustrations were not returned in the extracted result, so visual confirmation and production approval remain open.
 
+## Exercise-catalogue visual/OCR pass
+
+- Printed pp. 373–388 (PDF pages 373–388): read the chapter introduction, contents and all 28 exercise descriptions. Confirmed page mapping for upper abdominal, lower abdominal, oblique and core sections.
+- OCR-sensitive contents page 374 contains several corrupted page numbers/titles (including 362/383/3SZ/365/3SE/38Й); the exercise descriptions and page sequence on pp. 374–388 support the existing index mapping. Preserve this as an OCR warning rather than silently treating the damaged contents text as authoritative.
+- Technique-derived draft tags were corrected for trunk flexion, reverse crunch/hip lift, knee raises, lateral flexion, trunk rotation, leg raises, flutter kicks, ball transfer and diagonal chops. Page 385 describes a partner ball-pass rotation; page 387–388 describes distinct dumbbell and cable diagonal chops.
+- The index still has 220 source-list entries, not 220 verified unique exercises. All entries remain drafts. Illustration inspection, particularly the exact identity of “Русские скручивания” (p. 385), is still pending.
+
 ## Known catalogue discrepancy
 Page 245 states that the exercise section contains 225 exercises. The back-cover/publication text on page 416 explicitly advertises 255 exercises for 11 muscle groups plus whole-body exercises. This confirms both claims appear in the same edition, but does not establish the actual number of unique exercise entries. Reconcile by counting all headings and distinguishing true variations from duplicates.
 
 ## Current work queue
 1. [x] Build first-pass inventory: 220 source-list entries; this is not a unique-exercise count. See [exercise-catalogue-audit.md](book-analysis/exercise-catalogue-audit.md).
 2. [x] Create normalized draft index with stable section/name keys and provisional equipment/movement tags: [exercise-index-draft-v1.md](book-analysis/exercise-index-draft-v1.md). All 220 entries remain draft pending source-page and visual review.
-3. [in progress] Visually audit exercise illustrations and OCR-sensitive technical instructions. OCR/source-instruction pass completed for printed pp. 359–365 and 367–372; illustration review remains pending.
+3. [in progress] Visually audit exercise illustrations and OCR-sensitive technical instructions. OCR/source-instruction pass completed for printed pp. 359–365, 367–372 and 373–388; illustration review remains pending.
 4. Validate anatomy, technique, equipment, regressions and safety against current evidence before production import.
 5. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.11 before importing numerical protocols.
 6. Re-audit chapter 5 tables and pages 64–77; visually audit chapter 6 tables 6.1–6.33.
