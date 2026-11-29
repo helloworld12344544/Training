@@ -159,3 +159,13 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Muscle roles and joint actions are conditional on the exact execution, grip, range of motion, equipment and individual technique. Broad contraction descriptions are not a substitute for phase-by-phase kinematic analysis.
 - The 202 mapped IDs match the 202 current source-note IDs; duplicate/legacy catalogue aliases and entries without source-note coverage are not silently assigned anatomy.
 - Next validation: inspect original page illustrations, split combined exercise variants, verify anatomy against authoritative references, and obtain qualified coaching/biomechanics review before using this layer for programming recommendations or 3D muscle activation.
+
+
+
+## Stable muscle-structure ontology — first implementation
+
+- Added `apps/mobile/src/data/anatomy-muscles.ts` with 49 stable anatomical structure/group IDs, Russian display names, broad body regions, cautious functional summaries and planned region keys.
+- Added ID references to all 202 exercise-anatomy draft records for primary, secondary and stabilizing structures. Existing human-readable labels are retained for traceability; every current label maps to one or more ontology IDs.
+- The exercise detail UI now resolves those IDs and displays the anatomical structures separately from the original draft role labels.
+- The ontology intentionally preserves functional groups where the current exercise mapping is too broad to justify individual muscle assignments. It does not invent origins/insertions, 3D meshes, surface coordinates or activation weights.
+- All entries remain pending anatomy-reference and expert review. Region keys are future 3D integration targets, not connected geometry.
