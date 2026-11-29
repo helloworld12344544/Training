@@ -4,6 +4,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Ionicons } from "@expo/vector-icons";
 import { stoppaniExercises } from "./src/data/stoppani-exercises";
 import { stoppaniExerciseNotes } from "./src/data/stoppani-exercise-notes";
+import { stoppaniExerciseAnatomyDraft } from "./src/data/stoppani-exercise-anatomy";
 
 const C={bg:"#090B0F",panel:"#12161E",panel2:"#191F29",line:"#252D39",text:"#F4F6F8",muted:"#8792A2",dim:"#586273",lime:"#C8F169",limeSoft:"#26351B"};
 type Tab="today"|"train"|"book"|"progress";
@@ -75,6 +76,20 @@ export default function App(){
     {stoppaniExerciseNotes[selectedBookExercise.id].sourceContext?<Text style={s.bookDetail}>{stoppaniExerciseNotes[selectedBookExercise.id].sourceContext}</Text>:null}
     <Text style={s.bookWarning}>{stoppaniExerciseNotes[selectedBookExercise.id].reviewNote} Это изложение источника, не индивидуальная рекомендация.</Text>
    </View>:<Text style={s.bookWarning}>Для этого упражнения пока доступен только индекс. Техника, мышцы, суставы и безопасность требуют отдельной проверки по странице источника.</Text>}
+   {stoppaniExerciseAnatomyDraft[selectedBookExercise.id]?<View style={s.sourceNotes}>
+    <Eyebrow>АНАТОМИЧЕСКАЯ ГИПОТЕЗА · ЧЕРНОВИК</Eyebrow>
+    <Heading title="Основные мышцы"/>
+    <Text style={s.bookDetail}>{stoppaniExerciseAnatomyDraft[selectedBookExercise.id].primary.join(" · ")}</Text>
+    <Heading title="Вспомогательные мышцы"/>
+    <Text style={s.bookDetail}>{stoppaniExerciseAnatomyDraft[selectedBookExercise.id].secondary.join(" · ")}</Text>
+    <Heading title="Стабилизаторы"/>
+    <Text style={s.bookDetail}>{stoppaniExerciseAnatomyDraft[selectedBookExercise.id].stabilizers.join(" · ")}</Text>
+    <Heading title="Движения в суставах"/>
+    {stoppaniExerciseAnatomyDraft[selectedBookExercise.id].jointActions.map((x,i)=><Text key={"joint"+i} style={s.bookDetail}>{x}</Text>)}
+    <Heading title="Типы мышечной работы"/>
+    <Text style={s.bookDetail}>{stoppaniExerciseAnatomyDraft[selectedBookExercise.id].contraction}</Text>
+    <Text style={s.bookWarning}>Это предварительная анатомо-биомеханическая разметка MUSCLE MAP, а не утверждение из книги. Требует сверки по конкретной технике, амплитуде, хвату и экспертной проверки.</Text>
+   </View>:null}
    <Button title="Создать тренировку с этим упражнением" onPress={()=>{setItems([exercise(selectedBookExercise.name,"Мышечные группы уточняются")]);setTitle(selectedBookExercise.name);setSelectedBookExercise(null);setTab("train");setSaved(false)}}/>
   </View>:<>
    <TextInput value={bookQuery} onChangeText={setBookQuery} placeholder="Поиск упражнения, группы или оборудования" placeholderTextColor={C.dim} style={s.bookSearch}/>
