@@ -3,6 +3,7 @@ import { SafeAreaView, ScrollView, StatusBar, StyleSheet, Text, TextInput, Touch
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Ionicons } from "@expo/vector-icons";
 import { stoppaniExercises } from "./src/data/stoppani-exercises";
+import { stoppaniExerciseNotes } from "./src/data/stoppani-exercise-notes";
 
 const C={bg:"#090B0F",panel:"#12161E",panel2:"#191F29",line:"#252D39",text:"#F4F6F8",muted:"#8792A2",dim:"#586273",lime:"#C8F169",limeSoft:"#26351B"};
 type Tab="today"|"train"|"book"|"progress";
@@ -64,7 +65,16 @@ export default function App(){
    <Text style={s.bookDetail}>Паттерн: {selectedBookExercise.movementPattern}</Text>
    <Text style={s.bookDetail}>Статус: {selectedBookExercise.status}</Text>
    <Text style={s.bookDetail}>Источник: Джим Стоппани, «Мышцы и сила. Большая энциклопедия», Эксмо, 2010. {selectedBookExercise.locator}</Text>
-   <Text style={s.bookWarning}>Важно: карточка пока содержит только данные индекса. Техника, мышцы, суставы и безопасность требуют отдельной проверки по странице источника.</Text>
+   {stoppaniExerciseNotes[selectedBookExercise.id]?<View style={s.sourceNotes}>
+    <Eyebrow>ИЗ ИСТОЧНИКА · СТР. {stoppaniExerciseNotes[selectedBookExercise.id].sourcePage}</Eyebrow>
+    <Text style={s.sourceStatus}>Текст страницы проверен · визуальная проверка ожидается</Text>
+    <Heading title="Исходное положение"/>
+    {stoppaniExerciseNotes[selectedBookExercise.id].setup.map((step,i)=><Text key={"setup"+i} style={s.bookDetail}>{i+1}. {step}</Text>)}
+    <Heading title="Выполнение по книге"/>
+    {stoppaniExerciseNotes[selectedBookExercise.id].execution.map((step,i)=><Text key={"exec"+i} style={s.bookDetail}>{i+1}. {step}</Text>)}
+    {stoppaniExerciseNotes[selectedBookExercise.id].sourceContext?<Text style={s.bookDetail}>{stoppaniExerciseNotes[selectedBookExercise.id].sourceContext}</Text>:null}
+    <Text style={s.bookWarning}>{stoppaniExerciseNotes[selectedBookExercise.id].reviewNote} Это изложение источника, не индивидуальная рекомендация.</Text>
+   </View>:<Text style={s.bookWarning}>Для этого упражнения пока доступен только индекс. Техника, мышцы, суставы и безопасность требуют отдельной проверки по странице источника.</Text>}
    <Button title="Создать тренировку с этим упражнением" onPress={()=>{setItems([exercise(selectedBookExercise.name,"Мышечные группы уточняются")]);setTitle(selectedBookExercise.name);setSelectedBookExercise(null);setTab("train");setSaved(false)}}/>
   </View>:<>
    <TextInput value={bookQuery} onChangeText={setBookQuery} placeholder="Поиск упражнения, группы или оборудования" placeholderTextColor={C.dim} style={s.bookSearch}/>
@@ -101,7 +111,7 @@ export default function App(){
  </SafeAreaView>;
 }
 const s=StyleSheet.create({
- safe:{flex:1,backgroundColor:C.bg},bookStats:{flexDirection:"row",alignItems:"center",backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:16,padding:15,marginBottom:15,gap:13},bookCount:{color:C.lime,fontSize:30,fontWeight:"900"},bookSearch:{height:46,backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:13,paddingHorizontal:14,color:C.text,fontSize:12,marginBottom:12},bookFilter:{paddingHorizontal:12,paddingVertical:9,borderRadius:20,backgroundColor:C.panel,borderWidth:1,borderColor:C.line},bookFilterActive:{backgroundColor:C.lime,borderColor:C.lime},bookFilterText:{color:C.muted,fontSize:10,fontWeight:"800"},bookNumber:{minWidth:38,height:34,borderRadius:10,backgroundColor:C.limeSoft,alignItems:"center",justifyContent:"center",paddingHorizontal:5},bookNumberText:{color:C.lime,fontSize:10,fontWeight:"900"},bookMeta:{color:C.dim,fontSize:8,marginTop:5},bookDetail:{color:C.muted,fontSize:11,lineHeight:18,marginBottom:9},bookWarning:{color:"#D7C68B",fontSize:10,lineHeight:16,backgroundColor:"#282419",padding:12,borderRadius:11,marginTop:10},content:{paddingHorizontal:20,paddingTop:13,paddingBottom:30},
+ safe:{flex:1,backgroundColor:C.bg},sourceNotes:{backgroundColor:C.panel2,borderRadius:14,padding:13,marginTop:12},sourceStatus:{color:C.lime,fontSize:9,fontWeight:"800",marginBottom:8},bookStats:{flexDirection:"row",alignItems:"center",backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:16,padding:15,marginBottom:15,gap:13},bookCount:{color:C.lime,fontSize:30,fontWeight:"900"},bookSearch:{height:46,backgroundColor:C.panel,borderWidth:1,borderColor:C.line,borderRadius:13,paddingHorizontal:14,color:C.text,fontSize:12,marginBottom:12},bookFilter:{paddingHorizontal:12,paddingVertical:9,borderRadius:20,backgroundColor:C.panel,borderWidth:1,borderColor:C.line},bookFilterActive:{backgroundColor:C.lime,borderColor:C.lime},bookFilterText:{color:C.muted,fontSize:10,fontWeight:"800"},bookNumber:{minWidth:38,height:34,borderRadius:10,backgroundColor:C.limeSoft,alignItems:"center",justifyContent:"center",paddingHorizontal:5},bookNumberText:{color:C.lime,fontSize:10,fontWeight:"900"},bookMeta:{color:C.dim,fontSize:8,marginTop:5},bookDetail:{color:C.muted,fontSize:11,lineHeight:18,marginBottom:9},bookWarning:{color:"#D7C68B",fontSize:10,lineHeight:16,backgroundColor:"#282419",padding:12,borderRadius:11,marginTop:10},content:{paddingHorizontal:20,paddingTop:13,paddingBottom:30},
  top:{height:62,paddingHorizontal:21,flexDirection:"row",alignItems:"center",gap:11,borderBottomWidth:1,borderBottomColor:"#171C24"},brandIcon:{width:38,height:38,borderRadius:12,backgroundColor:C.lime,alignItems:"center",justifyContent:"center"},brand:{color:C.text,fontSize:13,fontWeight:"900",letterSpacing:2},brandSub:{color:C.dim,fontSize:8,fontWeight:"800",letterSpacing:1.7,marginTop:3},beta:{color:C.lime,backgroundColor:C.limeSoft,fontSize:8,fontWeight:"900",padding:7,borderRadius:8,overflow:"hidden"},
  eyebrow:{color:C.muted,fontSize:9,fontWeight:"800",letterSpacing:1.6,marginBottom:11},greeting:{flexDirection:"row",justifyContent:"space-between",alignItems:"center",marginBottom:22},greetTitle:{color:C.text,fontSize:37,lineHeight:40,fontWeight:"900",letterSpacing:-1.5},lime:{color:C.lime},avatar:{width:43,height:43,borderRadius:15,backgroundColor:C.panel2,borderWidth:1,borderColor:C.line,alignItems:"center",justifyContent:"center"},
  hero:{backgroundColor:"#171E18",borderRadius:23,borderWidth:1,borderColor:"#35432B",padding:20,minHeight:230,marginBottom:26,justifyContent:"center"},heroTitle:{color:C.text,fontSize:35,lineHeight:38,fontWeight:"900",letterSpacing:-1,marginTop:12},heroSub:{color:"#A5B09F",fontSize:12,marginTop:9},heroAction:{height:43,alignSelf:"flex-start",paddingHorizontal:14,backgroundColor:C.lime,borderRadius:13,flexDirection:"row",alignItems:"center",gap:10,marginTop:22},heroActionText:{color:C.bg,fontSize:9,fontWeight:"900",letterSpacing:1},
