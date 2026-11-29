@@ -5,6 +5,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { stoppaniExercises } from "./src/data/stoppani-exercises";
 import { stoppaniExerciseNotes } from "./src/data/stoppani-exercise-notes";
 import { stoppaniExerciseAnatomyDraft } from "./src/data/stoppani-exercise-anatomy";
+import { anatomyMuscleById } from "./src/data/anatomy-muscles";
 
 const C={bg:"#090B0F",panel:"#12161E",panel2:"#191F29",line:"#252D39",text:"#F4F6F8",muted:"#8792A2",dim:"#586273",lime:"#C8F169",limeSoft:"#26351B"};
 type Tab="today"|"train"|"book"|"progress";
@@ -78,6 +79,9 @@ export default function App(){
    </View>:<Text style={s.bookWarning}>Для этого упражнения пока доступен только индекс. Техника, мышцы, суставы и безопасность требуют отдельной проверки по странице источника.</Text>}
    {stoppaniExerciseAnatomyDraft[selectedBookExercise.id]?<View style={s.sourceNotes}>
     <Eyebrow>АНАТОМИЧЕСКАЯ ГИПОТЕЗА · ЧЕРНОВИК</Eyebrow>
+    <Heading title="Анатомические структуры"/>
+    <Text style={s.bookDetail}>{[...new Set([...stoppaniExerciseAnatomyDraft[selectedBookExercise.id].primaryMuscleIds,...stoppaniExerciseAnatomyDraft[selectedBookExercise.id].secondaryMuscleIds,...stoppaniExerciseAnatomyDraft[selectedBookExercise.id].stabilizerMuscleIds])].map(mid=>anatomyMuscleById[mid]?.name).filter(Boolean).join(" · ") || "Структуры ещё не сопоставлены"}</Text>
+    <Text style={s.bookWarning}>Названия привязаны к стабильным ID анатомической модели. Функциональные группы пока не являются отдельными мышцами; 3D-меши ещё не подключены.</Text>
     <Heading title="Основные мышцы"/>
     <Text style={s.bookDetail}>{stoppaniExerciseAnatomyDraft[selectedBookExercise.id].primary.join(" · ")}</Text>
     <Heading title="Вспомогательные мышцы"/>
