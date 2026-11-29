@@ -87,7 +87,7 @@ The following are draft-only corrections supported by the exercise names:
 
 - Rows 97–103: replace `extension_or_plantar_flexion` with `elbow_extension`.
 - Rows 150–151: replace `extension_or_plantar_flexion` with `knee_extension`.
-- Rows 104–129: replace `trunk_flexion_or_curl` with `elbow_flexion`.
+- Rows 104–123: replace `trunk_flexion_or_curl` with `elbow_flexion`. Rows 124–126 are wrist flexion (`wrist_flexion`); rows 127–129 are reverse wrist curls (`wrist_extension`), not elbow flexion.
 - Rows 19–20: review as `shoulder_horizontal_adduction` (cable crossover), not generic compound.
 - Rows 95–96: review as `elbow_extension` (triceps kickback), subject to confirming arm path in source.
 - Rows 130 and 132: candidate patterns are `grip_hold` and `loaded_carry`. Row 131 is a grip/hanging task; retain a secondary bodyweight-hang descriptor if schema supports it.
