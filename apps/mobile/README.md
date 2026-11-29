@@ -23,6 +23,10 @@ Scan the QR code with Expo Go, or press `i` / `a` in the Expo terminal to open a
 - Premium dark visual system
 - Today, Train and Progress tabs
 - Sample workout plans
+- Stoppani exercise library imported from the reviewed source index (canonical entries only; legacy duplicate aliases excluded from browsing)
+- Search and filtering across exercise name, muscle-group chapter, category and equipment
+- Exercise detail pages with source page, source locator, draft classification and explicit review status
+- Source-derived setup and execution notes for the first 15 chest exercises (text checked; visual review pending)
 - Workout Builder with a small exercise catalogue
 - Editable set weight and repetitions
 - Set completion checkmarks and a 60-second rest timer
@@ -31,6 +35,12 @@ Scan the QR code with Expo Go, or press `i` / `a` in the Expo terminal to open a
 ## Prototype limitations
 
 Workout plans and exercise entries are starter examples, not individualized prescriptions. The app does not diagnose injuries or provide medical treatment. Session history is stored locally on the device; there is no account sync or cloud backup yet.
+
+## Stoppani source integration status
+
+The app currently bundles the 256-row source index from `docs/book-analysis/exercise-index-draft-v1.md`. Twenty-two legacy full-body aliases are retained in the source data for migration traceability and hidden from the catalogue; 234 canonical entries are browsable across 12 muscle-group sections. This is a source index, not a count of unique approved movements.
+
+Technique notes are maintained separately in `src/data/stoppani-exercise-notes.ts`. The first 15 chest entries contain paraphrased setup and execution notes checked against the extracted text of printed pages 248–255. They remain pending visual page review. The app must not infer muscle roles, joint actions, safety clearance or dosage from the title alone.
 
 ## Next engineering milestones
 
