@@ -58,7 +58,7 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 
 - The mobile app now imports the complete 256-row draft index from `apps/mobile/src/data/stoppani-exercises.ts`. The 22 legacy full-body duplicate aliases remain in source data for migration traceability and are filtered from browsing; 234 canonical rows are currently visible across 12 sections. This is not a claim of 234 unique movements.
 - Exercise detail screens render source page/locator, draft equipment and movement tags, and a clear warning when technique notes are not yet available.
-- `apps/mobile/src/data/stoppani-exercise-notes.ts` currently contains 68 source-derived note entries: chest instructions across printed pp. 248–263, selected shoulder press instructions on pp. 266–272, and back exercise instructions across pp. 284–301.
+- `apps/mobile/src/data/stoppani-exercise-notes.ts` currently contains 114 source-derived note entries: chest (29), shoulder press/raise subset (13), back (26), triceps (17), biceps (20), and forearm/grip (9). The new arm and grip material covers printed pp. 314–346; chest covers pp. 248–263; shoulder subset pp. 266–272; back pp. 284–301.
 - Notes include setup and execution summaries, source page, and review status. They are paraphrased source material, not independent coaching prescriptions. The text/OCR was checked for the cited ranges; visual illustration review, technical validation, anatomy mapping, and safety review remain open.
 - Several combined index rows represent multiple source variants (e.g. grips or machine variants). These are explicitly flagged in notes for later splitting; do not assume one index row always equals one distinct exercise.
 - App README documents the current integration boundary and pending review work.
