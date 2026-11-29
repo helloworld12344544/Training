@@ -32,8 +32,8 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 Page 245 states that the exercise section contains 225 exercises, while other project/source notes refer to 255 exercises and 11 muscle groups. Neither count is treated as verified. Reconcile by counting unique exercise descriptions across all muscle-group sections and distinguishing true variations from duplicates.
 
 ## Current work queue
-1. Continue the quadriceps exercise section from printed page 349.
-2. Continue the exercise catalogue sequentially through the remaining muscle groups.
+1. Continue the full-body exercise chapter from printed page 401 and confirm the end of the exercise catalogue.
+2. Reconcile the complete exercise list and the book's stated counts.
 3. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.11 before importing numerical protocols.
 4. Re-audit chapter 5 tables and pages 64–77; visually audit chapter 6 tables 6.1–6.33.
 5. Reconcile every exercise against the book's stated counts without deleting variants prematurely.
