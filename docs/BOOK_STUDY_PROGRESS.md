@@ -92,3 +92,11 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Kept combined source entry 16 intact while recording that it covers three separately listed bench-angle variations; this is a normalization candidate, not a confirmed single unique movement.
 - Kept cable-crossing entries 19 and 20 distinct because the source describes different pulley heights and movement paths. One-arm dumbbell press (entry 10) remains one source entry; the text notes additional bench-angle options.
 - This was a text/OCR check only. The PDF reader did not return page illustrations, so visual verification remains pending. No production-ready status was assigned.
+
+
+## Exercise-index page mapping — shoulders
+
+- Completed first page mapping for index entries 30–60 (deltoid section). Printed pages 266–281 were assigned from the contents on p. 266 and checked against extracted instruction text.
+- Corrected the provisional equipment tag for the Arnold press (entry 37) to dumbbell.
+- Preserved source headings for the two barbell front-raise variants on p. 276; their unusual supported positions need image review before normalization. High-pull entries remain distinct from front/lateral raise categories.
+- This was an OCR/text-level pass only; illustrations were not returned. Visual, technical and safety review remains open.
