@@ -133,3 +133,10 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Matched 22 legacy rows 152–173 to normalized rows 221–242 (same source exercise entries, pp. 390–401).
 - Selected normalized `full_body.*` IDs (rows 221–242) as canonical draft IDs because equipment and movement-pattern classifications are more specific. Marked legacy rows with `duplicate_alias_pending_migration:<canonicalId>`; no rows were deleted.
 - Added `docs/book-analysis/exercise-id-migration-map.md`. This is documentation only: no runtime, database, or API migration was executed. Repository-wide reference audit and compatibility tests are still required before alias removal.
+
+
+## Exercise taxonomy normalization
+
+- Added `docs/book-analysis/exercise-normalization-audit.md` with draft controlled vocabularies for equipment and movement patterns, legacy-tag retirement guidance, and unresolved classifications.
+- Applied high-confidence movement-tag corrections in the index: rows 19–20, 95–103, 104–129, 130–132, 146–147 and 150–151.
+- Did not globally replace `bodyweight_or_unspecified`; equipment tags need per-row source review. Shared TypeScript types were not changed; no production approval is implied.
