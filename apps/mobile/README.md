@@ -49,3 +49,8 @@ Technique notes are maintained separately in `src/data/stoppani-exercise-notes.t
 3. Add a proper workout-session lifecycle and editing/deletion of saved history.
 4. Add tests and backend synchronization.
 5. Design the anatomy data model before integrating licensed 3D assets.
+
+
+### Draft anatomy layer
+
+Exercise details also display a separate editorial anatomy hypothesis layer from `src/data/stoppani-exercise-anatomy.ts`: primary/secondary muscles, stabilizers, joint actions and broad contraction phases. It currently covers 202 source-note exercise IDs. These are explicitly unvalidated drafts, not claims from the book or medical/coaching prescriptions. Do not use them to drive training recommendations or 3D activation until visual, anatomical and expert review is complete.
