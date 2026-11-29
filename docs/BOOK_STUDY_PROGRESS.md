@@ -67,3 +67,13 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 8. Complete anatomy, technique, equipment and media review.
 9. Separate historical author claims from current evidence review.
 10. Run schema validation and content-quality checks before app integration.
+
+
+## Exercise-catalogue source/OCR pass — whole body
+
+- Printed pp. 389–401 (PDF pages 389–401) re-read in two contiguous batches. Page 389 explains the whole-body multi-joint category and within-category substitutions; p. 390 lists the exercises; pp. 390–401 provide their descriptions.
+- Added 22 entries to the normalized draft index (IDs 221–242): nine barbell movements and thirteen dumbbell movements. Page mapping was recorded for each entry.
+- The final p. 401 entry is one combined dumbbell pullover-and-press sequence. It remains a complex with two phases, not two unrelated source entries.
+- The p. 398 dumbbell-raise description specifies lifting the dumbbells toward the armpits; the source title is retained in the index locator note.
+- The source text pass is complete for the full-body section. Page-image illustrations were not returned in the extracted read, so no visual verification is claimed. Olympic/ballistic lifts and complexes remain draft and require technique, coaching, and safety review.
+- Inventory now contains 242 source-list rows, not 242 verified unique exercises. The book's 225/255 claims remain unresolved.
