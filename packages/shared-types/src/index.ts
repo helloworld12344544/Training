@@ -101,3 +101,5 @@ export interface HealthResponse {
   status: "ok";
   service: "muscle-map-api";
 }
+
+export { stoppaniChapter05Splits } from "./stoppani-chapter-05.js";
