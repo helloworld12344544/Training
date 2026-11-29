@@ -84,3 +84,11 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Printed p. 361: the exercise titled «Подъём туловища» is described with the trainee kneeling, ankles fixed under a support or held by a partner, then slowly extending at the knees while the trunk and thighs lean forward and returning upright. This is consistent with a Nordic hamstring curl pattern, not a generic trunk extension. The index classification was corrected; exact illustration and equipment variant still need visual review.
 - Printed p. 385: the contents heading says «Русские скручивания», but the instruction describes supine leg wipers: legs raised vertically, hands holding a stable anchor behind the head, and legs lowered alternately to the right and left. A separate standing partner medicine-ball rotation follows. The source title/instruction conflict is preserved as an uncertainty; do not publish the exercise as Russian twists until the original illustration/edition is reconciled.
 - This was a text-level source audit. Page images were not supplied by the PDF reader, so no visual confirmation is claimed.
+
+
+## Exercise-index page mapping — chest section
+
+- Completed a first page-mapping pass for index entries 1–29 (chest): printed pages 248–263 were assigned from the contents on p. 248 and checked against extracted instruction text in the corresponding page range.
+- Kept combined source entry 16 intact while recording that it covers three separately listed bench-angle variations; this is a normalization candidate, not a confirmed single unique movement.
+- Kept cable-crossing entries 19 and 20 distinct because the source describes different pulley heights and movement paths. One-arm dumbbell press (entry 10) remains one source entry; the text notes additional bench-angle options.
+- This was a text/OCR check only. The PDF reader did not return page illustrations, so visual verification remains pending. No production-ready status was assigned.
