@@ -108,3 +108,12 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Flagged combined source rows for normalization: barbell grip variants, Smith-machine bilateral/unilateral row, T-bar/chest-supported row, seated cable row/unilateral variant, lat pulldown grip variants, straight-arm cable pulldown bilateral/unilateral, and three lower-back extension variants.
 - Kept the book's stiff-leg deadlift (p. 299) distinct from the Romanian deadlift; the source explicitly contrasts their target emphasis. Barbell bends/good morning (p. 299) are a separate hip-hinge/trunk-extension pattern.
 - This was text/OCR plus contents mapping only. PDF illustrations were not returned; visual and safety review remains pending.
+
+
+## Source audit — printed pp. 303–352
+
+- Read the 50-page source range 303–352. Identified an omitted trapezius chapter (pp. 303–311) not represented in the prior 242-row draft index; restored its 14 contents entries as draft IDs 243–256 without renumbering existing IDs.
+- Added page mappings for triceps entries 87–103 (pp. 314–325), biceps 104–123 (pp. 328–340), forearms 124–132 (pp. 342–346), and quadriceps entries 133–141 (pp. 348–352). Entries 142 onward begin after this reviewed range and were left unchanged.
+- Flagged combined rows for normalization: close-grip bench variants, lying triceps extensions on flat/decline benches, cable pressdown grip variants, standing/lying cable curls, and the three hammer-curl variants.
+- The first quadriceps pages distinguish Jefferson and Zercher squats; the single-leg squat entry notes a dumbbell option. The leg-press subsection begins on p. 353 and is outside this pass.
+- Source text and contents were checked, but PDF page illustrations were not returned. No visual or production-ready validation is claimed.
