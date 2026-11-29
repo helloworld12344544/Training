@@ -126,3 +126,10 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - The full-body chapter starts on p. 389; its contents are on p. 390 and exercise descriptions span pp. 390–401. Added page mappings to legacy rows 152–173; normalized rows 221–242 already map to the same 22 entries. This reveals a duplicate set of 22 full-body rows with divergent IDs/classifications. Keep both for now; resolve in a dedicated ID/deduplication migration, not by silent deletion.
 - No separate exercise description was found on p. 402; the final full-body exercise description ends on p. 401, followed by reference material.
 - OCR/text and contents were checked. Page images were not returned, so visual, anatomical, technical and safety reviews remain pending. Olympic/ballistic lifts and compound complexes require dedicated safety review.
+
+
+## ID normalization — full-body duplicate aliases
+
+- Matched 22 legacy rows 152–173 to normalized rows 221–242 (same source exercise entries, pp. 390–401).
+- Selected normalized `full_body.*` IDs (rows 221–242) as canonical draft IDs because equipment and movement-pattern classifications are more specific. Marked legacy rows with `duplicate_alias_pending_migration:<canonicalId>`; no rows were deleted.
+- Added `docs/book-analysis/exercise-id-migration-map.md`. This is documentation only: no runtime, database, or API migration was executed. Repository-wide reference audit and compatibility tests are still required before alias removal.
