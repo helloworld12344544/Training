@@ -40,7 +40,7 @@ Workout plans and exercise entries are starter examples, not individualized pres
 
 The app currently bundles the 256-row source index from `docs/book-analysis/exercise-index-draft-v1.md`. Twenty-two legacy full-body aliases are retained in the source data for migration traceability and hidden from the catalogue; 234 canonical entries are browsable across 12 muscle-group sections. This is a source index, not a count of unique approved movements.
 
-Technique notes are maintained separately in `src/data/stoppani-exercise-notes.ts`. The first 15 chest entries contain paraphrased setup and execution notes checked against the extracted text of printed pages 248–255. They remain pending visual page review. The app must not infer muscle roles, joint actions, safety clearance or dosage from the title alone.
+Technique notes are maintained separately in `src/data/stoppani-exercise-notes.ts`. The 68 source-derived entries across the chest, shoulder-press and back sections contain paraphrased setup and execution notes checked against extracted text from printed pages 248–263, 266–272 and 284–301. They remain pending visual page review. The app must not infer muscle roles, joint actions, safety clearance or dosage from the title alone.
 
 ## Next engineering milestones
 
