@@ -1,12 +1,8 @@
-/**
- * Editorial anatomy hypotheses for the exercise catalogue.
- * These mappings are not copied from Stoppani and are not clinical prescriptions.
- * Verify muscle roles, joint actions, movement variants and phase mechanics against
- * anatomy/biomechanics references and qualified review before production use.
- */
+/** Editorial exercise-to-muscle mapping. Hypotheses only; expert review required. */
 export type ExerciseAnatomyDraft = {
- primary:string[]; secondary:string[]; stabilizers:string[]; jointActions:string[];
- contraction:string; confidence:"draft"; reviewStatus:"anatomy_hypothesis_requires_expert_review"
+ primary:string[]; secondary:string[]; stabilizers:string[];
+ primaryMuscleIds:string[]; secondaryMuscleIds:string[]; stabilizerMuscleIds:string[];
+ jointActions:string[]; contraction:string; confidence:"draft"; reviewStatus:"anatomy_hypothesis_requires_expert_review"
 };
 export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
   "chest.жим-на-горизонтальноi-скамье": {
@@ -27,7 +23,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-на-наклонноi-скамье": {
     "primary": [
@@ -47,7 +58,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-на-скамье-с-обратным-наклоном": {
     "primary": [
@@ -67,7 +93,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-на-горизонтальноi-скамье-в-тренажeре-смита": {
     "primary": [
@@ -87,7 +128,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-на-наклонноi-скамье-в-тренажeре-смита": {
     "primary": [
@@ -107,7 +163,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-на-скамье-с-обратным-наклоном-в-тренажeре-смита": {
     "primary": [
@@ -127,7 +198,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-гантелеi-на-горизонтальноi-скамье": {
     "primary": [
@@ -147,7 +233,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-гантелеi-на-наклонноi-скамье": {
     "primary": [
@@ -167,7 +268,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-гантелеi-на-скамье-с-обратным-наклоном": {
     "primary": [
@@ -187,7 +303,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-гантели-одноi-рукоi-на-скамье": {
     "primary": [
@@ -207,7 +338,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-гантелеi-на-фитболе": {
     "primary": [
@@ -227,7 +373,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-гантелеi-неiтральным-хватом-на-горизонтальноi-скамье": {
     "primary": [
@@ -247,7 +408,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-от-груди-в-тренажeре": {
     "primary": [
@@ -267,7 +443,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.наклонныi-жим-от-груди-в-тренажeре": {
     "primary": [
@@ -287,7 +478,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.жим-на-тросовом-тренажeре-одноi-рукоi": {
     "primary": [
@@ -307,7 +513,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.разведение-гантелеi-на-горизонтальноi-наклонноi-и-обратнонаклонноi-скамье": {
     "primary": [
@@ -327,7 +548,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.разведение-гантелеi-на-фитболе": {
     "primary": [
@@ -347,7 +583,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.разведение-рук-на-тросовом-тренажeре": {
     "primary": [
@@ -367,7 +618,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.скрещивание-рук-на-блоках": {
     "primary": [
@@ -387,7 +653,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.скрещивание-рук-на-нижнем-блоке": {
     "primary": [
@@ -407,7 +688,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.сведение-рук-в-тренажeре-бабочка": {
     "primary": [
@@ -427,7 +723,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.разведение-рук-в-тренажeре": {
     "primary": [
@@ -447,7 +758,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.отжимания-от-пола": {
     "primary": [
@@ -467,7 +793,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.отжимания-в-наклоне": {
     "primary": [
@@ -487,7 +828,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.отжимания-в-обратном-наклоне": {
     "primary": [
@@ -507,7 +863,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.отжимания-на-фитболе": {
     "primary": [
@@ -527,7 +898,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.силовые-отжимания": {
     "primary": [
@@ -547,7 +933,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.отжимания-на-брусьях": {
     "primary": [
@@ -567,7 +968,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "chest.пулловер-с-гантелью": {
     "primary": [
@@ -587,7 +1003,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-штанги-над-головоi-сидя": {
     "primary": [
@@ -606,7 +1037,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-штанги-из-за-головы-сидя": {
     "primary": [
@@ -625,7 +1071,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-штанги-над-головоi-стоя": {
     "primary": [
@@ -644,7 +1105,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-штанги-над-головоi-в-тренажeре-смита": {
     "primary": [
@@ -663,7 +1139,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-штанги-за-головоi-в-тренажeре-смита": {
     "primary": [
@@ -682,7 +1173,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-гантелеi-над-головоi-сидя": {
     "primary": [
@@ -701,7 +1207,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-гантелеi-над-головоi-неiтральным-хватом-сидя": {
     "primary": [
@@ -720,7 +1241,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-арнольда": {
     "primary": [
@@ -739,7 +1275,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-гантелеi-над-головоi-стоя": {
     "primary": [
@@ -758,7 +1309,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.жим-над-головоi-в-тренажeре-сидя": {
     "primary": [
@@ -777,7 +1343,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.тяга-штанги-к-подбородку": {
     "primary": [
@@ -796,7 +1377,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.тяга-гантелеi-к-подбородку": {
     "primary": [
@@ -815,7 +1411,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "shoulders.тяга-к-подбородку-в-тренажeре-смита": {
     "primary": [
@@ -834,7 +1445,22 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper"
+    ],
+    "stabilizersMuscleIds": [
+      "rotator_cuff",
+      "core_stabilizers_group"
+    ]
   },
   "back.тяга-штанги-к-животу-прямым-хватом-и-хватом-снизу": {
     "primary": [
@@ -858,7 +1484,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-штанги-к-животу-лeжа-грудью-на-наклонноi-скамье": {
     "primary": [
@@ -882,7 +1526,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-штанги-в-наклоне-в-тренажeре-смита-односторонниi-вариант-в-смите": {
     "primary": [
@@ -906,7 +1568,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-штанги-в-силовоi-раме": {
     "primary": [
@@ -930,7 +1610,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.т-образная-тяга-т-образная-тяга-с-упором-грудью": {
     "primary": [
@@ -954,7 +1652,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-гантелеi-в-наклоне": {
     "primary": [
@@ -978,7 +1694,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-гантели-одноi-рукоi-с-опороi": {
     "primary": [
@@ -1002,7 +1736,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-гантелеi-на-наклонноi-скамье": {
     "primary": [
@@ -1026,7 +1778,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.рывковая-тяга-гантели": {
     "primary": [
@@ -1050,7 +1820,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Динамическое концентрическое ускорение; эксцентрическое торможение и изометрическая фиксация в приёме/стабилизации.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-сидя-на-тросовом-тренажeре-односторонниi-вариант": {
     "primary": [
@@ -1074,7 +1862,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.односторонняя-тяга-в-наклоне-на-тросовом-тренажeре": {
     "primary": [
@@ -1098,7 +1904,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.односторонняя-тяга-на-наклонноi-скамье-с-обратным-наклоном-на-тросовом-тренажeре": {
     "primary": [
@@ -1122,7 +1946,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-с-верхнего-блока-на-наклонноi-скамье": {
     "primary": [
@@ -1146,7 +1988,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-в-тренажeре-с-упором-грудью": {
     "primary": [
@@ -1170,7 +2030,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.подтягивание-прямым-хватом": {
     "primary": [
@@ -1194,7 +2072,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.подтягивание-обратным-хватом": {
     "primary": [
@@ -1218,7 +2114,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-верхнего-блока-к-груди-прямым-и-обратным-хватом": {
     "primary": [
@@ -1242,7 +2156,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-верхнего-блока-за-голову": {
     "primary": [
@@ -1266,7 +2198,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.односторонняя-тяга-верхнего-блока": {
     "primary": [
@@ -1290,7 +2240,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.пулловер-прямыми-руками-лeжа-на-горизонтальноi-скамье": {
     "primary": [
@@ -1314,7 +2282,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.пулловер-прямыми-руками-на-скамье-с-обратным-наклоном": {
     "primary": [
@@ -1338,7 +2324,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-вниз-прямыми-руками-односторонняя-тяга-вниз": {
     "primary": [
@@ -1362,7 +2366,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.тяга-гантели-назад-прямоi-рукоi": {
     "primary": [
@@ -1386,7 +2408,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.становая-тяга-на-прямых-ногах": {
     "primary": [
@@ -1409,7 +2449,24 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "gluteus_maximus",
+      "hamstrings_group",
+      "erector_spinae"
+    ],
+    "secondaryMuscleIds": [
+      "latissimus_dorsi",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower",
+      "grip_group"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.наклоны-со-штангоi": {
     "primary": [
@@ -1433,7 +2490,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "back.разгибание-спины-на-тренажeре-разгибание-спины-лeжа-супермен": {
     "primary": [
@@ -1457,7 +2532,25 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
   },
   "triceps.жим-штанги-лeжа-узким-хватом-прямым-и-обратным-хватом": {
     "primary": [
@@ -1476,7 +2569,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.жим-гантелеi-лeжа-неiтральным-хватом": {
     "primary": [
@@ -1495,7 +2604,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.отжимания-на-брусьях-с-акцентом-на-трицепсы": {
     "primary": [
@@ -1514,7 +2639,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.обратные-отжимания-от-скамьи": {
     "primary": [
@@ -1533,7 +2674,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.жим-в-тренажeре": {
     "primary": [
@@ -1552,7 +2709,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.отжимания-узкоi-постановкоi-рук": {
     "primary": [
@@ -1571,7 +2744,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.жим-вниз-на-верхнем-блоке-прямоi-рукояткоi-канатом": {
     "primary": [
@@ -1590,7 +2779,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.односторонниi-жим-вниз-на-блоке-прямым-и-обратным-хватом": {
     "primary": [
@@ -1609,7 +2814,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.отведение-руки-с-гантелью-назад": {
     "primary": [
@@ -1628,7 +2849,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.отведение-руки-назад-на-тросовом-тренажeре": {
     "primary": [
@@ -1647,7 +2884,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.разгибание-со-штангоi-лeжа-на-горизонтальноi-скамье-и-на-скамье-с-обратным-наклоном": {
     "primary": [
@@ -1666,7 +2919,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.разгибание-с-гантелями-лeжа-односторонниi-вариант": {
     "primary": [
@@ -1685,7 +2954,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.разгибание-на-нижнем-блоке-лeжа": {
     "primary": [
@@ -1704,7 +2989,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.разгибание-штанги-над-головоi-сидя": {
     "primary": [
@@ -1723,7 +3024,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.разгибание-гантели-над-головоi-двумя-руками-и-одноi-рукоi": {
     "primary": [
@@ -1742,7 +3059,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.разгибание-над-головоi-на-наклонноi-скамье": {
     "primary": [
@@ -1761,7 +3094,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "triceps.разгибание-над-головоi-на-тросовом-тренажeре": {
     "primary": [
@@ -1780,7 +3129,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-со-штангоi-стоя": {
     "primary": [
@@ -1799,7 +3164,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-с-гантелями-стоя": {
     "primary": [
@@ -1818,7 +3197,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.попеременное-сгибание-рук-с-гантелями-стоя": {
     "primary": [
@@ -1837,7 +3230,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-с-гантелями-сидя-попеременныi-вариант": {
     "primary": [
@@ -1856,7 +3263,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-с-гантелями-на-наклонноi-скамье-попеременныi-вариант": {
     "primary": [
@@ -1875,7 +3296,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-со-штангоi-сидя": {
     "primary": [
@@ -1894,7 +3329,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-на-блоке-стоя-и-лeжа": {
     "primary": [
@@ -1913,7 +3362,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.одностороннее-сгибание-на-блоке-стоя": {
     "primary": [
@@ -1932,7 +3395,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-на-блоке-лeжа-на-наклонноi-скамье": {
     "primary": [
@@ -1951,7 +3428,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.одностороннее-сгибание-на-верхнем-блоке-стоя": {
     "primary": [
@@ -1970,7 +3461,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.концентрированное-сгибание-одноi-руки-на-блоке-сидя": {
     "primary": [
@@ -1989,7 +3494,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.концентрированное-сгибание-на-блоке-лeжа": {
     "primary": [
@@ -2008,7 +3527,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.изолированное-сгибание-рук-со-штангоi": {
     "primary": [
@@ -2027,7 +3560,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.изолированное-сгибание-одноi-руки-с-гантелью": {
     "primary": [
@@ -2046,7 +3593,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-на-скамье-скотта": {
     "primary": [
@@ -2065,7 +3626,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.концентрированное-сгибание-руки-с-гантелью": {
     "primary": [
@@ -2084,7 +3659,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-гантелеi-вдоль-тела-молоток-попеременныi-вариант-и-вариант-сидя": {
     "primary": [
@@ -2103,7 +3692,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-на-блоке-с-канатом-молоток": {
     "primary": [
@@ -2122,7 +3725,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-со-штангоi-обратным-хватом": {
     "primary": [
@@ -2141,7 +3758,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "biceps.сгибание-рук-на-блоке-обратным-хватом": {
     "primary": [
@@ -2160,7 +3791,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizersMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
   },
   "forearms.сгибание-запястиi-со-штангоi": {
     "primary": [
@@ -2178,7 +3823,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.сгибание-запястья-с-гантелью": {
     "primary": [
@@ -2196,7 +3853,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.сгибание-запястиi-стоя-со-штангоi-за-спиноi": {
     "primary": [
@@ -2214,7 +3883,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.сгибание-запястиi-со-штангоi-обратным-хватом": {
     "primary": [
@@ -2232,7 +3913,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.сгибание-запястья-с-гантелью-обратным-хватом": {
     "primary": [
@@ -2250,7 +3943,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.сгибание-запястиi-стоя-со-штангоi-обратным-хватом": {
     "primary": [
@@ -2268,7 +3973,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.удержание-дисков-для-штанги": {
     "primary": [
@@ -2286,7 +4003,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.вис-на-перекладине-одноi-рукоi": {
     "primary": [
@@ -2304,7 +4033,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "forearms.прогулка-фермера-с-тяжeлыми-гантелями": {
     "primary": [
@@ -2322,7 +4063,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis",
+      "intrinsic_hand"
+    ],
+    "stabilizersMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-со-штангоi-на-спине": {
     "primary": [
@@ -2342,7 +4095,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-со-штангоi-спереди": {
     "primary": [
@@ -2362,7 +4131,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-в-тренажeре-смита": {
     "primary": [
@@ -2382,7 +4167,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-с-гантелями": {
     "primary": [
@@ -2402,7 +4203,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-на-одноi-ноге-вариант-с-заднеi-ногоi-на-опоре": {
     "primary": [
@@ -2422,7 +4239,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-с-прыжком": {
     "primary": [
@@ -2442,7 +4275,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Динамическое концентрическое ускорение; эксцентрическое торможение и изометрическая фиксация в приёме/стабилизации.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.гакк-приседание-со-штангоi": {
     "primary": [
@@ -2462,7 +4311,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-джефферсона": {
     "primary": [
@@ -2482,7 +4347,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-зерчера": {
     "primary": [
@@ -2502,7 +4383,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.жим-ногами": {
     "primary": [
@@ -2522,7 +4419,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.жим-одноi-ногоi": {
     "primary": [
@@ -2542,7 +4455,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.жим-ногами-на-горизонтальном-тренажeре": {
     "primary": [
@@ -2562,7 +4491,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседания-гаккеншмидта": {
     "primary": [
@@ -2582,7 +4527,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.выпады": {
     "primary": [
@@ -2602,7 +4563,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.выпады-с-ходьбоi": {
     "primary": [
@@ -2622,7 +4599,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.приседание-в-выпаде": {
     "primary": [
@@ -2642,7 +4635,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.степ-подъeм-на-платформу": {
     "primary": [
@@ -2662,7 +4671,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.разгибание-ног-в-тренажeре": {
     "primary": [
@@ -2682,7 +4707,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "quadriceps.разгибание-ног-на-тросовом-тренажeре": {
     "primary": [
@@ -2702,7 +4743,23 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius"
+    ],
+    "secondaryMuscleIds": [
+      "gluteus_maximus",
+      "adductor_magnus"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "calf_foot_group",
+      "erector_spinae",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.римская-становая-тяга": {
     "primary": [
@@ -2722,7 +4779,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.римская-становая-тяга-с-гантелями": {
     "primary": [
@@ -2742,7 +4811,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.подъeм-туловища": {
     "primary": [
@@ -2762,7 +4843,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.обратное-разгибание-бедер": {
     "primary": [
@@ -2782,7 +4875,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.подъeм-ног-на-тросовом-тренажeре": {
     "primary": [
@@ -2802,7 +4907,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.сгибание-ног-на-тренажeре-лeжа": {
     "primary": [
@@ -2822,7 +4939,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.сгибание-ног-с-гантелью-лeжа": {
     "primary": [
@@ -2842,7 +4971,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.сгибание-ног-на-тренажeре-сидя": {
     "primary": [
@@ -2862,7 +5003,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.сгибание-ног-на-тренажeре-стоя": {
     "primary": [
@@ -2882,7 +5035,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "hamstrings-glutes.сгибание-ног-на-тросовом-тренажeре": {
     "primary": [
@@ -2902,7 +5067,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "hamstrings_group",
+      "gluteus_maximus"
+    ],
+    "secondaryMuscleIds": [
+      "adductor_magnus",
+      "erector_spinae"
+    ],
+    "stabilizersMuscleIds": [
+      "gluteus_medius_minimus",
+      "core_stabilizers_group"
+    ]
   },
   "calves.подъeм-на-носки-в-положении-стоя": {
     "primary": [
@@ -2920,7 +5097,20 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "tibialis_posterior",
+      "forearm_flexors"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.подъeм-на-носки-в-силовоi-раме-в-положении-стоя": {
     "primary": [
@@ -2938,7 +5128,20 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "tibialis_posterior",
+      "forearm_flexors"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.подъeм-на-носки-в-тренажeре-смита": {
     "primary": [
@@ -2956,7 +5159,20 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "tibialis_posterior",
+      "forearm_flexors"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.жим-стопами-на-тренажeре": {
     "primary": [
@@ -2974,7 +5190,20 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "tibialis_posterior",
+      "forearm_flexors"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.подъeм-на-носки-осликом": {
     "primary": [
@@ -2992,7 +5221,20 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral",
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "tibialis_posterior",
+      "forearm_flexors"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.подъeм-на-носки-в-тренажeре-в-положении-сидя": {
     "primary": [
@@ -3009,7 +5251,18 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.подъeм-на-носки-в-положении-сидя-с-гантелями": {
     "primary": [
@@ -3026,7 +5279,18 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.подъeм-на-носки-в-силовоi-раме-в-положении-сидя": {
     "primary": [
@@ -3043,7 +5307,18 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "calves.подъeм-на-носки-в-тренажeре-смита-в-положении-сидя": {
     "primary": [
@@ -3060,7 +5335,18 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "soleus"
+    ],
+    "secondaryMuscleIds": [
+      "gastrocnemius_medial",
+      "gastrocnemius_lateral"
+    ],
+    "stabilizersMuscleIds": [
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "core.сгибание-туловища": {
     "primary": [
@@ -3080,7 +5366,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-с-прямыми-ногами": {
     "primary": [
@@ -3100,7 +5400,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-на-наклонноi-скамье": {
     "primary": [
@@ -3119,7 +5433,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "quadratus_lumborum"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-на-фитболе": {
     "primary": [
@@ -3139,7 +5465,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-на-фитболе-с-подбрасыванием-медицинского-мяча": {
     "primary": [
@@ -3159,7 +5499,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-на-тросовом-тренажeре": {
     "primary": [
@@ -3179,7 +5533,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-на-тросовом-тренажeре-стоя": {
     "primary": [
@@ -3199,7 +5567,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.группировка-на-скамье": {
     "primary": [
@@ -3219,7 +5601,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.группировка-из-положения-лeжа-с-гантелью": {
     "primary": [
@@ -3239,7 +5635,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.обратное-сгибание-туловища": {
     "primary": [
@@ -3259,7 +5669,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.обратное-сгибание-туловища-на-фитболе": {
     "primary": [
@@ -3279,7 +5703,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.подъeм-таза": {
     "primary": [
@@ -3299,7 +5737,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.подъeм-согнутых-ног-на-вертикальноi-скамье": {
     "primary": [
@@ -3319,7 +5771,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.подъeм-прямых-ног-на-вертикальноi-скамье": {
     "primary": [
@@ -3339,7 +5805,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.подтягивание-коленеi-к-груди-на-фитболе": {
     "primary": [
@@ -3359,7 +5839,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-со-скручиванием": {
     "primary": [
@@ -3379,7 +5873,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-с-вытягиванием-рук": {
     "primary": [
@@ -3399,7 +5907,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.сгибание-туловища-с-поворотом": {
     "primary": [
@@ -3419,7 +5941,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.наклоны-в-стороны-в-положении-стоя-с-гантелью": {
     "primary": [
@@ -3438,7 +5974,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "quadratus_lumborum"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.наклоны-в-стороны-в-положении-стоя-на-тросовом-тренажeре": {
     "primary": [
@@ -3457,7 +6005,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "quadratus_lumborum"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.махи-ногами-в-положении-лeжа-на-боку": {
     "primary": [
@@ -3477,7 +6037,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.русские-скручивания": {
     "primary": [
@@ -3497,7 +6071,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.повороты-с-медицинским-мячом-в-положении-стоя": {
     "primary": [
@@ -3517,7 +6105,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.подъeм-ног-в-положении-лeжа": {
     "primary": [
@@ -3537,7 +6139,19 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis"
+    ],
+    "secondaryMuscleIds": [
+      "iliopsoas",
+      "rectus_femoris"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.ножницы": {
     "primary": [
@@ -3557,7 +6171,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.перекладывание-фитбола": {
     "primary": [
@@ -3577,7 +6205,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.упражнение-дровосек-с-гантелью": {
     "primary": [
@@ -3597,7 +6239,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "core.упражнение-дровосек-на-тросовом-тренажeре": {
     "primary": [
@@ -3617,7 +6273,21 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_abdominis",
+      "external_oblique",
+      "internal_oblique"
+    ],
+    "secondaryMuscleIds": [
+      "transversus_abdominis",
+      "hip_flexors_group"
+    ],
+    "stabilizersMuscleIds": [
+      "multifidus",
+      "erector_spinae",
+      "pelvic_stabilizers_group"
+    ]
   },
   "full_body.становая-тяга-со-штангой": {
     "primary": [
@@ -3642,7 +6312,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.рывок-со-штангой": {
     "primary": [
@@ -3667,7 +6364,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Динамическое концентрическое ускорение; эксцентрическое торможение и изометрическая фиксация в приёме/стабилизации.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.толчок-со-штангой": {
     "primary": [
@@ -3692,7 +6416,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Динамическое концентрическое ускорение; эксцентрическое торможение и изометрическая фиксация в приёме/стабилизации.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.взятие-на-грудь-со-штангой": {
     "primary": [
@@ -3717,7 +6468,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.взятие-на-грудь-с-виса-со-штангой": {
     "primary": [
@@ -3742,7 +6520,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.толчковая-тяга-с-подрывом": {
     "primary": [
@@ -3767,7 +6572,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.подрыв-с-виса": {
     "primary": [
@@ -3792,7 +6624,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.швунг-жимовой-со-штангой": {
     "primary": [
@@ -3817,7 +6676,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.приседание-со-штангой-над-головой": {
     "primary": [
@@ -3842,7 +6728,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.становая-тяга-с-гантелями": {
     "primary": [
@@ -3867,7 +6780,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.толчок-гантелей": {
     "primary": [
@@ -3892,7 +6832,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Динамическое концентрическое ускорение; эксцентрическое торможение и изометрическая фиксация в приёме/стабилизации.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.рывок-гантелей": {
     "primary": [
@@ -3917,7 +6884,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Динамическое концентрическое ускорение; эксцентрическое торможение и изометрическая фиксация в приёме/стабилизации.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.взятие-гантелей-на-грудь": {
     "primary": [
@@ -3942,7 +6936,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.взятие-гантелей-на-грудь-с-виса": {
     "primary": [
@@ -3967,7 +6988,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.швунг-жимовой-с-гантелями": {
     "primary": [
@@ -3992,7 +7040,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.приседание-с-гантелями-над-головой": {
     "primary": [
@@ -4017,7 +7092,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.подъем-гантелей-к-подмышкам": {
     "primary": [
@@ -4042,7 +7144,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.приседание-прыжок-жим": {
     "primary": [
@@ -4067,7 +7196,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Динамическое концентрическое ускорение; эксцентрическое торможение и изометрическая фиксация в приёме/стабилизации.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.приседание-с-гантелями-и-жим-над-головой": {
     "primary": [
@@ -4092,7 +7248,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.отжимание-в-упоре-и-тяга-с-гантелями": {
     "primary": [
@@ -4117,7 +7300,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.становая-тяга-и-тяга-гантелей-к-подбородку": {
     "primary": [
@@ -4142,7 +7352,34 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   },
   "full_body.пулловер-и-жим-гантелей": {
     "primary": [
@@ -4167,6 +7404,33 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     ],
     "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
     "confidence": "draft",
-    "reviewStatus": "anatomy_hypothesis_requires_expert_review"
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "rectus_femoris",
+      "vastus_lateralis",
+      "vastus_medialis",
+      "vastus_intermedius",
+      "gluteus_maximus",
+      "hamstrings_group"
+    ],
+    "secondaryMuscleIds": [
+      "erector_spinae",
+      "latissimus_dorsi",
+      "deltoid_anterior",
+      "deltoid_middle",
+      "deltoid_posterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head",
+      "trapezius_upper",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizersMuscleIds": [
+      "core_stabilizers_group",
+      "grip_group",
+      "calf_foot_group",
+      "foot_intrinsics"
+    ]
   }
 };
