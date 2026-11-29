@@ -2918,5 +2918,481 @@ export const stoppaniExercises: StoppaniExercise[] = [
     ],
     "movementPattern": "diagonal_cable_chop",
     "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.становая-тяга-со-штангой",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Становая тяга",
+    "page": 390,
+    "locator": "Оглавление стр. 390; описание стр. 390",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "deadlift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.рывок-со-штангой",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Рывок",
+    "page": 391,
+    "locator": "Оглавление стр. 390; описание стр. 391",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "snatch",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.толчок-со-штангой",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Толчок",
+    "page": 391,
+    "locator": "Оглавление стр. 390; описание стр. 391",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "clean_and_jerk",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.взятие-на-грудь-со-штангой",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Взятие на грудь",
+    "page": 392,
+    "locator": "Оглавление стр. 390; описание стр. 392",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "power_clean",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.взятие-на-грудь-с-виса-со-штангой",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Взятие на грудь с виса",
+    "page": 392,
+    "locator": "Оглавление стр. 390; описание стр. 392",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "hang_clean",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.толчковая-тяга-с-подрывом",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Толчковая тяга с подрывом",
+    "page": 393,
+    "locator": "Оглавление стр. 390; инструкция стр. 393",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "explosive_high_pull",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.подрыв-с-виса",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Подрыв с виса",
+    "page": 393,
+    "locator": "Оглавление стр. 390; инструкция стр. 393",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "hang_high_pull",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.швунг-жимовой-со-штангой",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Швунг жимовой",
+    "page": 394,
+    "locator": "Оглавление стр. 390; описание стр. 394",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "push_press",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.приседание-со-штангой-над-головой",
+    "group": "Всё тело",
+    "category": "Упражнения со штангой",
+    "name": "Приседание со штангой над головой",
+    "page": 394,
+    "locator": "Оглавление стр. 390; описание стр. 394",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "overhead_squat",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.становая-тяга-с-гантелями",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Становая тяга гантелей",
+    "page": 395,
+    "locator": "Оглавление стр. 390; описание стр. 395",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "deadlift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.толчок-гантелей",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Толчок гантелей",
+    "page": 395,
+    "locator": "Оглавление стр. 390; описание стр. 395",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "dumbbell_clean_and_jerk",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.рывок-гантелей",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Рывок гантелей",
+    "page": 396,
+    "locator": "Оглавление стр. 390; описание стр. 396",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "dumbbell_snatch",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.взятие-гантелей-на-грудь",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Взятие гантелей на грудь",
+    "page": 396,
+    "locator": "Оглавление стр. 390; описание стр. 396",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "dumbbell_clean",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.взятие-гантелей-на-грудь-с-виса",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Взятие гантелей на грудь с виса",
+    "page": 397,
+    "locator": "Оглавление стр. 390; описание стр. 397",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "dumbbell_hang_clean",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.швунг-жимовой-с-гантелями",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Швунг жимовой с гантелями",
+    "page": 397,
+    "locator": "Оглавление стр. 390; описание стр. 397",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "dumbbell_push_press",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.приседание-с-гантелями-над-головой",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Приседание с гантелями над головой",
+    "page": 398,
+    "locator": "Оглавление стр. 390; описание стр. 398",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "dumbbell_overhead_squat",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.подъем-гантелей-к-подмышкам",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Подъём гантелей к подмышкам",
+    "page": 398,
+    "locator": "Оглавление стр. 390; описание стр. 398; исходное название в оглавлении короче",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "upright_row_with_leg_drive",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.приседание-прыжок-жим",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Приседание — прыжок — жим",
+    "page": 399,
+    "locator": "Оглавление стр. 390; описание стр. 399",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "squat_jump_overhead_press_complex",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.приседание-с-гантелями-и-жим-над-головой",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Приседание с гантелями и жим над головой",
+    "page": 399,
+    "locator": "Оглавление стр. 390; описание стр. 399",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "squat_to_overhead_press",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.отжимание-в-упоре-и-тяга-с-гантелями",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Отжимание в упоре и тяга с гантелями",
+    "page": 400,
+    "locator": "Оглавление стр. 390; описание стр. 400",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "push_up_row_complex",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.становая-тяга-и-тяга-гантелей-к-подбородку",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Становая тяга и тяга гантелей к подбородку",
+    "page": 400,
+    "locator": "Оглавление стр. 390; описание стр. 400",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "deadlift_upright_row_complex",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "full_body.пулловер-и-жим-гантелей",
+    "group": "Всё тело",
+    "category": "Упражнения с гантелями",
+    "name": "Пулловер и жим гантелей",
+    "page": 401,
+    "locator": "Оглавление стр. 390; описание стр. 401; единый комплекс из двух фаз",
+    "equipment": [
+      "dumbbell",
+      "flat_bench"
+    ],
+    "movementPattern": "pullover_press_complex",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-со-штангоi",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги со штангой",
+    "name": "Шраг со штангой",
+    "page": 304,
+    "locator": "Оглавление стр. 304; описание стр. 304",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-со-штангоi-за-спиноi",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги со штангой",
+    "name": "Шраг со штангой за спиной",
+    "page": 305,
+    "locator": "Оглавление стр. 304; описание стр. 305",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-в-тренажeре-смита",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги со штангой",
+    "name": "Шраг на тренажёре Смита",
+    "page": 305,
+    "locator": "Оглавление стр. 304; описание стр. 305",
+    "equipment": [
+      "smith_machine"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-за-спиноi-в-тренажeре-смита",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги со штангой",
+    "name": "Шраг за спиной на тренажёре Смита",
+    "page": 306,
+    "locator": "Оглавление стр. 304; описание стр. 306",
+    "equipment": [
+      "smith_machine"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-одноi-рукоi-в-тренажeре-смита",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги со штангой",
+    "name": "Шраг одной рукой на тренажёре Смита",
+    "page": 306,
+    "locator": "Оглавление стр. 304; описание стр. 306",
+    "equipment": [
+      "smith_machine"
+    ],
+    "movementPattern": "unilateral_scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.рывковыi-шраг-со-штангоi",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги со штангой",
+    "name": "Рывковый шраг со штангой",
+    "page": 307,
+    "locator": "Оглавление стр. 304; описание стр. 307",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "explosive_scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-с-гантелями",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги с гантелями",
+    "name": "Шраг с гантелями",
+    "page": 307,
+    "locator": "Оглавление стр. 304; описание стр. 307",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-с-гантелями-сидя",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги с гантелями",
+    "name": "Шраг с гантелями сидя",
+    "page": 308,
+    "locator": "Оглавление стр. 304; описание стр. 308",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-с-гантелью-одноi-рукоi",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги с гантелями",
+    "name": "Шраг с гантелью одной рукой",
+    "page": 308,
+    "locator": "Оглавление стр. 304; описание стр. 308",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "unilateral_scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-с-гантелями-лeжа-на-наклонноi-скамье",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги с гантелями",
+    "name": "Шраг с гантелями лёжа на наклонной скамье",
+    "page": 309,
+    "locator": "Оглавление стр. 304; описание стр. 309",
+    "equipment": [
+      "dumbbell",
+      "incline_bench"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-на-тросовом-тренажeре",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги на тросовых тренажёрах",
+    "name": "Шраг на тросовом тренажёре",
+    "page": 309,
+    "locator": "Оглавление стр. 304; описание стр. 309",
+    "equipment": [
+      "cable",
+      "machine"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-одноi-рукоi-на-тросовом-тренажeре",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги на тросовых тренажёрах",
+    "name": "Шраг одной рукой на тросовом тренажёре",
+    "page": 310,
+    "locator": "Оглавление стр. 304; описание стр. 310",
+    "equipment": [
+      "cable",
+      "machine"
+    ],
+    "movementPattern": "unilateral_scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.шраг-на-наклонноi-скамье-на-тросовом-тренажeре",
+    "group": "Трапециевидные мышцы",
+    "category": "Шраги на тросовых тренажёрах",
+    "name": "Шраг на наклонной скамье на тросовом тренажёре",
+    "page": 310,
+    "locator": "Оглавление стр. 304; описание стр. 310",
+    "equipment": [
+      "cable",
+      "machine",
+      "incline_bench"
+    ],
+    "movementPattern": "scapular_elevation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "traps.подъeм-гантелеi-с-разведенными-руками",
+    "group": "Трапециевидные мышцы",
+    "category": "Упражнения для нижней части трапециевидных мышц",
+    "name": "Подъём гантелей с разведёнными руками",
+    "page": 311,
+    "locator": "Оглавление стр. 304; описание стр. 311",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "movementPattern": "scapular_raise_or_y_raise",
+    "status": "source_contents_checked_visual_review_pending"
   }
 ];
