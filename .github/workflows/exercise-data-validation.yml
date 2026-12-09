@@ -5,7 +5,7 @@ on:
     paths:
       - "apps/mobile/src/data/**"
       - "apps/mobile/App.tsx"
-      - "scripts/validate-exercise-data.cjs"
+      - "scripts/**"
       - "package.json"
       - "package-lock.json"
       - "apps/mobile/package.json"
@@ -13,7 +13,7 @@ on:
   pull_request:
     paths:
       - "apps/mobile/src/data/**"
-      - "scripts/validate-exercise-data.cjs"
+      - "scripts/**"
       - "package.json"
       - "package-lock.json"
       - "apps/mobile/package.json"
@@ -31,50 +31,18 @@ jobs:
           node-version: 22
           cache: npm
       - name: Install dependencies
-        run: npm ci
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
       - name: Dependency security audit
         id: audit
         continue-on-error: true
         run: |
-          npm audit --json > npm-audit.json
-          node <<'NODE'
-          const fs = require('node:fs');
-          const report = JSON.parse(fs.readFileSync('npm-audit.json', 'utf8'));
-          const vulnerabilities = report.vulnerabilities || {};
-          const totals = report.metadata?.vulnerabilities || {};
-          for (const [name, item] of Object.entries(vulnerabilities)) {
-            const via = (item.via || []).map((entry) =>
-              typeof entry === 'string'
-                ? entry
-                : `${entry.name}: ${entry.title} (${entry.range})`
-            ).join('; ');
-            console.log([
-              item.severity.toUpperCase(),
-              name,
-              `direct=${item.isDirect}`,
-              `range=${item.range}`,
-              `fix=${JSON.stringify(item.fixAvailable)}`,
-              `via=${via}`
-            ].join(' | '));
-          }
-          console.log(`TOTAL ${JSON.stringify(totals)}`);
-          const summary = [
-            '### Dependency security audit',
-            '',
-            `- Total: **${totals.total ?? 0}**`,
-            `- Critical: **${totals.critical ?? 0}**`,
-            `- High: **${totals.high ?? 0}**`,
-            `- Moderate: **${totals.moderate ?? 0}**`,
-            `- Low: **${totals.low ?? 0}**`,
-            '',
-            '| Package | Severity | Direct | Affected range | Safe fix available |',
-            '|---|---|---:|---|---|',
-            ...Object.entries(vulnerabilities).map(([name, item]) =>
-              `| ${name} | ${item.severity} | ${item.isDirect ? 'yes' : 'no'} | ${item.range} | ${item.fixAvailable ? JSON.stringify(item.fixAvailable) : 'no'} |`
-            )
-          ].join('\n');
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + '\n');
-          NODE
+          npm audit --json > npm-audit.json || true
+          npm run audit:report -- npm-audit.json
       - name: Upload dependency audit report
         if: always() && hashFiles('npm-audit.json') != ''
         uses: actions/upload-artifact@v4
