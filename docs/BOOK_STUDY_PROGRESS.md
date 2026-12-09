@@ -187,3 +187,10 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Preserved source terminology, units, row groupings, footnotes and examples. These values remain source examples, not current recommendations or ready-to-use program templates.
 - Table 4.1's resistance-band colour scheme is explicitly edition-specific; do not generalize it across manufacturers.
 - Next: structured source-table records and automated validation; then continue the visual table audit for chapters 5–10 and validate exercise/anatomy data.
+
+
+## Data-contract correction — anatomy stabilizer IDs
+
+- A static schema audit found a field-name mismatch in all 202 exercise-anatomy records: the data used `stabilizersMuscleIds`, while the declared TypeScript contract uses `stabilizerMuscleIds`.
+- Corrected all 202 records to the declared singular field name in commit `34613ab`. This removes a concrete data-contract inconsistency; a full TypeScript build/typecheck has not yet been run in this environment.
+- Root `package.json` already defines `npm run mobile` as a workspace command; `apps/mobile/package.json` defines `start`, `ios`, `android`, `web` and `typecheck`. No invented script is needed.
