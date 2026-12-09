@@ -58,7 +58,7 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 
 - The mobile app now imports the complete 256-row draft index from `apps/mobile/src/data/stoppani-exercises.ts`. The 22 legacy full-body duplicate aliases remain in source data for migration traceability and are filtered from browsing; 234 canonical rows are currently visible across 12 sections. This is not a claim of 234 unique movements.
 - Exercise detail screens render source page/locator, draft equipment and movement tags, and a clear warning when technique notes are not yet available.
-- `apps/mobile/src/data/stoppani-exercise-notes.ts` currently contains 202 source-derived note entries: chest (29), shoulder (13), back (26), triceps (17), biceps (20), forearms/grip (9), quadriceps (19), hamstrings/glutes (10), calves (9), core (28), and full-body movements (22). Coverage now extends through printed pp. 248–401, with gaps for section-intro pages and non-exercise matter.
+- `apps/mobile/src/data/stoppani-exercise-notes.ts` currently contains 234 source-derived note entries: chest (29), shoulders (31), back (26), trapezius (14), triceps (17), biceps (20), forearms/grip (9), quadriceps (19), hamstrings/glutes (10), calves (9), core (28), and full-body movements (22). Coverage now extends through printed pp. 248–401, with gaps for section-intro pages and non-exercise matter.
 - Notes include setup and execution summaries, source page, and review status. They are paraphrased source material, not independent coaching prescriptions. The text/OCR was checked for the cited ranges; visual illustration review, technical validation, anatomy mapping, and safety review remain open.
 - Several combined index rows represent multiple source variants (e.g. grips or machine variants). These are explicitly flagged in notes for later splitting; do not assume one index row always equals one distinct exercise.
 - App README documents the current integration boundary and pending review work.
@@ -74,7 +74,7 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 5. Visually audit tables 7.1–7.5, 8.1–8.9, 9.1–9.32 and 10.1–10.11 before importing numerical protocols.
 6. Re-audit chapter 5 tables and pages 64–77; visually audit chapter 6 tables 6.1–6.33.
 7. Reconcile every exercise against the book's stated counts without deleting variants prematurely. The inventory contains 220 source-list entries. The 225/255 claims remain unresolved.
-8. Complete anatomy, technique, equipment and media review.
+8. [x] Add first-pass draft anatomy mappings for all 234 canonical exercise IDs; expert, visual, technique, equipment and media review remains open.
 9. Separate historical author claims from current evidence review.
 10. Run schema validation and content-quality checks before app integration.
 
