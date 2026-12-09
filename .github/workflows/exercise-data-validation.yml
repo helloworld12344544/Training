@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "apps/mobile/src/data/**"
+      - "apps/mobile/App.tsx"
       - "scripts/validate-exercise-data.cjs"
       - "package.json"
       - "apps/mobile/package.json"
