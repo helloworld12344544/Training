@@ -210,3 +210,11 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Added source-derived setup/execution notes for all 14 canonical trapezius exercises (printed pp. 304–311) in `apps/mobile/src/data/stoppani-exercise-notes.ts`.
 - Notes preserve the book's described execution and are marked `text_checked_visual_pending`; extracted page text was available, but page images were not returned, so visual verification is not claimed.
 - Updated the data-integrity audit and mobile README: technique notes now cover 216/234 canonical entries. Remaining technique gap: 18 shoulder entries. Anatomy mappings remain at 202/234; 32 entries (18 shoulder + 14 trapezius) still lack anatomy mapping.
+
+
+## Shoulder technique notes — first pass complete
+
+- Added the remaining 18 shoulder exercise technique-note entries using extracted source text from printed pp. 273–281.
+- The technique-note layer now contains 234 entries for all 234 canonical exercises. All remain marked `text_checked_visual_pending`; PDF page images were unavailable in the extraction result, so visual verification is not claimed.
+- Some source/OCR ambiguities are called out in per-entry `reviewNote` fields and must be checked against the printed page images before publication.
+- Anatomy mappings remain at 202/234; 32 entries (18 shoulder + 14 trapezius) still need anatomy mapping and review. Updated the audit and mobile README.
