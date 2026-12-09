@@ -203,3 +203,10 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Found a real coverage gap: 18 canonical shoulder exercises and 14 trapezius exercises have no technique notes or anatomy mapping. These are now explicitly documented, not silently inferred.
 - Corrected the mobile README's inaccurate “first 15 chest exercises” wording and clarified that the index is still draft pending visual source review.
 - No TypeScript build or device test has been run yet. Static repository inspection is not a substitute for compilation.
+
+
+## Trapezius exercise notes — first pass
+
+- Added source-derived setup/execution notes for all 14 canonical trapezius exercises (printed pp. 304–311) in `apps/mobile/src/data/stoppani-exercise-notes.ts`.
+- Notes preserve the book's described execution and are marked `text_checked_visual_pending`; extracted page text was available, but page images were not returned, so visual verification is not claimed.
+- Updated the data-integrity audit and mobile README: technique notes now cover 216/234 canonical entries. Remaining technique gap: 18 shoulder entries. Anatomy mappings remain at 202/234; 32 entries (18 shoulder + 14 trapezius) still lack anatomy mapping.
