@@ -194,3 +194,12 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - A static schema audit found a field-name mismatch in all 202 exercise-anatomy records: the data used `stabilizersMuscleIds`, while the declared TypeScript contract uses `stabilizerMuscleIds`.
 - Corrected all 202 records to the declared singular field name in commit `34613ab`. This removes a concrete data-contract inconsistency; a full TypeScript build/typecheck has not yet been run in this environment.
 - Root `package.json` already defines `npm run mobile` as a workspace command; `apps/mobile/package.json` defines `start`, `ios`, `android`, `web` and `typecheck`. No invented script is needed.
+
+
+## Exercise data integrity audit — 2026-12-09
+
+- Cross-checked the 256-row index, 202 technique notes, 202 anatomy records and 49-entry muscle dictionary. See [exercise-data-integrity-audit-2026-12-09.md](book-analysis/exercise-data-integrity-audit-2026-12-09.md).
+- 234 canonical index entries and 22 legacy aliases are present; IDs are unique. All note/anatomy keys resolve to index IDs, and all muscle references resolve to the 49-entry dictionary.
+- Found a real coverage gap: 18 canonical shoulder exercises and 14 trapezius exercises have no technique notes or anatomy mapping. These are now explicitly documented, not silently inferred.
+- Corrected the mobile README's inaccurate “first 15 chest exercises” wording and clarified that the index is still draft pending visual source review.
+- No TypeScript build or device test has been run yet. Static repository inspection is not a substitute for compilation.
