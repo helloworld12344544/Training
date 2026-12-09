@@ -179,3 +179,11 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Chapter 3 periodization models and sample cycles were summarized. Tables 3.2–3.5 remain pending visual transcription and the cited effectiveness claims need current evidence review.
 - Chapter 4 equipment taxonomy was summarized. Resistance-band colour coding is explicitly edition/source-specific and must not be generalized across manufacturers. Equipment imagery/captions and table 4.1 need complete visual review.
 - These are first-pass source checks only. No training protocol from these chapters has been promoted to a current recommendation or production-ready template.
+
+
+## Visual table transcription — chapters 1–4
+
+- Transcribed and checked tables 1.1 (p. 10), 2.1–2.3 (pp. 16–17), 3.2–3.5 (pp. 29–30) and 4.1 (p. 42) against the original page images. See [chapters-01-04-table-transcription.md](book-analysis/chapters-01-04-table-transcription.md).
+- Preserved source terminology, units, row groupings, footnotes and examples. These values remain source examples, not current recommendations or ready-to-use program templates.
+- Table 4.1's resistance-band colour scheme is explicitly edition-specific; do not generalize it across manufacturers.
+- Next: structured source-table records and automated validation; then continue the visual table audit for chapters 5–10 and validate exercise/anatomy data.
