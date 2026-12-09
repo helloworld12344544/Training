@@ -38,7 +38,8 @@ jobs:
           fi
       - name: Apply non-breaking dependency security updates
         run: |
-          npm audit fix
+          audit_status=0
+          npm audit fix || audit_status=$?
           if ! git diff --quiet -- package.json package-lock.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,6 +47,7 @@ jobs:
             git commit -m "fix: apply non-breaking dependency security updates"
             git push
           fi
+          echo "npm audit fix exit code: $audit_status (remaining major-version fixes are intentionally not forced)"
       - name: Verify clean install
         run: npm ci
       - name: Dependency security audit
