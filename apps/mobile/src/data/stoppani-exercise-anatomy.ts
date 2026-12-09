@@ -34,7 +34,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -69,7 +69,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -104,7 +104,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -139,7 +139,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -174,7 +174,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -209,7 +209,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -244,7 +244,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -279,7 +279,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -314,7 +314,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -349,7 +349,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -384,7 +384,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -419,7 +419,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -454,7 +454,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -489,7 +489,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -524,7 +524,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -559,7 +559,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -594,7 +594,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -629,7 +629,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -664,7 +664,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -699,7 +699,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -734,7 +734,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -769,7 +769,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -804,7 +804,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -839,7 +839,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -874,7 +874,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -909,7 +909,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -944,7 +944,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -979,7 +979,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -1014,7 +1014,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_lateral_head",
       "triceps_medial_head"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "serratus_anterior",
       "core_stabilizers_group"
@@ -1049,7 +1049,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1083,7 +1083,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1117,7 +1117,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1151,7 +1151,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1185,7 +1185,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1219,7 +1219,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1253,7 +1253,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1287,7 +1287,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1321,7 +1321,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1355,7 +1355,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1389,7 +1389,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1423,7 +1423,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1457,7 +1457,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "triceps_medial_head",
       "trapezius_upper"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "rotator_cuff",
       "core_stabilizers_group"
     ]
@@ -1498,7 +1498,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1540,7 +1540,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1582,7 +1582,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1624,7 +1624,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1666,7 +1666,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1708,7 +1708,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1750,7 +1750,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1792,7 +1792,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1834,7 +1834,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1876,7 +1876,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1918,7 +1918,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -1960,7 +1960,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2002,7 +2002,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2044,7 +2044,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2086,7 +2086,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2128,7 +2128,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2170,7 +2170,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2212,7 +2212,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2254,7 +2254,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2296,7 +2296,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2338,7 +2338,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2380,7 +2380,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2422,7 +2422,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2462,7 +2462,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_lower",
       "grip_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2504,7 +2504,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2546,7 +2546,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachialis",
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "erector_spinae",
       "core_stabilizers_group",
       "rotator_cuff"
@@ -2580,7 +2580,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2615,7 +2615,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2650,7 +2650,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2685,7 +2685,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2720,7 +2720,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2755,7 +2755,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2790,7 +2790,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2825,7 +2825,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_sternocostal",
       "deltoid_anterior"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2860,7 +2860,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2895,7 +2895,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2930,7 +2930,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -2965,7 +2965,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3000,7 +3000,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3035,7 +3035,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3070,7 +3070,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3105,7 +3105,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3140,7 +3140,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "pectoralis_major_clavicular",
       "pectoralis_major_sternocostal"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3173,7 +3173,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3206,7 +3206,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3239,7 +3239,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3272,7 +3272,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3305,7 +3305,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3338,7 +3338,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3371,7 +3371,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3404,7 +3404,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3437,7 +3437,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3470,7 +3470,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3503,7 +3503,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3536,7 +3536,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3569,7 +3569,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3602,7 +3602,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3635,7 +3635,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3668,7 +3668,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3701,7 +3701,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3734,7 +3734,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3767,7 +3767,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3800,7 +3800,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "brachioradialis"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "forearm_flexors",
       "forearm_extensors",
       "grip_group",
@@ -3832,7 +3832,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -3862,7 +3862,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -3892,7 +3892,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -3922,7 +3922,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -3952,7 +3952,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -3982,7 +3982,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -4012,7 +4012,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -4042,7 +4042,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -4072,7 +4072,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "brachioradialis",
       "intrinsic_hand"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
@@ -4106,7 +4106,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4142,7 +4142,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4178,7 +4178,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4214,7 +4214,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4250,7 +4250,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4286,7 +4286,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4322,7 +4322,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4358,7 +4358,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4394,7 +4394,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4430,7 +4430,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4466,7 +4466,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4502,7 +4502,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4538,7 +4538,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4574,7 +4574,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4610,7 +4610,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4646,7 +4646,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4682,7 +4682,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4718,7 +4718,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4754,7 +4754,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gluteus_maximus",
       "adductor_magnus"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "calf_foot_group",
       "erector_spinae",
@@ -4788,7 +4788,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -4820,7 +4820,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -4852,7 +4852,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -4884,7 +4884,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -4916,7 +4916,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -4948,7 +4948,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -4980,7 +4980,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -5012,7 +5012,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -5044,7 +5044,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -5076,7 +5076,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "adductor_magnus",
       "erector_spinae"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "gluteus_medius_minimus",
       "core_stabilizers_group"
     ]
@@ -5107,7 +5107,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "tibialis_posterior",
       "forearm_flexors"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5138,7 +5138,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "tibialis_posterior",
       "forearm_flexors"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5169,7 +5169,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "tibialis_posterior",
       "forearm_flexors"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5200,7 +5200,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "tibialis_posterior",
       "forearm_flexors"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5231,7 +5231,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "tibialis_posterior",
       "forearm_flexors"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5259,7 +5259,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gastrocnemius_medial",
       "gastrocnemius_lateral"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5287,7 +5287,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gastrocnemius_medial",
       "gastrocnemius_lateral"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5315,7 +5315,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gastrocnemius_medial",
       "gastrocnemius_lateral"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5343,7 +5343,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "gastrocnemius_medial",
       "gastrocnemius_lateral"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "calf_foot_group",
       "foot_intrinsics"
     ]
@@ -5376,7 +5376,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5410,7 +5410,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5441,7 +5441,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "quadratus_lumborum"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5475,7 +5475,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5509,7 +5509,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5543,7 +5543,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5577,7 +5577,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5611,7 +5611,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5645,7 +5645,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5679,7 +5679,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5713,7 +5713,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5747,7 +5747,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5781,7 +5781,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5815,7 +5815,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5849,7 +5849,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5883,7 +5883,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5917,7 +5917,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5951,7 +5951,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -5982,7 +5982,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "quadratus_lumborum"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6013,7 +6013,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
     "secondaryMuscleIds": [
       "quadratus_lumborum"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6047,7 +6047,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6081,7 +6081,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6115,7 +6115,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6147,7 +6147,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "iliopsoas",
       "rectus_femoris"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6181,7 +6181,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6215,7 +6215,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6249,7 +6249,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6283,7 +6283,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "transversus_abdominis",
       "hip_flexors_group"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "multifidus",
       "erector_spinae",
       "pelvic_stabilizers_group"
@@ -6334,7 +6334,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6386,7 +6386,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6438,7 +6438,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6490,7 +6490,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6542,7 +6542,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6594,7 +6594,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6646,7 +6646,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6698,7 +6698,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6750,7 +6750,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6802,7 +6802,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6854,7 +6854,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6906,7 +6906,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -6958,7 +6958,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7010,7 +7010,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7062,7 +7062,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7114,7 +7114,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7166,7 +7166,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7218,7 +7218,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7270,7 +7270,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7322,7 +7322,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7374,7 +7374,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
@@ -7426,7 +7426,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "trapezius_middle",
       "trapezius_lower"
     ],
-    "stabilizersMuscleIds": [
+    "stabilizerMuscleIds": [
       "core_stabilizers_group",
       "grip_group",
       "calf_foot_group",
