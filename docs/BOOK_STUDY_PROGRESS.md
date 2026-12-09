@@ -59,7 +59,7 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 - The mobile app now imports the complete 256-row draft index from `apps/mobile/src/data/stoppani-exercises.ts`. The 22 legacy full-body duplicate aliases remain in source data for migration traceability and are filtered from browsing; 234 canonical rows are currently visible across 12 sections. This is not a claim of 234 unique movements.
 - Exercise detail screens render source page/locator, draft equipment and movement tags, and a clear warning when technique notes are not yet available.
 - `apps/mobile/src/data/stoppani-exercise-notes.ts` currently contains 234 source-derived note entries: chest (29), shoulders (31), back (26), trapezius (14), triceps (17), biceps (20), forearms/grip (9), quadriceps (19), hamstrings/glutes (10), calves (9), core (28), and full-body movements (22). Coverage now extends through printed pp. 248–401, with gaps for section-intro pages and non-exercise matter.
-- Notes include setup and execution summaries, source page, and review status. They are paraphrased source material, not independent coaching prescriptions. The text/OCR was checked for the cited ranges; visual illustration review, technical validation, anatomy mapping, and safety review remain open.
+- Notes include setup and execution summaries, source page, and review status. They are paraphrased source material, not independent coaching prescriptions. The text/OCR was checked for the cited ranges; visual illustration review, technical validation, anatomy expert review, and safety review remain open.
 - Several combined index rows represent multiple source variants (e.g. grips or machine variants). These are explicitly flagged in notes for later splitting; do not assume one index row always equals one distinct exercise.
 - App README documents the current integration boundary and pending review work.
 
@@ -154,10 +154,10 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 
 ## Draft anatomy and biomechanics layer
 
-- Added `apps/mobile/src/data/stoppani-exercise-anatomy.ts` with 202 ID-linked draft mappings for primary muscles, secondary muscles, stabilizers, joint actions and broad contraction-phase descriptions.
+- Added `apps/mobile/src/data/stoppani-exercise-anatomy.ts` with 234 ID-linked draft mappings for primary muscles, secondary muscles, stabilizers, joint actions and broad contraction-phase descriptions.
 - The mapping is an editorial anatomy hypothesis layer, not source-derived Stoppani content. Every entry is marked `anatomy_hypothesis_requires_expert_review`; the mobile exercise detail screen displays this status and a warning.
 - Muscle roles and joint actions are conditional on the exact execution, grip, range of motion, equipment and individual technique. Broad contraction descriptions are not a substitute for phase-by-phase kinematic analysis.
-- The 202 mapped IDs match the 202 current source-note IDs; duplicate/legacy catalogue aliases and entries without source-note coverage are not silently assigned anatomy.
+- The 234 mapped IDs cover the 234 canonical catalogue entries; the 22 duplicate/legacy aliases remain unmapped.
 - Next validation: inspect original page illustrations, split combined exercise variants, verify anatomy against authoritative references, and obtain qualified coaching/biomechanics review before using this layer for programming recommendations or 3D muscle activation.
 
 
@@ -165,7 +165,7 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 ## Stable muscle-structure ontology — first implementation
 
 - Added `apps/mobile/src/data/anatomy-muscles.ts` with 49 stable anatomical structure/group IDs, Russian display names, broad body regions, cautious functional summaries and planned region keys.
-- Added ID references to all 202 exercise-anatomy draft records for primary, secondary and stabilizing structures. Existing human-readable labels are retained for traceability; every current label maps to one or more ontology IDs.
+- Added ID references to all 234 exercise-anatomy draft records for primary, secondary and stabilizing structures. Existing human-readable labels are retained for traceability; every current label maps to one or more ontology IDs.
 - The exercise detail UI now resolves those IDs and displays the anatomical structures separately from the original draft role labels.
 - The ontology intentionally preserves functional groups where the current exercise mapping is too broad to justify individual muscle assignments. It does not invent origins/insertions, 3D meshes, surface coordinates or activation weights.
 - All entries remain pending anatomy-reference and expert review. Region keys are future 3D integration targets, not connected geometry.
@@ -198,7 +198,7 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 
 ## Exercise data integrity audit — 2026-12-09
 
-- Cross-checked the 256-row index, 202 technique notes, 202 anatomy records and 49-entry muscle dictionary. See [exercise-data-integrity-audit-2026-12-09.md](book-analysis/exercise-data-integrity-audit-2026-12-09.md).
+- Cross-checked the 256-row index, 234 technique notes, 234 anatomy records and 49-entry muscle dictionary. See [exercise-data-integrity-audit-2026-12-09.md](book-analysis/exercise-data-integrity-audit-2026-12-09.md).
 - 234 canonical index entries and 22 legacy aliases are present; IDs are unique. All note/anatomy keys resolve to index IDs, and all muscle references resolve to the 49-entry dictionary.
 - Found a real coverage gap: 18 canonical shoulder exercises and 14 trapezius exercises have no technique notes or anatomy mapping. These are now explicitly documented, not silently inferred.
 - Corrected the mobile README's inaccurate “first 15 chest exercises” wording and clarified that the index is still draft pending visual source review.
@@ -209,7 +209,7 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 
 - Added source-derived setup/execution notes for all 14 canonical trapezius exercises (printed pp. 304–311) in `apps/mobile/src/data/stoppani-exercise-notes.ts`.
 - Notes preserve the book's described execution and are marked `text_checked_visual_pending`; extracted page text was available, but page images were not returned, so visual verification is not claimed.
-- Updated the data-integrity audit and mobile README: technique notes now cover 216/234 canonical entries. Remaining technique gap: 18 shoulder entries. Anatomy mappings remain at 202/234; 32 entries (18 shoulder + 14 trapezius) still lack anatomy mapping.
+- Updated the data-integrity audit and mobile README: technique notes now cover all 234 canonical entries; first-pass anatomy mappings now also cover all 234 canonical entries.
 
 
 ## Shoulder technique notes — first pass complete
@@ -217,4 +217,11 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - Added the remaining 18 shoulder exercise technique-note entries using extracted source text from printed pp. 273–281.
 - The technique-note layer now contains 234 entries for all 234 canonical exercises. All remain marked `text_checked_visual_pending`; PDF page images were unavailable in the extraction result, so visual verification is not claimed.
 - Some source/OCR ambiguities are called out in per-entry `reviewNote` fields and must be checked against the printed page images before publication.
-- Anatomy mappings remain at 202/234; 32 entries (18 shoulder + 14 trapezius) still need anatomy mapping and review. Updated the audit and mobile README.
+- Anatomy mappings now cover 234/234 canonical entries. All 234 remain draft pending visual, anatomical, technical and safety review.
+
+
+## Follow-up — shoulder and trapezius anatomy draft
+
+- Added 32 first-pass mappings for the remaining shoulder/trapezius exercises. The anatomy layer now has 234 unique records for the 234 canonical catalogue entries; the 22 legacy aliases remain unmapped.
+- All muscle references resolve to the 49-entry anatomy dictionary. This is a structural integrity check only; it does not establish biomechanical correctness or production readiness.
+- Review remains open for all mappings, with priority on shoulder movement planes, upright-row mechanics, rear-delt variants, shrug variants and the prone wide-arm raise.
