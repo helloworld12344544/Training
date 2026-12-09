@@ -12,6 +12,7 @@
     "mobile:android": "npm run android --workspace @muscle-map/mobile",
     "test:data": "node scripts/validate-exercise-data.cjs",
     "typecheck": "npm run typecheck --workspace @muscle-map/mobile",
-    "audit": "npm audit --json"
+    "audit": "npm audit --json",
+    "lockfile:generate": "node scripts/generate-lockfile.cjs"
   }
 }
