@@ -1,15 +1,6 @@
 name: Exercise data validation
 
 on:
-  push:
-    paths:
-      - "apps/mobile/src/data/**"
-      - "apps/mobile/App.tsx"
-      - "scripts/**"
-      - "package.json"
-      - "package-lock.json"
-      - "apps/mobile/package.json"
-      - ".github/workflows/exercise-data-validation.yml"
   pull_request:
     paths:
       - "apps/mobile/src/data/**"
