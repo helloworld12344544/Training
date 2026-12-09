@@ -14,10 +14,10 @@ Source: Jim Stoppani, «Мышцы и сила. Большая энциклоп�
 
 | Chapter | Printed pages | Status | Notes |
 |---|---:|---|---|
-| 1. Ключевые концепции | 9–14 | Previously processed; needs audit | Verify against original |
-| 2. Разновидности тренировок | 15–24 | Previously processed; needs audit | Verify against original |
-| 3. Тренировочные циклы | 25–30 | Previously processed; needs audit | Verify against original |
-| 4. Оборудование для силовых тренировок | 31–44 | Partial/draft | Existing records require OCR and image audit |
+| 1. Ключевые концепции | 9–14 | Source-checked first pass | [chapters-01-04-source-audit.md](book-analysis/chapters-01-04-source-audit.md); text and returned page images checked; terminology/evidence review open |
+| 2. Разновидности тренировок | 15–24 | Source-checked first pass | [chapters-01-04-source-audit.md](book-analysis/chapters-01-04-source-audit.md); tables 2.1–2.3 need visual transcription |
+| 3. Тренировочные циклы | 25–30 | Source-checked first pass | [chapters-01-04-source-audit.md](book-analysis/chapters-01-04-source-audit.md); tables 3.2–3.5 and evidence review open |
+| 4. Оборудование для силовых тренировок | 31–44 | Source-checked first pass | [chapters-01-04-source-audit.md](book-analysis/chapters-01-04-source-audit.md); equipment illustrations/captions and table 4.1 need complete visual audit |
 | 5. Тактика увеличения мышечной массы | 47–82 | Source-checked first pass | [chapter-05.md](book-analysis/chapter-05.md); image/table audit open |
 | 6. Программы тренировок для увеличения мышечной массы | 83–120 | Source-checked first pass | [chapter-06.md](book-analysis/chapter-06.md); table image audit and evidence review open |
 | 7. Периодизированные программы | 121–150 | Source-checked first pass | [chapter-07.md](book-analysis/chapter-07.md); visual table audit and evidence review open |
@@ -169,3 +169,13 @@ Page 245 states that the exercise section contains 225 exercises. The back-cover
 - The exercise detail UI now resolves those IDs and displays the anatomical structures separately from the original draft role labels.
 - The ontology intentionally preserves functional groups where the current exercise mapping is too broad to justify individual muscle assignments. It does not invent origins/insertions, 3D meshes, surface coordinates or activation weights.
 - All entries remain pending anatomy-reference and expert review. Region keys are future 3D integration targets, not connected geometry.
+
+
+## Source audit — chapters 1–4
+
+- Re-opened the original PDF and completed a first source pass for printed pp. 9–14, 15–24, 25–30 and 31–44. See [chapters-01-04-source-audit.md](book-analysis/chapters-01-04-source-audit.md).
+- Chapter 1 terminology, strength categories, muscle actions and program principles were summarized from the source. The 1RM/absolute-strength percentage remains an attributed source claim, not an app conversion rule.
+- Chapter 2 program variables, exercise categories and exercise-order discussion were summarized. Tables 2.1–2.3 remain pending visual transcription.
+- Chapter 3 periodization models and sample cycles were summarized. Tables 3.2–3.5 remain pending visual transcription and the cited effectiveness claims need current evidence review.
+- Chapter 4 equipment taxonomy was summarized. Resistance-band colour coding is explicitly edition/source-specific and must not be generalized across manufacturers. Equipment imagery/captions and table 4.1 need complete visual review.
+- These are first-pass source checks only. No training protocol from these chapters has been promoted to a current recommendation or production-ready template.
