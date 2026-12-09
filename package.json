@@ -2,10 +2,15 @@
   "name": "muscle-map",
   "version": "0.1.0",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
     "mobile": "npm run start --workspace @muscle-map/mobile",
     "mobile:ios": "npm run ios --workspace @muscle-map/mobile",
-    "mobile:android": "npm run android --workspace @muscle-map/mobile"
+    "mobile:android": "npm run android --workspace @muscle-map/mobile",
+    "test:data": "node scripts/validate-exercise-data.cjs",
+    "typecheck": "npm run typecheck --workspace @muscle-map/mobile"
   }
 }
