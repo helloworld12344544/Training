@@ -7432,5 +7432,1035 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "calf_foot_group",
       "foot_intrinsics"
     ]
+  },
+  "shoulders.тяга-к-подбородку-на-тросовом-тренажeре": {
+    "primary": [
+      "Средняя часть дельтовидной мышцы",
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Длинная головка двуглавой мышцы плеча",
+      "Плечевая мышца"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Отведение плеча; подъём лопатки; сгибание локтя."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_middle",
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "biceps_long_head",
+      "brachialis"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.фронтальныi-подъeм-штанги": {
+    "primary": [
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Ключичная часть большой грудной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Сгибание плеча; удержание локтя почти разогнутым."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "pectoralis_major_clavicular"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.фронтальныi-подъeм-гантелеi": {
+    "primary": [
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Ключичная часть большой грудной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Сгибание плеча; удержание локтя почти разогнутым."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "pectoralis_major_clavicular"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.фронтальныi-подъeм-на-тросовом-тренажeре": {
+    "primary": [
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Ключичная часть большой грудной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Сгибание плеча; удержание локтя почти разогнутым."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "pectoralis_major_clavicular"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.фронтальныi-подъeм-гантели-одноi-рукоi": {
+    "primary": [
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Ключичная часть большой грудной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Одностороннее сгибание плеча; стабилизация туловища от вращения."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "pectoralis_major_clavicular"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.фронтальныi-подъeм-одноi-рукоi-на-тросовом-тренажeре": {
+    "primary": [
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Ключичная часть большой грудной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Одностороннее сгибание плеча; стабилизация туловища от вращения."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "pectoralis_major_clavicular"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.фронтальныi-подъeм-штанги-в-наклоне-сидя": {
+    "primary": [
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Ключичная часть большой грудной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Сгибание плеча; положение туловища на наклонной скамье меняет направление нагрузки."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "pectoralis_major_clavicular"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.фронтальныi-подъeм-штанги-в-обратном-наклоне": {
+    "primary": [
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Ключичная часть большой грудной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Сгибание плеча из положения лёжа лицом вниз; стабилизация лопатки."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_anterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "pectoralis_major_clavicular"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-гантелеi-через-стороны": {
+    "primary": [
+      "Средняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Отведение плеча во фронтальной плоскости; вращение лопатки вверх по мере подъёма руки."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_middle"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "trapezius_upper"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-гантели-через-сторону-одноi-рукоi": {
+    "primary": [
+      "Средняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Отведение плеча во фронтальной плоскости; вращение лопатки вверх по мере подъёма руки."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_middle"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "trapezius_upper"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-гантелеi-через-стороны-сидя": {
+    "primary": [
+      "Средняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Отведение плеча во фронтальной плоскости; вращение лопатки вверх по мере подъёма руки."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_middle"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "trapezius_upper"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-через-сторону-одноi-рукоi-на-тросовом-тренажeре-варианты-положения-относительно-блока": {
+    "primary": [
+      "Средняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Отведение плеча во фронтальной плоскости; вращение лопатки вверх по мере подъёма руки."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_middle"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "trapezius_upper"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-через-стороны-в-тренажeре": {
+    "primary": [
+      "Средняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Отведение плеча во фронтальной плоскости; вращение лопатки вверх по мере подъёма руки."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_middle"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "trapezius_upper"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-гантелеi-через-стороны-в-наклоне": {
+    "primary": [
+      "Задняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Ромбовидные мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Горизонтальное отведение плеча; контроль положения лопаток."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-гантели-одноi-рукоi-через-сторону-в-наклоне": {
+    "primary": [
+      "Задняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Ромбовидные мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Горизонтальное отведение плеча; контроль положения лопаток."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-гантелеi-через-стороны-на-наклонноi-скамье": {
+    "primary": [
+      "Задняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Ромбовидные мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Горизонтальное отведение плеча; контроль положения лопаток."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.обратное-разведение-рук-на-тросовом-тренажeре-стоя": {
+    "primary": [
+      "Задняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Ромбовидные мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Горизонтальное отведение плеча; контроль положения лопаток."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "rhomboids"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "shoulders.подъeм-прямоi-руки-с-гантелью-из-положения-лeжа": {
+    "primary": [
+      "Задняя часть дельтовидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть дельтовидной мышцы",
+      "Средняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Движение плеча в плоскости, заданной положением тела на скамье; точную плоскость требуется сверить с иллюстрацией."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "deltoid_posterior"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_middle",
+      "trapezius_middle"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-со-штангоi": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-со-штангоi-за-спиноi": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-в-тренажeре-смита": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-за-спиноi-в-тренажeре-смита": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-с-гантелями": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-с-гантелями-сидя": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-с-гантелями-лeжа-на-наклонноi-скамье": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-на-тросовом-тренажeре": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём лопаток; контролируемое опускание лопаток под нагрузкой."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-одноi-рукоi-в-тренажeре-смита": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Односторонний подъём лопатки; сопротивление боковому наклону и вращению туловища."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.рывковыi-шраг-со-штангоi": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Быстрый подъём плечевого пояса и лопаток; стабилизация туловища."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-с-гантелью-одноi-рукоi": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Односторонний подъём лопатки; стабилизация туловища от бокового наклона."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-одноi-рукоi-на-тросовом-тренажeре": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Односторонний подъём лопатки против натяжения троса; стабилизация туловища."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.шраг-на-наклонноi-скамье-на-тросовом-тренажeре": {
+    "primary": [
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Односторонний подъём лопатки с опорой туловища; контроль плечевого пояса."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_upper"
+    ],
+    "secondaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
+  },
+  "traps.подъeм-гантелеi-с-разведенными-руками": {
+    "primary": [
+      "Средняя часть трапециевидной мышцы",
+      "Нижняя часть трапециевидной мышцы"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Ромбовидные мышцы",
+      "Верхняя часть трапециевидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Стабилизаторы лопатки",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Подъём рук в стороны и вверх с участием вращения и стабилизации лопаток; точное распределение нагрузки требует проверки иллюстрации."
+    ],
+    "contraction": "Концентрическая фаза — подъём против сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация положения.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "rhomboids",
+      "trapezius_upper"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "scapular_stabilizers_group",
+      "core_stabilizers_group"
+    ]
   }
 };
