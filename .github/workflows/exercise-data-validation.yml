@@ -7,6 +7,7 @@ on:
       - "apps/mobile/App.tsx"
       - "scripts/validate-exercise-data.cjs"
       - "package.json"
+      - "package-lock.json"
       - "apps/mobile/package.json"
       - ".github/workflows/exercise-data-validation.yml"
   pull_request:
@@ -14,6 +15,7 @@ on:
       - "apps/mobile/src/data/**"
       - "scripts/validate-exercise-data.cjs"
       - "package.json"
+      - "package-lock.json"
       - "apps/mobile/package.json"
       - ".github/workflows/exercise-data-validation.yml"
 
@@ -27,12 +29,60 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
       - name: Install dependencies
-        run: npm install
+        run: npm ci
       - name: Dependency security audit
+        id: audit
+        continue-on-error: true
         run: |
-          npm audit --json > /tmp/npm-audit.json || true
-          node -e 'const a=require("/tmp/npm-audit.json"); for (const [name,v] of Object.entries(a.vulnerabilities||{})) { const via=(v.via||[]).map(x=>typeof x==="string"?x:`${x.name}: ${x.title} (${x.range})`).join("; "); console.log(`${v.severity.toUpperCase()} ${name} | direct=${v.isDirect} | range=${v.range} | fix=${JSON.stringify(v.fixAvailable)} | via=${via}`); } console.log(`TOTAL ${JSON.stringify(a.metadata?.vulnerabilities||{})}`);'
+          npm audit --json > npm-audit.json
+          node <<'NODE'
+          const fs = require('node:fs');
+          const report = JSON.parse(fs.readFileSync('npm-audit.json', 'utf8'));
+          const vulnerabilities = report.vulnerabilities || {};
+          const totals = report.metadata?.vulnerabilities || {};
+          for (const [name, item] of Object.entries(vulnerabilities)) {
+            const via = (item.via || []).map((entry) =>
+              typeof entry === 'string'
+                ? entry
+                : `${entry.name}: ${entry.title} (${entry.range})`
+            ).join('; ');
+            console.log([
+              item.severity.toUpperCase(),
+              name,
+              `direct=${item.isDirect}`,
+              `range=${item.range}`,
+              `fix=${JSON.stringify(item.fixAvailable)}`,
+              `via=${via}`
+            ].join(' | '));
+          }
+          console.log(`TOTAL ${JSON.stringify(totals)}`);
+          const summary = [
+            '### Dependency security audit',
+            '',
+            `- Total: **${totals.total ?? 0}**`,
+            `- Critical: **${totals.critical ?? 0}**`,
+            `- High: **${totals.high ?? 0}**`,
+            `- Moderate: **${totals.moderate ?? 0}**`,
+            `- Low: **${totals.low ?? 0}**`,
+            '',
+            '| Package | Severity | Direct | Affected range | Safe fix available |',
+            '|---|---|---:|---|---|',
+            ...Object.entries(vulnerabilities).map(([name, item]) =>
+              `| ${name} | ${item.severity} | ${item.isDirect ? 'yes' : 'no'} | ${item.range} | ${item.fixAvailable ? JSON.stringify(item.fixAvailable) : 'no'} |`
+            )
+          ].join('\n');
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + '\n');
+          NODE
+      - name: Upload dependency audit report
+        if: always() && hashFiles('npm-audit.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: dependency-audit-report
+          path: npm-audit.json
+          if-no-files-found: warn
+          retention-days: 30
       - name: Validate exercise data
         run: npm run test:data
       - name: TypeScript typecheck
