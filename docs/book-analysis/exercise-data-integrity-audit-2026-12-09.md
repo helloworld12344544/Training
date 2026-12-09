@@ -43,7 +43,7 @@ The 22 alias rows in the source index are excluded from canonical coverage total
 ## Findings and actions
 
 1. **Anatomy first-pass coverage:** all 234 canonical exercise IDs now have a draft anatomy mapping. The 32 newly added shoulder/trapezius mappings are editorial hypotheses based on the transcribed movement descriptions, not claims from the book or expert-approved biomechanics. Several movements still require illustration review to confirm the exact plane of motion and muscle contribution.
-2. **README overstatement:** the mobile README described the library as imported from a “reviewed source index” and referred to notes for the “first 15 chest exercises”, which does not accurately describe the current 202-entry notes layer. Update the wording to distinguish text extraction from visual verification and to state the exact coverage.
+2. **Visual/source review remains open:** the index and technique notes are text-derived drafts. Visual page review, equipment/technique validation and qualified anatomy review are not complete.
 3. **No production approval:** all 234 canonical index entries remain marked `source_contents_checked_visual_review_pending`. The integrity checks here do not change that status.
 4. **No destructive migration:** aliases remain in the index. Do not remove or rewrite them until all code, storage, analytics and persisted user references are searched and a migration is planned.
 5. **Build not run:** GitHub file inspection does not execute the TypeScript compiler. A local install and `npm run typecheck --workspace @muscle-map/mobile` are still required.
