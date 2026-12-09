@@ -23,10 +23,10 @@ Scan the QR code with Expo Go, or press `i` / `a` in the Expo terminal to open a
 - Premium dark visual system
 - Today, Train and Progress tabs
 - Sample workout plans
-- Stoppani exercise library imported from the reviewed source index (canonical entries only; legacy duplicate aliases excluded from browsing)
+- Stoppani exercise library imported from a draft source index (canonical entries only; legacy duplicate aliases excluded from browsing)
 - Search and filtering across exercise name, muscle-group chapter, category and equipment
 - Exercise detail pages with source page, source locator, draft classification and explicit review status
-- Source-derived setup and execution notes for the first 15 chest exercises (text checked; visual review pending)
+- Source-derived setup and execution notes for 202 canonical exercises (text checked; visual review pending)
 - Workout Builder with a small exercise catalogue
 - Editable set weight and repetitions
 - Set completion checkmarks and a 60-second rest timer
@@ -40,7 +40,7 @@ Workout plans and exercise entries are starter examples, not individualized pres
 
 The app currently bundles the 256-row source index from `docs/book-analysis/exercise-index-draft-v1.md`. Twenty-two legacy full-body aliases are retained in the source data for migration traceability and hidden from the catalogue; 234 canonical entries are browsable across 12 muscle-group sections. This is a source index, not a count of unique approved movements.
 
-Technique notes are maintained separately in `src/data/stoppani-exercise-notes.ts`. The 202 source-derived entries cover chest, shoulders, back, triceps, biceps, forearms/grip, quadriceps, hamstrings/glutes, calves, core and full-body movements. Paraphrased setup and execution notes cover printed pages 248–401 (exercise catalogue sections); every entry remains pending visual page review and technical/safety validation. The app must not infer muscle roles, joint actions, safety clearance or dosage from the title alone.
+Technique notes are maintained separately in `src/data/stoppani-exercise-notes.ts`. There are 202 source-derived entries across chest (29), shoulders (13), back (26), triceps (17), biceps (20), forearms/grip (9), quadriceps (19), hamstrings/glutes (10), calves (9), core (28) and full-body movements (22). The canonical catalogue has 234 entries: 18 shoulder entries and all 14 trapezius entries still lack technique notes and anatomy mappings. Paraphrased setup and execution notes cover the currently transcribed portions of printed pages 248–401; every entry remains pending visual page review and technical/safety validation. See `docs/book-analysis/exercise-data-integrity-audit-2026-12-09.md` for exact coverage. The app must not infer muscle roles, joint actions, safety clearance or dosage from the title alone. The app must not infer muscle roles, joint actions, safety clearance or dosage from the title alone.
 
 ## Next engineering milestones
 
