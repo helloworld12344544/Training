@@ -78,7 +78,7 @@ check(noteIds.length === 254 && new Set(noteIds).size === noteIds.length, "254 u
 check(canonical.every(x => Object.prototype.hasOwnProperty.call(notes, x.id)), "every canonical exercise has a technique note");
 check(noteIds.every(id => ids.includes(id)), "no technique note points to a missing exercise");
 check(noteIds.every(id => notes[id].extraction !== "variant_text_pending" && notes[id].setup.length > 0 && notes[id].execution.length > 0), "all exercise variants have source-specific setup and execution notes");
-check(noteIds.every(id => Array.isArray(notes[id].setup) && (notes[id].extraction === "variant_text_pending" || (notes[id].setup.length && notes[id].execution.length))), "every technique note has setup and execution steps");
+check(noteIds.every(id => notes[id].extraction === "text_checked_visual_pending" && Array.isArray(notes[id].setup) && notes[id].setup.length > 0 && Array.isArray(notes[id].execution) && notes[id].execution.length > 0), "every technique note has source-checked setup and execution steps");
 
 const anatomyIds = Object.keys(anatomy);
 check(anatomyIds.length === 254 && new Set(anatomyIds).size === anatomyIds.length, "254 unique anatomy mappings exist");
