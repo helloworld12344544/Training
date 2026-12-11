@@ -1,5 +1,7 @@
 import { useMemo, useState } from "react";
 import { stoppaniExercises } from "../../mobile/src/data/stoppani-exercises";
+import { stoppaniExerciseNotes } from "../../mobile/src/data/stoppani-exercise-notes";
+import { stoppaniExerciseAnatomyDraft } from "../../mobile/src/data/stoppani-exercise-anatomy";
 import {
   Activity, ArrowDownRight, ArrowRight, ArrowUpRight, BarChart3, BookOpen,
   Check, ChevronDown, ChevronRight, CirclePlay, Dumbbell, Menu, Search,
@@ -41,6 +43,9 @@ function App() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeMuscle, setActiveMuscle] = useState("Грудь");
   const [toast, setToast] = useState("");
+  const [selectedExercise, setSelectedExercise] = useState<(typeof stoppaniExercises)[number] | null>(null);
+  const selectedNote = selectedExercise ? stoppaniExerciseNotes[selectedExercise.id] : undefined;
+  const selectedAnatomy = selectedExercise ? stoppaniExerciseAnatomyDraft[selectedExercise.id] : undefined;
   const filters = ["Все", ...Array.from(new Set(stoppaniExercises.map((item) => item.group)))];
   const filtered = useMemo(() => stoppaniExercises.filter((item) => {
     const term = query.trim().toLowerCase();
@@ -184,6 +189,7 @@ function App() {
                   <div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.category}</span></div>
                   <h3>{exercise.name}</h3>
                   <p>{exercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Оборудование не указано"}</p>
+                  <button className="exercise-details-link" onClick={() => setSelectedExercise(exercise)}>Подробнее <ArrowUpRight size={14} /></button>
                 </div>
               </article>
             ))}
@@ -218,6 +224,37 @@ function App() {
         <span className="footer-copy">АНАТОМИЯ И ТРЕНИРОВКИ © 2026</span>
         <div className="footer-links"><button onClick={() => goTo("anatomy")}>Анатомия</button><button onClick={() => goTo("library")}>Упражнения</button><button onClick={() => goTo("method")}>О проекте</button></div>
       </footer>
+      {selectedExercise && (
+        <div className="exercise-modal-backdrop" role="presentation" onClick={() => setSelectedExercise(null)}>
+          <section className="exercise-modal" role="dialog" aria-modal="true" aria-labelledby="exercise-modal-title" onClick={(event) => event.stopPropagation()}>
+            <button className="exercise-modal-close" onClick={() => setSelectedExercise(null)} aria-label="Закрыть"><X size={20} /></button>
+            <div className="section-kicker">КАТАЛОГ УПРАЖНЕНИЙ / {selectedExercise.group.toUpperCase()}</div>
+            <h2 id="exercise-modal-title">{selectedExercise.name}</h2>
+            <p className="exercise-modal-meta">{selectedExercise.category} · стр. {selectedExercise.page ?? "не указана"}</p>
+            <div className="exercise-modal-section">
+              <h3>Оборудование</h3>
+              <p>{selectedExercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Не указано"}</p>
+            </div>
+            <div className="exercise-modal-section">
+              <h3>Исходное положение</h3>
+              {selectedNote?.setup.length ? <ul>{selectedNote.setup.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="exercise-modal-empty">Проверенная инструкция для этого варианта пока не добавлена. Мы не подставляем сюда текст от другого варианта.</p>}
+            </div>
+            <div className="exercise-modal-section">
+              <h3>Выполнение</h3>
+              {selectedNote?.execution.length ? <ul>{selectedNote.execution.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="exercise-modal-empty">Описание движения ожидает отдельной сверки с книгой.</p>}
+            </div>
+            <div className="exercise-modal-section">
+              <h3>Работающие мышцы</h3>
+              {selectedAnatomy ? <>
+                <p><strong>Основные:</strong> {selectedAnatomy.primary.join(", ")}</p>
+                <p><strong>Дополнительные:</strong> {selectedAnatomy.secondary.join(", ")}</p>
+                <p className="exercise-modal-draft">Черновая анатомическая гипотеза. Требуется экспертная проверка.</p>
+              </> : <p className="exercise-modal-empty">Анатомическая привязка пока не подготовлена.</p>}
+            </div>
+            <p className="exercise-modal-source">Источник: Джим Стоппани, «Мышцы и сила», стр. {selectedNote?.sourcePage ?? selectedExercise.page ?? "не указана"}.</p>
+          </section>
+        </div>
+      )}
       {toast && <div className="toast"><Check size={16} />{toast}</div>}
     </div>
   );
