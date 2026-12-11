@@ -2235,59 +2235,6 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "status": "duplicate_alias_pending_migration:full_body.приседание-прыжок-жим"
   },
   {
-    "id": "full-body.приседание-с-гантелями-и-жим-над-головоi",
-    "group": "Всё тело",
-    "category": "С гантелями — перечень по оглавлению (стр. 390)",
-    "name": "Приседание с гантелями и жим над головой",
-    "page": 399,
-    "locator": "Оглавление раздела; описание стр. 399",
-    "equipment": [
-      "dumbbell"
-    ],
-    "movementPattern": "push",
-    "status": "duplicate_alias_pending_migration:full_body.приседание-с-гантелями-и-жим-над-головой"
-  },
-  {
-    "id": "full-body.отжимание-в-упоре-и-тяга-с-гантелями",
-    "group": "Всё тело",
-    "category": "С гантелями — перечень по оглавлению (стр. 390)",
-    "name": "Отжимание в упоре и тяга с гантелями",
-    "page": 400,
-    "locator": "Оглавление раздела; описание стр. 400",
-    "equipment": [
-      "dumbbell"
-    ],
-    "movementPattern": "push",
-    "status": "duplicate_alias_pending_migration:full_body.отжимание-в-упоре-и-тяга-с-гантелями"
-  },
-  {
-    "id": "full-body.становая-тяга-и-тяга-гантелеi-к-подбородку",
-    "group": "Всё тело",
-    "category": "С гантелями — перечень по оглавлению (стр. 390)",
-    "name": "Становая тяга и тяга гантелей к подбородку",
-    "page": 400,
-    "locator": "Оглавление раздела; описание стр. 400",
-    "equipment": [
-      "dumbbell"
-    ],
-    "movementPattern": "pull_or_olympic_lift",
-    "status": "duplicate_alias_pending_migration:full_body.становая-тяга-и-тяга-гантелей-к-подбородку"
-  },
-  {
-    "id": "full-body.пулловер-и-жим-гантелеi-по-оглавлению-стр-390-описание-находится-за-пределами-текущего-блока",
-    "group": "Всё тело",
-    "category": "С гантелями — перечень по оглавлению (стр. 390)",
-    "name": "Пулловер и жим гантелей (по оглавлению, стр. 390; описание находится за пределами текущего блока)",
-    "page": 401,
-    "locator": "Оглавление раздела; описание стр. 401",
-    "equipment": [
-      "dumbbell",
-      "cable"
-    ],
-    "movementPattern": "push",
-    "status": "duplicate_alias_pending_migration:full_body.пулловер-и-жим-гантелей"
-  },
-  {
     "id": "hamstrings-glutes.римская-становая-тяга",
     "group": "Задняя поверхность бедра и ягодицы",
     "category": "Разгибания бедер",
