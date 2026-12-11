@@ -88,7 +88,7 @@ function App() {
             <div className="hero-proof">
               <div className="proof-item"><strong>234</strong><span>EXERCISES INDEXED</span></div>
               <div className="proof-divider" />
-              <div className="proof-item"><strong>49</strong><span>ANATOMY STRUCTURES</span></div>
+              <div className="proof-item"><strong>49</strong><span>АНАТОМИЧЕСКИХ СТРУКТУР</span></div>
               <div className="proof-divider" />
               <div className="proof-item"><strong>01</strong><span>CONNECTED SYSTEM</span></div>
             </div>
@@ -114,9 +114,9 @@ function App() {
               <div className="image-label"><span className="pulse-dot" /> АНАТОМИЯ / ОБЗОР</div>
               <div className="anatomy-overlay">
                 <span className="anatomy-crosshair">+</span>
-                <span className="anatomy-tag tag-one">PECTORALIS MAJOR <b>01</b></span>
-                <span className="anatomy-tag tag-two">DELTOID <b>02</b></span>
-                <span className="anatomy-tag tag-three">RECTUS ABDOMINIS <b>03</b></span>
+                <span className="anatomy-tag tag-one">БОЛЬШАЯ ГРУДНАЯ МЫШЦА <b>01</b></span>
+                <span className="anatomy-tag tag-two">ДЕЛЬТОВИДНАЯ МЫШЦА <b>02</b></span>
+                <span className="anatomy-tag tag-three">ПРЯМАЯ МЫШЦА ЖИВОТА <b>03</b></span>
               </div>
             </div>
             <div className="anatomy-panel">
@@ -185,7 +185,7 @@ function App() {
           <div className="section-wrap method-wrap">
             <div className="section-kicker">04 — ПОДХОД MUSCLE MAP</div>
             <div className="method-grid">
-              <div><h2>Меньше догадок.<br /><em>Больше понимания.</em></h2><p className="method-lead">Мы объединяем анатомию, знания об упражнениях и данные тренировок в одной понятной системе.</p><button className="button-primary" onClick={() => notify("The personal workspace — скоро появится.")}>Получить ранний доступ <ArrowRight size={17} /></button></div>
+              <div><h2>Меньше догадок.<br /><em>Больше понимания.</em></h2><p className="method-lead">Мы объединяем анатомию, знания об упражнениях и данные тренировок в одной понятной системе.</p><button className="button-primary" onClick={() => notify("Личный кабинет появится на следующем этапе.")}>Получить ранний доступ <ArrowRight size={17} /></button></div>
               <div className="method-points">
                 <div className="method-point"><span>01</span><div><h3>Понимай</h3><p>Узнавай, какие мышцы и структуры участвуют в каждом движении.</p></div><Target /></div>
                 <div className="method-point"><span>02</span><div><h3>Тренируйся</h3><p>Составляй тренировки с учётом целей, типов движений и доступного оборудования.</p></div><Dumbbell /></div>
@@ -205,7 +205,7 @@ function App() {
       <footer className="footer">
         <a className="brand" href="#top"><span className="brand-mark"><Activity size={18} /></span><span className="brand-word">MUSCLE<span>MAP</span></span></a>
         <span className="footer-copy">АНАТОМИЯ И ТРЕНИРОВКИ © 2026</span>
-        <div className="footer-links"><button onClick={() => goTo("anatomy")}>Анатомия</button><button onClick={() => goTo("library")}>Library</button><button onClick={() => goTo("method")}>О проекте</button></div>
+        <div className="footer-links"><button onClick={() => goTo("anatomy")}>Анатомия</button><button onClick={() => goTo("library")}>Упражнения</button><button onClick={() => goTo("method")}>О проекте</button></div>
       </footer>
       {toast && <div className="toast"><Check size={16} />{toast}</div>}
     </div>
