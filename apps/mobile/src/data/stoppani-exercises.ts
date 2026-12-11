@@ -1653,7 +1653,7 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "status": "source_contents_checked_visual_review_pending"
   },
   {
-    "id": "biceps.сгибание-рук-с-гантелями-на-наклонноi-скамье-попеременныi-вариант",
+    "id": "biceps.попеременное-сгибание-рук-с-гантелями-на-наклонной-скамье",
     "group": "Бицепсы",
     "category": "Сгибания сидя",
     "name": "Попеременное сгибание рук с гантелями на наклонной скамье",
