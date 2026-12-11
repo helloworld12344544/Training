@@ -831,7 +831,7 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "status": "source_contents_checked_visual_review_pending"
   },
   {
-    "id": "back.тяга-штанги-к-животу-прямым-хватом",
+    "id": "back.тяга-штанги-к-животу-прямым-хватом-и-хватом-снизу",
     "group": "Спина",
     "category": "Тяги штанги и Т-грифа",
     "name": "Тяга штанги к животу прямым хватом",
@@ -1653,7 +1653,7 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "status": "source_contents_checked_visual_review_pending"
   },
   {
-    "id": "biceps.попеременное-сгибание-рук-с-гантелями-на-наклонноi-скамье",
+    "id": "biceps.сгибание-рук-с-гантелями-на-наклонноi-скамье-попеременныi-вариант",
     "group": "Бицепсы",
     "category": "Сгибания сидя",
     "name": "Попеременное сгибание рук с гантелями на наклонной скамье",
