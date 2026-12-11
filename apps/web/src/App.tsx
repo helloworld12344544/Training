@@ -93,7 +93,7 @@ function App() {
               <button className="button-ghost" onClick={() => goTo("library")}><CirclePlay size={18} /> Каталог упражнений</button>
             </div>
             <div className="hero-proof">
-              <div className="proof-item"><strong>256</strong><span>УПРАЖНЕНИЙ В КАТАЛОГЕ</span></div>
+              <div className="proof-item"><strong>{stoppaniExercises.length}</strong><span>ЗАПИСЕЙ В КАТАЛОГЕ</span></div>
               <div className="proof-divider" />
               <div className="proof-item"><strong>49</strong><span>АНАТОМИЧЕСКИХ СТРУКТУР</span></div>
               <div className="proof-divider" />
