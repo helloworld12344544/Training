@@ -256,11 +256,14 @@ function App() {
               <h3>Выполнение</h3>
               {selectedNote?.execution.length ? <ul>{selectedNote.execution.map((line, i) => <li key={i}>{line}</li>)}</ul> : <p className="exercise-modal-empty">Описание движения ожидает отдельной сверки с книгой.</p>}
             </div>
+            {selectedNote?.sourceContext && <p className="exercise-modal-source">{selectedNote.sourceContext}</p>}
+            {selectedNote?.reviewNote && <p className="exercise-modal-source">{selectedNote.reviewNote}</p>}
             <div className="exercise-modal-section">
               <h3>Работающие мышцы</h3>
               {selectedAnatomy ? <>
                 <p><strong>Основные:</strong> {selectedAnatomy.primary.join(", ")}</p>
                 <p><strong>Дополнительные:</strong> {selectedAnatomy.secondary.join(", ")}</p>
+                <p><strong>Стабилизаторы:</strong> {selectedAnatomy.stabilizers.join(", ")}</p>
                 <p className="exercise-modal-draft">Черновая анатомическая гипотеза. Требуется экспертная проверка.</p>
               </> : <p className="exercise-modal-empty">Анатомическая привязка пока не подготовлена.</p>}
             </div>
