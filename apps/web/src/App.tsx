@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { stoppaniExercises } from "../../mobile/src/data/stoppani-exercises";
 import { stoppaniExerciseNotes } from "../../mobile/src/data/stoppani-exercise-notes";
 import { stoppaniExerciseAnatomyDraft } from "../../mobile/src/data/stoppani-exercise-anatomy";
@@ -46,6 +46,19 @@ function App() {
   const [selectedExercise, setSelectedExercise] = useState<(typeof stoppaniExercises)[number] | null>(null);
   const selectedNote = selectedExercise ? stoppaniExerciseNotes[selectedExercise.id] : undefined;
   const selectedAnatomy = selectedExercise ? stoppaniExerciseAnatomyDraft[selectedExercise.id] : undefined;
+  useEffect(() => {
+    if (!selectedExercise) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setSelectedExercise(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [selectedExercise]);
   const filters = ["Все", ...Array.from(new Set(stoppaniExercises.map((item) => item.group)))];
   const filtered = useMemo(() => stoppaniExercises.filter((item) => {
     const term = query.trim().toLowerCase();
