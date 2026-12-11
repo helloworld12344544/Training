@@ -1,33 +1,33 @@
-# MUSCLE MAP Web
+# MUSCLE MAP — веб-приложение
 
-Responsive web experience built with React, TypeScript and Vite.
+Веб-версия проекта на React, TypeScript и Vite.
 
-## Run locally
+## Запуск
 
-From the repository root:
-
-```bash
-npm install
-npm run dev --workspace @muscle-map/web
-```
-
-Or from this directory:
+Из корневой папки репозитория:
 
 ```bash
 npm install
-npm run dev
+npm run web
 ```
 
-## Current web foundation
+Сборка для публикации:
 
-- Responsive marketing/product landing experience
-- Editorial dark visual system with lime accent
-- Image-led hero, anatomy preview, training plan cards and exercise catalogue
-- Interactive muscle-group selector
-- Exercise search and category filters
-- Responsive mobile navigation
-- Clear placeholders for upcoming 3D anatomy, personal workspace and exercise detail flows
+```bash
+npm run web:build
+```
 
-The current exercise cards are curated preview content. The existing 234-entry Stoppani source catalogue and 49-structure anatomy dictionary remain in the mobile data layer and are not overwritten. The next integration step is to expose the reviewed shared exercise/anatomy data to this web app through a typed shared package or API.
+## Что уже реализовано
 
-Images currently load from Unsplash URLs and require an internet connection. Replace with licensed, locally hosted assets before production. Anatomy labels are illustrative UI annotations, not validated muscle activation data.
+- Адаптивная главная страница на русском языке.
+- Тёмная визуальная тема с ярким салатовым акцентом.
+- Большой первый экран с фотографией.
+- Раздел анатомии с переключением групп мышц.
+- Карточки тренировочных программ.
+- Каталог упражнений с поиском и фильтрами.
+- Навигация для компьютеров и телефонов.
+- Заготовки для будущей 3D-анатомии, личного кабинета и подробных карточек упражнений.
+
+Исходный каталог из 234 упражнений и анатомическая база из 49 структур сохранены в мобильной части проекта. Следующий этап — подключить эти данные к веб-приложению через общую типизированную библиотеку или API.
+
+Фотографии сейчас загружаются с Unsplash и требуют подключения к интернету. Перед коммерческим запуском нужно проверить лицензии и перенести изображения в собственное хранилище. Подписи на анатомическом изображении пока демонстрационные и не являются подтверждёнными данными о работе мышц.
