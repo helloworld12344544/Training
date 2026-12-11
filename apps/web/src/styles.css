@@ -9,3 +9,50 @@
 @media(max-width:900px){.topbar{padding:0 5%;height:72px}.nav{gap:17px}.nav button{font-size:10px}.top-actions{gap:12px}.header-cta{padding:10px;font-size:10px}.hero{padding-left:8%;padding-right:8%}.section-wrap{width:88%}.anatomy-feature{grid-template-columns:1.2fr .8fr}.anatomy-panel{padding:20px}.anatomy-panel h3{font-size:29px}.plan-image{height:190px}.exercise-image{height:150px}.method-grid{gap:50px}}
 @media(max-width:680px){.topbar{height:66px}.nav{display:none;position:absolute;top:66px;left:0;width:100%;padding:20px 6%;background:#101511;border-bottom:1px solid #303831;flex-direction:column;gap:20px}.nav-open{display:flex}.nav button{text-align:left;font-size:13px}.top-actions{margin-left:auto;margin-right:15px}.login-link{display:none}.header-cta{padding:10px 12px}.mobile-menu{display:block}.hero{min-height:720px;height:90vh;padding:115px 7% 90px}.hero-shade{background:linear-gradient(90deg,rgba(8,11,9,.94),rgba(8,11,9,.55)),linear-gradient(0deg,#0b0d0c 0%,transparent 60%)}h1{font-size:clamp(49px,13vw,72px);letter-spacing:-2px}.hero-copy{font-size:13px;max-width:360px}.hero-buttons{gap:17px;flex-wrap:wrap}.button-primary{padding:14px 15px;gap:15px}.hero-proof{gap:12px;margin-top:55px}.proof-item strong{font-size:21px}.proof-item span{font-size:6px;letter-spacing:.8px}.hero-side-note{display:none}.hero-scroll{left:7%;bottom:28px}.section-wrap{width:86%}.intro-section,.library-section{padding:75px 0}.intro-grid,.section-heading-row,.method-grid{grid-template-columns:1fr;gap:10px}.intro-grid h2,.section-heading-row h2,.method-grid h2{font-size:45px;margin-bottom:8px}.intro-copy{padding:0}.intro-copy p,.section-heading-row>p{font-size:12px}.anatomy-feature{grid-template-columns:1fr;margin-top:25px}.anatomy-photo img{min-height:350px;height:350px}.anatomy-panel{min-height:380px}.anatomy-panel-content{margin:38px 0 25px}.tag-one{left:4%;top:32%}.tag-two{right:4%;top:20%}.tag-three{right:4%;bottom:17%}.training-section,.method-section{padding:75px 0}.plan-grid{grid-template-columns:1fr;gap:13px}.plan-image{height:220px}.plan-info{padding:15px 10px}.library-toolbar{align-items:stretch;flex-direction:column}.filter-row{overflow:auto;flex-wrap:nowrap;padding-bottom:4px}.filter{white-space:nowrap}.search-box{width:100%}.exercise-grid{grid-template-columns:1fr 1fr;gap:10px}.exercise-image{height:135px}.exercise-info{padding:12px}.exercise-info h3{font-size:13px}.exercise-info p{font-size:9px}.exercise-meta{gap:5px}.exercise-meta span{font-size:7px}.library-bottom{align-items:flex-start;gap:15px;flex-direction:column}.method-grid{gap:35px}.method-point{grid-template-columns:25px 1fr 20px;gap:12px}.bottom-cta{padding:65px 0;display:grid;grid-template-columns:45px 1fr;gap:18px}.cta-mark{width:45px;height:45px}.bottom-cta h2{font-size:34px}.bottom-cta .button-primary{grid-column:1/-1;margin:10px 0 0}.footer{padding:25px 7%;gap:20px;flex-wrap:wrap}.footer-copy{order:3;width:100%}.footer-links{gap:14px}.footer-links button{font-size:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+
+/* Компактная компоновка и плотный каталог упражнений */
+.hero{height:680px;min-height:600px}
+.hero-proof{margin-top:48px}
+.intro-section,.library-section{padding-top:76px;padding-bottom:82px}
+.training-section,.method-section{padding-top:76px;padding-bottom:82px}
+.section-heading-row{gap:38px;margin-bottom:28px}
+.anatomy-feature{min-height:390px}
+.anatomy-photo img{min-height:390px}
+.plan-image{height:180px}
+.plan-info{padding:14px 9px 12px}
+.plan-link{padding-top:11px}
+.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.exercise-compact{display:grid;grid-template-columns:104px minmax(0,1fr);min-height:112px;align-items:stretch}
+.exercise-compact .exercise-image{height:100%;min-height:112px}
+.exercise-compact .exercise-image img{filter:brightness(.72) saturate(.78)}
+.exercise-compact .exercise-number{top:8px;left:9px;font-size:9px}
+.exercise-compact .exercise-info{padding:12px 13px;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.exercise-compact .exercise-meta{gap:7px;flex-wrap:wrap;margin-bottom:6px}
+.exercise-compact .exercise-meta span{font-size:7px;letter-spacing:.7px}
+.exercise-compact .exercise-info h3{font-size:13px;line-height:1.35;margin-bottom:5px}
+.exercise-compact .exercise-info p{font-size:9px;line-height:1.4}
+.library-toolbar{margin-bottom:18px;padding-bottom:14px}
+.filter-row{gap:6px}
+.filter{padding:8px 11px}
+.library-bottom{padding-top:18px}
+.bottom-cta{padding-top:65px;padding-bottom:65px}
+@media(max-width:900px){
+ .hero{height:620px;min-height:570px}
+ .exercise-grid{grid-template-columns:1fr}
+ .exercise-compact{grid-template-columns:96px minmax(0,1fr)}
+}
+@media(max-width:680px){
+ .hero{height:660px;min-height:620px}
+ .intro-section,.library-section{padding:58px 0}
+ .training-section,.method-section{padding:58px 0}
+ .hero-proof{margin-top:38px}
+ .plan-image{height:165px}
+ .exercise-grid{grid-template-columns:1fr;gap:8px}
+ .exercise-compact{grid-template-columns:88px minmax(0,1fr);min-height:100px}
+ .exercise-compact .exercise-image{min-height:100px}
+ .exercise-compact .exercise-info{padding:9px 11px}
+ .exercise-compact .exercise-info h3{font-size:12px}
+ .filter-row{overflow:auto;flex-wrap:nowrap;max-width:100%;padding-bottom:6px}
+ .filter{flex:0 0 auto}
+}
