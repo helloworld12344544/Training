@@ -8904,7 +8904,41 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "core_stabilizers_group"
     ]
   },
-"triceps.жим-вниз-на-блоке-одноi-рукоi-обратным-хватом": {
+"triceps.жим-вниз-на-блоке-обратным-хватом": {
+    "primary": [
+      "Трёхглавая мышца плеча"
+    ],
+    "secondary": [
+      "Большая грудная мышца",
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Разгибание локтевого сустава; в движениях над головой — стабилизация/положение плеча"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
+  },"triceps.жим-вниз-на-блоке-одноi-рукоi-обратным-хватом": {
     "primary": [
       "Трёхглавая мышца плеча"
     ],
