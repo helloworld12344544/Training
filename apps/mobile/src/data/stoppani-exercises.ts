@@ -213,7 +213,10 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "name": "Разведение гантелей на горизонтальной скамье",
     "page": 256,
     "locator": "Оглавление стр. 248; описание стр. 256",
-    "equipment": ["dumbbell", "bench"],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
     "movementPattern": "raise_fly_or_rotation",
     "status": "source_contents_checked_visual_review_pending"
   },
@@ -224,7 +227,10 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "name": "Разведение гантелей на наклонной скамье",
     "page": 256,
     "locator": "Оглавление стр. 248; описание стр. 256",
-    "equipment": ["dumbbell", "bench"],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
     "movementPattern": "raise_fly_or_rotation",
     "status": "source_contents_checked_visual_review_pending"
   },
@@ -235,7 +241,10 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "name": "Разведение гантелей на скамье с обратным наклоном",
     "page": 257,
     "locator": "Оглавление стр. 248; описание стр. 257",
-    "equipment": ["dumbbell", "bench"],
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
     "movementPattern": "raise_fly_or_rotation",
     "status": "source_contents_checked_visual_review_pending"
   },
@@ -822,12 +831,25 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "status": "source_contents_checked_visual_review_pending"
   },
   {
-    "id": "back.тяга-штанги-к-животу-прямым-хватом-и-хватом-снизу",
+    "id": "back.тяга-штанги-к-животу-прямым-хватом",
     "group": "Спина",
     "category": "Тяги штанги и Т-грифа",
-    "name": "Тяга штанги к животу прямым хватом и хватом снизу",
-    "page": null,
-    "locator": "Оглавление стр. 284; описание стр. 284–285",
+    "name": "Тяга штанги к животу прямым хватом",
+    "page": 284,
+    "locator": "Оглавление стр. 284; описание стр. 284",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "pull_or_olympic_lift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.тяга-штанги-к-животу-хватом-снизу",
+    "group": "Спина",
+    "category": "Тяги штанги и Т-грифа",
+    "name": "Тяга штанги к животу хватом снизу",
+    "page": 285,
+    "locator": "Оглавление стр. 284; описание стр. 285",
     "equipment": [
       "barbell"
     ],
@@ -852,7 +874,21 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "back.тяга-штанги-в-наклоне-в-тренажeре-смита-односторонниi-вариант-в-смите",
     "group": "Спина",
     "category": "Тяги штанги и Т-грифа",
-    "name": "Тяга штанги в наклоне в тренажёре Смита; односторонний вариант в Смите",
+    "name": "Тяга штанги в наклоне в тренажёре Смита",
+    "page": 286,
+    "locator": "Оглавление стр. 284; описание стр. 286",
+    "equipment": [
+      "barbell",
+      "machine"
+    ],
+    "movementPattern": "pull_or_olympic_lift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.тяга-штанги-одной-рукой-в-наклоне-в-тренажере-смита",
+    "group": "Спина",
+    "category": "Тяги штанги и Т-грифа",
+    "name": "Тяга штанги одной рукой в наклоне в тренажёре Смита",
     "page": 286,
     "locator": "Оглавление стр. 284; описание стр. 286",
     "equipment": [
@@ -880,9 +916,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "back.т-образная-тяга-т-образная-тяга-с-упором-грудью",
     "group": "Спина",
     "category": "Тяги штанги и Т-грифа",
-    "name": "Т-образная тяга; Т-образная тяга с упором грудью",
-    "page": null,
-    "locator": "Оглавление стр. 284; описание стр. 287–288",
+    "name": "Т-образная тяга",
+    "page": 287,
+    "locator": "Оглавление стр. 284; описание стр. 287",
+    "equipment": [
+      "t_bar_or_t_bar_machine"
+    ],
+    "movementPattern": "pull_or_olympic_lift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.т-образная-тяга-с-упором-грудью",
+    "group": "Спина",
+    "category": "Тяги штанги и Т-грифа",
+    "name": "Т-образная тяга с упором грудью",
+    "page": 288,
+    "locator": "Оглавление стр. 284; описание стр. 288",
     "equipment": [
       "t_bar_or_t_bar_machine"
     ],
@@ -946,9 +995,23 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "back.тяга-сидя-на-тросовом-тренажeре-односторонниi-вариант",
     "group": "Спина",
     "category": "Тяги на тросовых и специальных тренажёрах",
-    "name": "Тяга сидя на тросовом тренажёре; односторонний вариант",
-    "page": null,
-    "locator": "Оглавление стр. 284; описание стр. 290–291",
+    "name": "Тяга на тросовом тренажёре сидя",
+    "page": 290,
+    "locator": "Оглавление стр. 284; описание стр. 290",
+    "equipment": [
+      "cable",
+      "machine"
+    ],
+    "movementPattern": "pull_or_olympic_lift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.тяга-одной-рукой-на-тросовом-тренажере-сидя",
+    "group": "Спина",
+    "category": "Тяги на тросовых и специальных тренажёрах",
+    "name": "Тяга одной рукой на тросовом тренажёре сидя",
+    "page": 291,
+    "locator": "Оглавление стр. 284; описание стр. 291",
     "equipment": [
       "cable",
       "machine"
@@ -1042,9 +1105,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "back.тяга-верхнего-блока-к-груди-прямым-и-обратным-хватом",
     "group": "Спина",
     "category": "Подтягивания и тяги сверху",
-    "name": "Тяга верхнего блока к груди прямым и обратным хватом",
-    "page": null,
-    "locator": "Оглавление стр. 284; описание стр. 294–295",
+    "name": "Тяга верхнего блока к груди прямым хватом",
+    "page": 294,
+    "locator": "Оглавление стр. 284; описание стр. 294",
+    "equipment": [
+      "cable"
+    ],
+    "movementPattern": "pull_or_olympic_lift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.тяга-верхнего-блока-к-груди-обратным-хватом",
+    "group": "Спина",
+    "category": "Подтягивания и тяги сверху",
+    "name": "Тяга верхнего блока к груди хватом снизу",
+    "page": 295,
+    "locator": "Оглавление стр. 284; описание стр. 295",
     "equipment": [
       "cable"
     ],
@@ -1107,9 +1183,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "back.тяга-вниз-прямыми-руками-односторонняя-тяга-вниз",
     "group": "Спина",
     "category": "Пулловеры и тяги прямыми руками",
-    "name": "Тяга вниз прямыми руками; односторонняя тяга вниз",
-    "page": null,
-    "locator": "Оглавление стр. 284; описание стр. 297–298",
+    "name": "Тяга вниз прямыми руками",
+    "page": 297,
+    "locator": "Оглавление стр. 284; описание стр. 297",
+    "equipment": [
+      "bodyweight_or_unspecified"
+    ],
+    "movementPattern": "pull_or_olympic_lift",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.тяга-вниз-одной-рукой",
+    "group": "Спина",
+    "category": "Пулловеры и тяги прямыми руками",
+    "name": "Тяга вниз одной рукой",
+    "page": 298,
+    "locator": "Оглавление стр. 284; описание стр. 298",
     "equipment": [
       "bodyweight_or_unspecified"
     ],
@@ -1159,9 +1248,35 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "back.разгибание-спины-на-тренажeре-разгибание-спины-лeжа-супермен",
     "group": "Спина",
     "category": "Нижняя часть спины",
-    "name": "Разгибание спины на тренажёре; разгибание спины лёжа; «супермен»",
-    "page": null,
-    "locator": "Оглавление стр. 284; описание стр. 300–301",
+    "name": "Разгибание спины на тренажёре",
+    "page": 300,
+    "locator": "Оглавление стр. 284; описание стр. 300",
+    "equipment": [
+      "machine"
+    ],
+    "movementPattern": "back_extension_or_trunk_extension",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.разгибание-спины-лeжа",
+    "group": "Спина",
+    "category": "Нижняя часть спины",
+    "name": "Разгибание спины лёжа",
+    "page": 300,
+    "locator": "Оглавление стр. 284; описание стр. 300",
+    "equipment": [
+      "machine"
+    ],
+    "movementPattern": "back_extension_or_trunk_extension",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "back.разгибание-спины-супермен",
+    "group": "Спина",
+    "category": "Нижняя часть спины",
+    "name": "Разгибание спины «супермен»",
+    "page": 301,
+    "locator": "Оглавление стр. 284; описание стр. 301",
     "equipment": [
       "machine"
     ],
@@ -1172,9 +1287,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "triceps.жим-штанги-лeжа-узким-хватом-прямым-и-обратным-хватом",
     "group": "Трицепсы",
     "category": "Жимовые упражнения",
-    "name": "Жим штанги лёжа узким хватом прямым и обратным хватом",
-    "page": null,
-    "locator": "Оглавление раздела; описание стр. 314–315",
+    "name": "Жим штанги лёжа узким хватом",
+    "page": 314,
+    "locator": "Оглавление стр. 314; описание стр. 314",
+    "equipment": [
+      "barbell"
+    ],
+    "movementPattern": "push",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "triceps.жим-штанги-лeжа-узким-обратным-хватом",
+    "group": "Трицепсы",
+    "category": "Жимовые упражнения",
+    "name": "Жим штанги лёжа узким обратным хватом",
+    "page": 315,
+    "locator": "Оглавление стр. 314; описание стр. 315",
     "equipment": [
       "barbell"
     ],
@@ -1263,9 +1391,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "triceps.односторонниi-жим-вниз-на-блоке-прямым-и-обратным-хватом",
     "group": "Трицепсы",
     "category": "Разгибания рук на блоке вниз",
-    "name": "Односторонний жим вниз на блоке прямым и обратным хватом",
-    "page": null,
-    "locator": "Оглавление раздела; описание стр. 318–319",
+    "name": "Жим вниз на блоке одной рукой прямым хватом",
+    "page": 318,
+    "locator": "Оглавление стр. 314; описание стр. 318",
+    "equipment": [
+      "cable"
+    ],
+    "movementPattern": "push",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "triceps.жим-вниз-на-блоке-одноi-рукоi-обратным-хватом",
+    "group": "Трицепсы",
+    "category": "Разгибания рук на блоке вниз",
+    "name": "Жим вниз на блоке одной рукой обратным хватом",
+    "page": 319,
+    "locator": "Оглавление стр. 314; описание стр. 319",
     "equipment": [
       "cable"
     ],
@@ -1303,9 +1444,23 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "triceps.разгибание-со-штангоi-лeжа-на-горизонтальноi-скамье-и-на-скамье-с-обратным-наклоном",
     "group": "Трицепсы",
     "category": "Разгибания над головой / французские жимы",
-    "name": "Разгибание со штангой лёжа на горизонтальной скамье и на скамье с обратным наклоном",
+    "name": "Трицепсовая экстензия лёжа на горизонтальной скамье",
     "page": 321,
-    "locator": "Оглавление раздела; описание стр. 321",
+    "locator": "Оглавление стр. 314; описание стр. 321",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "movementPattern": "elbow_extension",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "triceps.разгибание-со-штангоi-лeжа-на-скамье-с-обратным-наклоном",
+    "group": "Трицепсы",
+    "category": "Разгибания над головой / французские жимы",
+    "name": "Трицепсовая экстензия лёжа на скамье с обратным наклоном",
+    "page": 321,
+    "locator": "Оглавление стр. 314; описание стр. 321",
     "equipment": [
       "barbell",
       "bench"
@@ -1317,9 +1472,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "triceps.разгибание-с-гантелями-лeжа-односторонниi-вариант",
     "group": "Трицепсы",
     "category": "Разгибания над головой / французские жимы",
-    "name": "Разгибание с гантелями лёжа; односторонний вариант",
+    "name": "Трицепсовая экстензия с гантелями лёжа",
     "page": 322,
-    "locator": "Оглавление раздела; описание стр. 322",
+    "locator": "Оглавление стр. 314; описание стр. 322",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "elbow_extension",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "triceps.разгибание-с-гантелеi-одноi-рукоi-лeжа",
+    "group": "Трицепсы",
+    "category": "Разгибания над головой / французские жимы",
+    "name": "Трицепсовая экстензия одной рукой лёжа",
+    "page": 322,
+    "locator": "Оглавление стр. 314; описание стр. 322",
     "equipment": [
       "dumbbell"
     ],
@@ -1356,9 +1524,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "triceps.разгибание-гантели-над-головоi-двумя-руками-и-одноi-рукоi",
     "group": "Трицепсы",
     "category": "Разгибания над головой / французские жимы",
-    "name": "Разгибание гантели над головой двумя руками и одной рукой",
+    "name": "Трицепсовая экстензия над головой с гантелью",
     "page": 324,
-    "locator": "Оглавление раздела; описание стр. 324",
+    "locator": "Оглавление стр. 314; описание стр. 324",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "elbow_extension",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "triceps.разгибание-гантели-над-головоi-одноi-рукоi",
+    "group": "Трицепсы",
+    "category": "Разгибания над головой / французские жимы",
+    "name": "Трицепсовая экстензия одной рукой над головой",
+    "page": 324,
+    "locator": "Оглавление стр. 314; описание стр. 324",
     "equipment": [
       "dumbbell"
     ],
@@ -1435,9 +1616,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "biceps.сгибание-рук-с-гантелями-сидя-попеременныi-вариант",
     "group": "Бицепсы",
     "category": "Сгибания сидя",
-    "name": "Сгибание рук с гантелями сидя; попеременный вариант",
+    "name": "Сгибание рук с гантелями сидя",
     "page": 330,
-    "locator": "Оглавление раздела; описание стр. 330",
+    "locator": "Оглавление стр. 328; описание стр. 330",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "elbow_flexion",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "biceps.попеременное-сгибание-рук-с-гантелями-сидя",
+    "group": "Бицепсы",
+    "category": "Сгибания сидя",
+    "name": "Попеременное сгибание рук с гантелями сидя",
+    "page": 330,
+    "locator": "Оглавление стр. 328; описание стр. 330",
     "equipment": [
       "dumbbell"
     ],
@@ -1448,9 +1642,23 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "biceps.сгибание-рук-с-гантелями-на-наклонноi-скамье-попеременныi-вариант",
     "group": "Бицепсы",
     "category": "Сгибания сидя",
-    "name": "Сгибание рук с гантелями на наклонной скамье; попеременный вариант",
+    "name": "Сгибание рук с гантелями на наклонной скамье",
     "page": 331,
-    "locator": "Оглавление раздела; описание стр. 331",
+    "locator": "Оглавление стр. 328; описание стр. 331",
+    "equipment": [
+      "dumbbell",
+      "bench"
+    ],
+    "movementPattern": "elbow_flexion",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "biceps.попеременное-сгибание-рук-с-гантелями-на-наклонноi-скамье",
+    "group": "Бицепсы",
+    "category": "Сгибания сидя",
+    "name": "Попеременное сгибание рук с гантелями на наклонной скамье",
+    "page": 331,
+    "locator": "Оглавление стр. 328; описание стр. 331",
     "equipment": [
       "dumbbell",
       "bench"
@@ -1475,9 +1683,22 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "biceps.сгибание-рук-на-блоке-стоя-и-лeжа",
     "group": "Бицепсы",
     "category": "Сгибания на блоке",
-    "name": "Сгибание рук на блоке стоя и лёжа",
-    "page": null,
-    "locator": "Оглавление раздела; описание стр. 332–333",
+    "name": "Сгибание рук на блоке стоя",
+    "page": 332,
+    "locator": "Оглавление стр. 328; описание стр. 332",
+    "equipment": [
+      "cable"
+    ],
+    "movementPattern": "elbow_flexion",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "biceps.сгибание-рук-на-блоке-лeжа",
+    "group": "Бицепсы",
+    "category": "Сгибания на блоке",
+    "name": "Сгибание рук на блоке лёжа",
+    "page": 333,
+    "locator": "Оглавление стр. 328; описание стр. 333",
     "equipment": [
       "cable"
     ],
@@ -1606,9 +1827,35 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "biceps.сгибание-гантелеi-вдоль-тела-молоток-попеременныi-вариант-и-вариант-сидя",
     "group": "Бицепсы",
     "category": "Молотковые сгибания и обратный хват",
-    "name": "Сгибание гантелей вдоль тела («молоток»), попеременный вариант и вариант сидя",
-    "page": null,
-    "locator": "Оглавление раздела; описание стр. 338–339",
+    "name": "Сгибание гантелей вдоль тела («молоток»)",
+    "page": 338,
+    "locator": "Оглавление стр. 328; описание стр. 338",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "elbow_flexion",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "biceps.попеременное-сгибание-гантелеi-молоток",
+    "group": "Бицепсы",
+    "category": "Молотковые сгибания и обратный хват",
+    "name": "Попеременное сгибание гантелей («молоток»)",
+    "page": 338,
+    "locator": "Оглавление стр. 328; описание стр. 338",
+    "equipment": [
+      "dumbbell"
+    ],
+    "movementPattern": "elbow_flexion",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "biceps.сгибание-гантелеi-молоток-сидя",
+    "group": "Бицепсы",
+    "category": "Молотковые сгибания и обратный хват",
+    "name": "Сгибание гантелей («молоток») сидя",
+    "page": 339,
+    "locator": "Оглавление стр. 328; описание стр. 339",
     "equipment": [
       "dumbbell"
     ],
@@ -2019,24 +2266,6 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "movementPattern": "knee_extension",
     "status": "source_contents_checked_visual_review_pending"
   },
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
-  ,
   {
     "id": "hamstrings-glutes.римская-становая-тяга",
     "group": "Задняя поверхность бедра и ягодицы",
