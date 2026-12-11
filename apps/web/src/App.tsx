@@ -58,7 +58,7 @@ function App() {
           <span className="brand-mark"><Activity size={19} strokeWidth={2.6} /></span>
           <span className="brand-word">MUSCLE<span>MAP</span></span>
         </a>
-        <nav className={mobileОткрыть ? "nav nav-open" : "nav"}>
+        <nav className={mobileOpen ? "nav nav-open" : "nav"}>
           <button onClick={() => goTo("anatomy")}>Анатомия</button>
           <button onClick={() => goTo("training")}>Тренировки</button>
           <button onClick={() => goTo("library")}>Упражнения</button>
@@ -69,7 +69,7 @@ function App() {
           <button className="header-cta" onClick={() => goTo("training")}>О платформе <ArrowUpRight size={15} /></button>
         </div>
         <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Открыть меню">
-          {mobileОткрыть ? <X /> : <Menu />}
+          {mobileOpen ? <X /> : <Menu />}
         </button>
       </header>
 
