@@ -530,6 +530,76 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "core_stabilizers_group"
     ]
   },
+  "chest.разведение-гантелей-на-наклонной-скамье": {
+    "primary": [
+      "Большая грудная мышца"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Трёхглавая мышца плеча"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Передняя зубчатая мышца",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Горизонтальное приведение/сгибание плеча; разгибание локтя; контроль лопатки"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
+  },
+  "chest.разведение-гантелей-на-скамье-с-обратным-наклоном": {
+    "primary": [
+      "Большая грудная мышца"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы",
+      "Трёхглавая мышца плеча"
+    ],
+    "stabilizers": [
+      "Мышцы вращательной манжеты плеча",
+      "Передняя зубчатая мышца",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Горизонтальное приведение/сгибание плеча; разгибание локтя; контроль лопатки"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "stabilizerMuscleIds": [
+      "rotator_cuff",
+      "serratus_anterior",
+      "core_stabilizers_group"
+    ]
+  },
   "chest.разведение-гантелеi-на-горизонтальноi-наклонноi-и-обратнонаклонноi-скамье": {
     "primary": [
       "Большая грудная мышца"
