@@ -8532,7 +8532,7 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "scapular_stabilizers_group",
       "core_stabilizers_group"
     ]
-  }
+  },
 "back.тяга-штанги-к-животу-хватом-снизу": {
     "primary": [
       "Широчайшая мышца спины",
