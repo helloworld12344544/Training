@@ -8938,7 +8938,8 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "grip_group",
       "core_stabilizers_group"
     ]
-  },"triceps.жим-вниз-на-блоке-одноi-рукоi-обратным-хватом": {
+  },
+  "triceps.жим-вниз-на-блоке-одноi-рукоi-обратным-хватом": {
     "primary": [
       "Трёхглавая мышца плеча"
     ],
