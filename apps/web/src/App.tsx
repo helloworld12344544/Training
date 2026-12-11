@@ -183,7 +183,7 @@ function App() {
                 <div className="exercise-info">
                   <div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.category}</span></div>
                   <h3>{exercise.name}</h3>
-                  <p>{exercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Оборудование не указано"}{exercise.page ? " · стр. " + exercise.page : ""}</p>
+                  <p>{exercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Оборудование не указано"}</p>
                 </div>
               </article>
             ))}
