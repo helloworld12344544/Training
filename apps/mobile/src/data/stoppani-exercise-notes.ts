@@ -4,7 +4,7 @@
  * Not medical advice or an independently validated coaching prescription.
  */
 export const stoppaniExerciseNotes: Record<string, {
- sourcePage:number; extraction:"text_checked_visual_pending" | "variant_text_pending"; setup:string[]; execution:string[]; sourceContext?:string; reviewNote:string
+ sourcePage:number; extraction:"text_checked_visual_pending"; setup:string[]; execution:string[]; sourceContext?:string; reviewNote:string
 }> = {
  "chest.жим-на-горизонтальноi-скамье":{sourcePage:248,extraction:"text_checked_visual_pending",setup:["Лечь на горизонтальную скамью для жима, стопы поставить на пол.","Взять штангу хватом сверху, кисти немного шире плеч."],execution:["Снять гриф со стойки и медленно опустить к груди.","В нижней точке запястья и локти находятся на одной линии; локти направлены в стороны.","Когда гриф коснётся груди, выжать его вверх почти до полного выпрямления рук."],sourceContext:"Автор отмечает, что жим является многосуставным движением и задействует также дельтовидные мышцы и трицепсы (стр. 247).",reviewNote:"Текст страницы проверен; фото и техника требуют визуальной проверки."},
  "chest.жим-на-наклонноi-скамье":{sourcePage:249,extraction:"text_checked_visual_pending",setup:["Лечь на наклонную скамью.","Взять гриф хватом сверху, кисти немного шире плеч.","Снять гриф со стойки и удерживать на прямых руках."],execution:["Согнуть локти и опустить гриф к верхней части груди.","В нижнем положении локти разведены и находятся впереди плеч.","Разгибая локти, поднять штангу почти до полного выпрямления рук."],reviewNote:"Точный угол скамьи в этой инструкции не указан; визуальная проверка ожидается."},
