@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { stoppaniExercises } from "../../mobile/src/data/stoppani-exercises";
 import {
   Activity, ArrowDownRight, ArrowRight, ArrowUpRight, BarChart3, BookOpen,
   Check, ChevronDown, ChevronRight, CirclePlay, Dumbbell, Menu, Search,
@@ -14,14 +15,19 @@ const photos = {
   anatomy: "https://images.unsplash.com/photo-1611672585731-fa10603fb9e0?auto=format&fit=crop&w=1200&q=85",
 };
 
-const exercises = [
-  { name: "Жим штанги лёжа", group: "Грудь", level: "Средний", image: photos.chest, detail: "Горизонтальный жим · Базовое" },
-  { name: "Тяга верхнего блока", group: "Спина", level: "Начальный", image: photos.back, detail: "Вертикальная тяга · Базовое" },
-  { name: "Приседание с гантелью", group: "Ноги", level: "Начальный", image: photos.legs, detail: "Приседание · Базовое" },
-  { name: "Жим гантелей над головой", group: "Плечи", level: "Средний", image: photos.strength, detail: "Вертикальный жим · Базовое" },
-  { name: "Румынская тяга", group: "Ноги", level: "Средний", image: photos.legs, detail: "Наклон с движением в тазобедренном суставе · Базовое" },
-  { name: "Тяга нижнего блока", group: "Спина", level: "Начальный", image: photos.back, detail: "Горизонтальная тяга · Базовое" },
-];
+const equipmentNames: Record<string, string> = {
+  barbell: "штанга", dumbbell: "гантели", cable: "блок", machine: "тренажёр",
+  bench: "скамья", incline_bench: "наклонная скамья", bodyweight_or_unspecified: "собственный вес",
+  bodyweight_station: "брусья / перекладина", stability_ball_or_medicine_ball: "фитбол",
+  ez_bar: "EZ-гриф", straight_bar: "прямой гриф", kettlebell: "гиря"
+};
+
+const exerciseImage = (group: string) => {
+  if (group === "Грудь") return photos.chest;
+  if (group === "Спина" || group === "Трапециевидные мышцы") return photos.back;
+  if (["Плечи", "Трицепсы", "Бицепсы", "Предплечья"].includes(group)) return photos.strength;
+  return photos.legs;
+};
 
 const plans = [
   { title: "Верх тела", meta: "ГРУДЬ · СПИНА · ПЛЕЧИ", time: "45–55 МИН", image: photos.strength, tag: "СИЛА" },
@@ -35,11 +41,12 @@ function App() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeMuscle, setActiveMuscle] = useState("Грудь");
   const [toast, setToast] = useState("");
-  const filters = ["Все", "Грудь", "Спина", "Ноги", "Плечи"];
-  const filtered = useMemo(() => exercises.filter((item) =>
-    (activeFilter === "Все" || item.group === activeFilter) &&
-    (item.name.toLowerCase().includes(query.toLowerCase()) || item.group.toLowerCase().includes(query.toLowerCase()))
-  ), [activeFilter, query]);
+  const filters = ["Все", ...Array.from(new Set(stoppaniExercises.map((item) => item.group)))];
+  const filtered = useMemo(() => stoppaniExercises.filter((item) => {
+    const term = query.trim().toLowerCase();
+    return (activeFilter === "Все" || item.group === activeFilter) &&
+      (!term || [item.name, item.group, item.category, ...item.equipment].join(" ").toLowerCase().includes(term));
+  }), [activeFilter, query]);
 
   const notify = (message: string) => {
     setToast(message);
@@ -79,18 +86,18 @@ function App() {
           <div className="hero-shade" />
           <div className="hero-content">
             <div className="eyebrow"><span className="eyebrow-line" /> АНАТОМИЯ И ТРЕНИРОВКИ</div>
-            <h1>Know your body.<br /><em>Own your</em> progress.</h1>
-            <p className="hero-copy">A smarter way to understand your muscles, build better тренировка plans and see the science behind every rep.</p>
+            <h1>Знай своё тело.<br /><em>Управляй</em> прогрессом.</h1>
+            <p className="hero-copy">Понятная система анатомии и тренировок: изучай мышцы, подбирай упражнения и выстраивай прогресс.</p>
             <div className="hero-buttons">
-              <button className="button-primary" onClick={() => goTo("anatomy")}>Explore anatomy <ArrowRight size={17} /></button>
-              <button className="button-ghost" onClick={() => goTo("library")}><CirclePlay size={18} /> Browse exercises</button>
+              <button className="button-primary" onClick={() => goTo("anatomy")}>Изучить анатомию <ArrowRight size={17} /></button>
+              <button className="button-ghost" onClick={() => goTo("library")}><CirclePlay size={18} /> Каталог упражнений</button>
             </div>
             <div className="hero-proof">
-              <div className="proof-item"><strong>234</strong><span>EXERCISES INDEXED</span></div>
+              <div className="proof-item"><strong>256</strong><span>УПРАЖНЕНИЙ В КАТАЛОГЕ</span></div>
               <div className="proof-divider" />
               <div className="proof-item"><strong>49</strong><span>АНАТОМИЧЕСКИХ СТРУКТУР</span></div>
               <div className="proof-divider" />
-              <div className="proof-item"><strong>01</strong><span>CONNECTED SYSTEM</span></div>
+              <div className="proof-item"><strong>12</strong><span>ГРУПП УПРАЖНЕНИЙ</span></div>
             </div>
           </div>
           <div className="hero-side-note"><span>01 / 04</span><span className="side-note-line" /> СИСТЕМА ДЛЯ ТЕБЯ</div>
@@ -101,7 +108,7 @@ function App() {
           <div className="section-kicker">01 — ТЕЛО ЧЕЛОВЕКА</div>
           <div className="intro-grid">
             <div>
-              <h2>Тренировки starts with<br /><em>понимания.</em></h2>
+              <h2>Тренировки начинаются<br /><em>с понимания.</em></h2>
             </div>
             <div className="intro-copy">
               <p>Твоё тело — единая система. В каждом движении работают мышцы, суставы и нервная система. MUSCLE MAP помогает понять, как всё это связано.</p>
@@ -143,7 +150,7 @@ function App() {
             <div className="section-kicker">02 — ТРЕНИРУЙСЯ ОСОЗНАННО</div>
             <div className="section-heading-row">
               <div><h2>Развивай силу.<br /><em>Выстрой систему.</em></h2></div>
-              <p>Thoughtful тренировка plans that connect exercises, группа мышцs and measurable progress. Start with a structure, then make it yours.</p>
+              <p>Продуманные программы объединяют упражнения, мышечные группы и измеримый прогресс.</p>
             </div>
             <div className="plan-grid">
               {plans.map((plan, index) => (
@@ -161,7 +168,7 @@ function App() {
           <div className="section-kicker">03 — КАТАЛОГ УПРАЖНЕНИЙ</div>
           <div className="section-heading-row library-heading">
             <div><h2>Каждое движение<br /><em>имеет цель.</em></h2></div>
-            <p>Explore the growing exercise catalogue. Search by movement or группа мышц and start connecting the dots.</p>
+            <p>В каталоге собраны упражнения по мышечным группам, типам движений и оборудованию. Найди нужное и изучи варианты выполнения.</p>
           </div>
           <div className="library-toolbar">
             <div className="filter-row">
@@ -171,14 +178,18 @@ function App() {
           </div>
           <div className="exercise-grid">
             {filtered.map((exercise, index) => (
-              <article className="exercise-card" key={exercise.name}>
-                <div className="exercise-image"><img src={exercise.image} alt={exercise.name} /><span className="exercise-number">0{index + 1}</span><button aria-label={"Открыть " + exercise.name} onClick={() => notify(exercise.name + " — карточка упражнения ещё разрабатывается.")}><ArrowUpRight size={17} /></button></div>
-                <div className="exercise-info"><div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.level}</span></div><h3>{exercise.name}</h3><p>{exercise.detail}</p></div>
+              <article className="exercise-card exercise-compact" key={exercise.id}>
+                <div className="exercise-image"><img src={exerciseImage(exercise.group)} alt="" loading="lazy" /><span className="exercise-number">{String(index + 1).padStart(2, "0")}</span></div>
+                <div className="exercise-info">
+                  <div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.category}</span></div>
+                  <h3>{exercise.name}</h3>
+                  <p>{exercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Оборудование не указано"}{exercise.page ? " · стр. " + exercise.page : ""}</p>
+                </div>
               </article>
             ))}
             {filtered.length === 0 && <div className="no-results">Ничего не найдено. Попробуй изменить запрос.</div>}
           </div>
-          <div className="library-bottom"><span>ПОКАЗАНО {filtered.length} ИЗ {exercises.length} ПОПУЛЯРНЫХ УПРАЖНЕНИЙ</span><button className="text-link" onClick={() => notify("Подключение полного каталога из 234 упражнений ещё в работе.")}>Открыть весь каталог <ArrowRight size={16} /></button></div>
+          <div className="library-bottom"><span>ПОКАЗАНО {filtered.length} ИЗ {stoppaniExercises.length} УПРАЖНЕНИЙ</span><span>КАТАЛОГ ПО МАТЕРИАЛАМ ДЖИМА СТОППАНИ</span></div>
         </section>
 
         <section className="method-section" id="method">
