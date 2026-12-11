@@ -15,18 +15,18 @@ const photos = {
 };
 
 const exercises = [
-  { name: "Barbell bench press", group: "Грудь", level: "Средний", image: photos.chest, detail: "Горизонтальный жим · Базовое" },
-  { name: "Lat pulldown", group: "Спина", level: "Начальный", image: photos.back, detail: "Вертикальная тяга · Базовое" },
-  { name: "Goblet squat", group: "Ноги", level: "Начальный", image: photos.legs, detail: "Приседание · Базовое" },
-  { name: "Dumbbell shoulder press", group: "Плечи", level: "Средний", image: photos.strength, detail: "Вертикальный жим · Базовое" },
-  { name: "Romanian deadlift", group: "Ноги", level: "Средний", image: photos.legs, detail: "Наклон с движением в тазобедренном суставе · Базовое" },
-  { name: "Cable row", group: "Спина", level: "Начальный", image: photos.back, detail: "Горизонтальная тяга · Базовое" },
+  { name: "Жим штанги лёжа", group: "Грудь", level: "Средний", image: photos.chest, detail: "Горизонтальный жим · Базовое" },
+  { name: "Тяга верхнего блока", group: "Спина", level: "Начальный", image: photos.back, detail: "Вертикальная тяга · Базовое" },
+  { name: "Приседание с гантелью", group: "Ноги", level: "Начальный", image: photos.legs, detail: "Приседание · Базовое" },
+  { name: "Жим гантелей над головой", group: "Плечи", level: "Средний", image: photos.strength, detail: "Вертикальный жим · Базовое" },
+  { name: "Румынская тяга", group: "Ноги", level: "Средний", image: photos.legs, detail: "Наклон с движением в тазобедренном суставе · Базовое" },
+  { name: "Тяга нижнего блока", group: "Спина", level: "Начальный", image: photos.back, detail: "Горизонтальная тяга · Базовое" },
 ];
 
 const plans = [
-  { title: "Верх тела", meta: "ГРУДЬ · СПИНА · ПЛЕЧИ", time: "45–55 MIN", image: photos.strength, tag: "СИЛА" },
-  { title: "Низ тела", meta: "КВАДРИЦЕПСЫ · ЯГОДИЦЫ · БИЦЕПСЫ БЁДЕР", time: "40–50 MIN", image: photos.legs, tag: "БАЗА" },
-  { title: "Всё тело", meta: "ВСЁ ТЕЛО · МЫШЦЫ КОРПУСА", time: "30–40 MIN", image: photos.back, tag: "ЭФФЕКТИВНО" },
+  { title: "Верх тела", meta: "ГРУДЬ · СПИНА · ПЛЕЧИ", time: "45–55 МИН", image: photos.strength, tag: "СИЛА" },
+  { title: "Низ тела", meta: "КВАДРИЦЕПСЫ · ЯГОДИЦЫ · БИЦЕПСЫ БЁДЕР", time: "40–50 МИН", image: photos.legs, tag: "БАЗА" },
+  { title: "Всё тело", meta: "ВСЁ ТЕЛО · МЫШЦЫ КОРПУСА", time: "30–40 МИН", image: photos.back, tag: "ЭФФЕКТИВНО" },
 ];
 
 function App() {
@@ -54,7 +54,7 @@ function App() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Muscle Map home">
+        <a className="brand" href="#top" aria-label="На главную MUSCLE MAP">
           <span className="brand-mark"><Activity size={19} strokeWidth={2.6} /></span>
           <span className="brand-word">MUSCLE<span>MAP</span></span>
         </a>
@@ -68,7 +68,7 @@ function App() {
           <button className="login-link" onClick={() => notify("Личный кабинет появится на следующем этапе.")}>Войти</button>
           <button className="header-cta" onClick={() => goTo("training")}>О платформе <ArrowUpRight size={15} /></button>
         </div>
-        <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle navigation">
+        <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Открыть меню">
           {mobileОткрыть ? <X /> : <Menu />}
         </button>
       </header>
@@ -110,7 +110,7 @@ function App() {
           </div>
           <div className="anatomy-feature">
             <div className="anatomy-photo">
-              <img src={photos.anatomy} alt="Athlete studying muscular anatomy and movement" />
+              <img src={photos.anatomy} alt="Анатомическая модель мышц человека" />
               <div className="image-label"><span className="pulse-dot" /> АНАТОМИЯ / ОБЗОР</div>
               <div className="anatomy-overlay">
                 <span className="anatomy-crosshair">+</span>
