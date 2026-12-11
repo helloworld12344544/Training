@@ -1401,6 +1401,19 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "status": "source_contents_checked_visual_review_pending"
   },
   {
+    "id": "triceps.жим-вниз-на-блоке-обратным-хватом",
+    "group": "Трицепсы",
+    "category": "Разгибания рук на блоке вниз",
+    "name": "Жим вниз хватом снизу на тросовом тренажёре",
+    "page": 319,
+    "locator": "Оглавление стр. 314; описание стр. 319",
+    "equipment": [
+      "cable"
+    ],
+    "movementPattern": "push",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
     "id": "triceps.жим-вниз-на-блоке-одноi-рукоi-обратным-хватом",
     "group": "Трицепсы",
     "category": "Разгибания рук на блоке вниз",
