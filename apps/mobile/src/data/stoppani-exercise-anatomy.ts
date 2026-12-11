@@ -8533,4 +8533,680 @@ export const stoppaniExerciseAnatomyDraft:Record<string,ExerciseAnatomyDraft>={
       "core_stabilizers_group"
     ]
   }
+"back.тяга-штанги-к-животу-хватом-снизу": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание плеча; ретракция/депрессия лопаток; сгибание локтя (в тягах)"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"back.тяга-штанги-одной-рукой-в-наклоне-в-тренажере-смита": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание тазобедренных суставов; стабилизация позвоночника"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"back.т-образная-тяга-с-упором-грудью": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание плеча; ретракция/депрессия лопаток; сгибание локтя (в тягах)"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"back.тяга-одной-рукой-на-тросовом-тренажере-сидя": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание плеча; ретракция/депрессия лопаток; сгибание локтя (в тягах)"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"back.тяга-верхнего-блока-к-груди-обратным-хватом": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание плеча; ретракция/депрессия лопаток; сгибание локтя (в тягах)"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"back.тяга-вниз-одной-рукой": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание плеча; ретракция/депрессия лопаток; сгибание локтя (в тягах)"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"back.разгибание-спины-лeжа": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание плеча; ретракция/депрессия лопаток; сгибание локтя (в тягах)"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"back.разгибание-спины-супермен": {
+    "primary": [
+      "Широчайшая мышца спины",
+      "Ромбовидные мышцы",
+      "Средняя/нижняя часть трапециевидной мышцы (по траектории)"
+    ],
+    "secondary": [
+      "Задняя часть дельтовидной мышцы",
+      "Двуглавая мышца плеча",
+      "Плечевая мышца",
+      "Плечелучевая мышца"
+    ],
+    "stabilizers": [
+      "Разгибатели позвоночника",
+      "Мышцы корпуса",
+      "Мышцы вращательной манжеты плеча"
+    ],
+    "jointActions": [
+      "Разгибание плеча; ретракция/депрессия лопаток; сгибание локтя (в тягах)"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "latissimus_dorsi",
+      "rhomboids",
+      "trapezius_middle",
+      "trapezius_lower"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_posterior",
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis",
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "erector_spinae",
+      "core_stabilizers_group",
+      "rotator_cuff"
+    ]
+  },
+"triceps.жим-штанги-лeжа-узким-обратным-хватом": {
+    "primary": [
+      "Трёхглавая мышца плеча"
+    ],
+    "secondary": [
+      "Большая грудная мышца",
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Разгибание локтевого сустава; в движениях над головой — стабилизация/положение плеча"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
+  },
+"triceps.жим-вниз-на-блоке-одноi-рукоi-обратным-хватом": {
+    "primary": [
+      "Трёхглавая мышца плеча"
+    ],
+    "secondary": [
+      "Большая грудная мышца",
+      "Передняя часть дельтовидной мышцы"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Разгибание локтевого сустава; в движениях над головой — стабилизация/положение плеча"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal",
+      "deltoid_anterior"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
+  },
+"triceps.разгибание-со-штангоi-лeжа-на-скамье-с-обратным-наклоном": {
+    "primary": [
+      "Трёхглавая мышца плеча"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы (в жимах)",
+      "Большая грудная мышца (в многосуставных жимах)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Разгибание локтевого сустава; в движениях над головой — стабилизация/положение плеча"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
+  },
+"triceps.разгибание-с-гантелеi-одноi-рукоi-лeжа": {
+    "primary": [
+      "Трёхглавая мышца плеча"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы (в жимах)",
+      "Большая грудная мышца (в многосуставных жимах)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Разгибание локтевого сустава; в движениях над головой — стабилизация/положение плеча"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
+  },
+"triceps.разгибание-гантели-над-головоi-одноi-рукоi": {
+    "primary": [
+      "Трёхглавая мышца плеча"
+    ],
+    "secondary": [
+      "Передняя часть дельтовидной мышцы (в жимах)",
+      "Большая грудная мышца (в многосуставных жимах)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Мышцы корпуса"
+    ],
+    "jointActions": [
+      "Разгибание локтевого сустава; в движениях над головой — стабилизация/положение плеча"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "triceps_long_head",
+      "triceps_lateral_head",
+      "triceps_medial_head"
+    ],
+    "secondaryMuscleIds": [
+      "deltoid_anterior",
+      "pectoralis_major_clavicular",
+      "pectoralis_major_sternocostal"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "core_stabilizers_group"
+    ]
+  },
+"biceps.попеременное-сгибание-рук-с-гантелями-сидя": {
+    "primary": [
+      "Двуглавая мышца плеча",
+      "Плечевая мышца"
+    ],
+    "secondary": [
+      "Плечелучевая мышца (особенно нейтральный/обратный хват)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Стабилизаторы лопатки"
+    ],
+    "jointActions": [
+      "Сгибание локтевого сустава; супинация предплечья зависит от хвата"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
+  },
+"biceps.попеременное-сгибание-рук-с-гантелями-на-наклонной-скамье": {
+    "primary": [
+      "Двуглавая мышца плеча",
+      "Плечевая мышца"
+    ],
+    "secondary": [
+      "Плечелучевая мышца (особенно нейтральный/обратный хват)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Стабилизаторы лопатки"
+    ],
+    "jointActions": [
+      "Сгибание локтевого сустава; супинация предплечья зависит от хвата"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
+  },
+"biceps.сгибание-рук-на-блоке-лeжа": {
+    "primary": [
+      "Двуглавая мышца плеча",
+      "Плечевая мышца"
+    ],
+    "secondary": [
+      "Плечелучевая мышца (особенно нейтральный/обратный хват)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Стабилизаторы лопатки"
+    ],
+    "jointActions": [
+      "Сгибание локтевого сустава; супинация предплечья зависит от хвата"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
+  },
+"biceps.попеременное-сгибание-гантелеi-молоток": {
+    "primary": [
+      "Двуглавая мышца плеча",
+      "Плечевая мышца"
+    ],
+    "secondary": [
+      "Плечелучевая мышца (особенно нейтральный/обратный хват)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Стабилизаторы лопатки"
+    ],
+    "jointActions": [
+      "Сгибание локтевого сустава; супинация предплечья зависит от хвата"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
+  },
+"biceps.сгибание-гантелеi-молоток-сидя": {
+    "primary": [
+      "Двуглавая мышца плеча",
+      "Плечевая мышца"
+    ],
+    "secondary": [
+      "Плечелучевая мышца (особенно нейтральный/обратный хват)"
+    ],
+    "stabilizers": [
+      "Мышцы предплечья и хвата",
+      "Стабилизаторы лопатки"
+    ],
+    "jointActions": [
+      "Сгибание локтевого сустава; супинация предплечья зависит от хвата"
+    ],
+    "contraction": "Концентрическая фаза — преодоление сопротивления; эксцентрическая — контролируемое возвращение; изометрическая — стабилизация суставов и корпуса.",
+    "confidence": "draft",
+    "reviewStatus": "anatomy_hypothesis_requires_expert_review",
+    "primaryMuscleIds": [
+      "biceps_long_head",
+      "biceps_short_head",
+      "brachialis"
+    ],
+    "secondaryMuscleIds": [
+      "brachioradialis"
+    ],
+    "stabilizerMuscleIds": [
+      "forearm_flexors",
+      "forearm_extensors",
+      "grip_group",
+      "scapular_stabilizers_group"
+    ]
+  }
 };
