@@ -210,13 +210,32 @@ export const stoppaniExercises: StoppaniExercise[] = [
     "id": "chest.разведение-гантелеi-на-горизонтальноi-наклонноi-и-обратнонаклонноi-скамье",
     "group": "Грудь",
     "category": "Сведение и разведение рук",
-    "name": "Разведение гантелей на горизонтальной, наклонной и обратнонаклонной скамье",
+    "name": "Разведение гантелей на горизонтальной скамье",
     "page": 256,
     "locator": "Оглавление стр. 248; описание стр. 256",
-    "equipment": [
-      "dumbbell",
-      "bench"
-    ],
+    "equipment": ["dumbbell", "bench"],
+    "movementPattern": "raise_fly_or_rotation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "chest.разведение-гантелей-на-наклонной-скамье",
+    "group": "Грудь",
+    "category": "Сведение и разведение рук",
+    "name": "Разведение гантелей на наклонной скамье",
+    "page": 256,
+    "locator": "Оглавление стр. 248; описание стр. 256",
+    "equipment": ["dumbbell", "bench"],
+    "movementPattern": "raise_fly_or_rotation",
+    "status": "source_contents_checked_visual_review_pending"
+  },
+  {
+    "id": "chest.разведение-гантелей-на-скамье-с-обратным-наклоном",
+    "group": "Грудь",
+    "category": "Сведение и разведение рук",
+    "name": "Разведение гантелей на скамье с обратным наклоном",
+    "page": 257,
+    "locator": "Оглавление стр. 248; описание стр. 257",
+    "equipment": ["dumbbell", "bench"],
     "movementPattern": "raise_fly_or_rotation",
     "status": "source_contents_checked_visual_review_pending"
   },
