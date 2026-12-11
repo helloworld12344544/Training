@@ -15,29 +15,29 @@ const photos = {
 };
 
 const exercises = [
-  { name: "Barbell bench press", group: "Chest", level: "Intermediate", image: photos.chest, detail: "Horizontal push · Compound" },
-  { name: "Lat pulldown", group: "Back", level: "Beginner", image: photos.back, detail: "Vertical pull · Compound" },
-  { name: "Goblet squat", group: "Legs", level: "Beginner", image: photos.legs, detail: "Squat · Compound" },
-  { name: "Dumbbell shoulder press", group: "Shoulders", level: "Intermediate", image: photos.strength, detail: "Vertical push · Compound" },
-  { name: "Romanian deadlift", group: "Legs", level: "Intermediate", image: photos.legs, detail: "Hip hinge · Compound" },
-  { name: "Cable row", group: "Back", level: "Beginner", image: photos.back, detail: "Horizontal pull · Compound" },
+  { name: "Barbell bench press", group: "Грудь", level: "Средний", image: photos.chest, detail: "Горизонтальный жим · Базовое" },
+  { name: "Lat pulldown", group: "Спина", level: "Начальный", image: photos.back, detail: "Вертикальная тяга · Базовое" },
+  { name: "Goblet squat", group: "Ноги", level: "Начальный", image: photos.legs, detail: "Приседание · Базовое" },
+  { name: "Dumbbell shoulder press", group: "Плечи", level: "Средний", image: photos.strength, detail: "Вертикальный жим · Базовое" },
+  { name: "Romanian deadlift", group: "Ноги", level: "Средний", image: photos.legs, detail: "Наклон с движением в тазобедренном суставе · Базовое" },
+  { name: "Cable row", group: "Спина", level: "Начальный", image: photos.back, detail: "Горизонтальная тяга · Базовое" },
 ];
 
 const plans = [
-  { title: "Upper body", meta: "CHEST · BACK · SHOULDERS", time: "45–55 MIN", image: photos.strength, tag: "STRENGTH" },
-  { title: "Lower body", meta: "QUADS · GLUTES · HAMSTRINGS", time: "40–50 MIN", image: photos.legs, tag: "FOUNDATION" },
-  { title: "Full body", meta: "TOTAL BODY · CORE", time: "30–40 MIN", image: photos.back, tag: "EFFICIENT" },
+  { title: "Верх тела", meta: "ГРУДЬ · СПИНА · ПЛЕЧИ", time: "45–55 MIN", image: photos.strength, tag: "СИЛА" },
+  { title: "Низ тела", meta: "КВАДРИЦЕПСЫ · ЯГОДИЦЫ · БИЦЕПСЫ БЁДЕР", time: "40–50 MIN", image: photos.legs, tag: "БАЗА" },
+  { title: "Всё тело", meta: "ВСЁ ТЕЛО · МЫШЦЫ КОРПУСА", time: "30–40 MIN", image: photos.back, tag: "ЭФФЕКТИВНО" },
 ];
 
 function App() {
-  const [activeFilter, setActiveFilter] = useState("All");
+  const [activeFilter, setActiveFilter] = useState("Все");
   const [query, setQuery] = useState("");
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeMuscle, setActiveMuscle] = useState("Chest");
+  const [activeMuscle, setActiveMuscle] = useState("Грудь");
   const [toast, setToast] = useState("");
-  const filters = ["All", "Chest", "Back", "Legs", "Shoulders"];
+  const filters = ["Все", "Грудь", "Спина", "Ноги", "Плечи"];
   const filtered = useMemo(() => exercises.filter((item) =>
-    (activeFilter === "All" || item.group === activeFilter) &&
+    (activeFilter === "Все" || item.group === activeFilter) &&
     (item.name.toLowerCase().includes(query.toLowerCase()) || item.group.toLowerCase().includes(query.toLowerCase()))
   ), [activeFilter, query]);
 
@@ -58,18 +58,18 @@ function App() {
           <span className="brand-mark"><Activity size={19} strokeWidth={2.6} /></span>
           <span className="brand-word">MUSCLE<span>MAP</span></span>
         </a>
-        <nav className={mobileOpen ? "nav nav-open" : "nav"}>
-          <button onClick={() => goTo("anatomy")}>Anatomy</button>
-          <button onClick={() => goTo("training")}>Training</button>
-          <button onClick={() => goTo("library")}>Exercise library</button>
-          <button onClick={() => goTo("method")}>Our method</button>
+        <nav className={mobileОткрыть ? "nav nav-open" : "nav"}>
+          <button onClick={() => goTo("anatomy")}>Анатомия</button>
+          <button onClick={() => goTo("training")}>Тренировки</button>
+          <button onClick={() => goTo("library")}>Упражнения</button>
+          <button onClick={() => goTo("method")}>Наш подход</button>
         </nav>
         <div className="top-actions">
-          <button className="login-link" onClick={() => notify("Personal workspace is coming soon.")}>Log in</button>
-          <button className="header-cta" onClick={() => goTo("training")}>Explore platform <ArrowUpRight size={15} /></button>
+          <button className="login-link" onClick={() => notify("Личный кабинет появится на следующем этапе.")}>Войти</button>
+          <button className="header-cta" onClick={() => goTo("training")}>О платформе <ArrowUpRight size={15} /></button>
         </div>
         <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle navigation">
-          {mobileOpen ? <X /> : <Menu />}
+          {mobileОткрыть ? <X /> : <Menu />}
         </button>
       </header>
 
@@ -78,9 +78,9 @@ function App() {
           <div className="hero-image" />
           <div className="hero-shade" />
           <div className="hero-content">
-            <div className="eyebrow"><span className="eyebrow-line" /> ANATOMY MEETS TRAINING</div>
+            <div className="eyebrow"><span className="eyebrow-line" /> АНАТОМИЯ И ТРЕНИРОВКИ</div>
             <h1>Know your body.<br /><em>Own your</em> progress.</h1>
-            <p className="hero-copy">A smarter way to understand your muscles, build better training plans and see the science behind every rep.</p>
+            <p className="hero-copy">A smarter way to understand your muscles, build better тренировка plans and see the science behind every rep.</p>
             <div className="hero-buttons">
               <button className="button-primary" onClick={() => goTo("anatomy")}>Explore anatomy <ArrowRight size={17} /></button>
               <button className="button-ghost" onClick={() => goTo("library")}><CirclePlay size={18} /> Browse exercises</button>
@@ -93,25 +93,25 @@ function App() {
               <div className="proof-item"><strong>01</strong><span>CONNECTED SYSTEM</span></div>
             </div>
           </div>
-          <div className="hero-side-note"><span>01 / 04</span><span className="side-note-line" /> BUILT AROUND YOU</div>
-          <div className="hero-scroll" onClick={() => goTo("anatomy")}>SCROLL TO EXPLORE <ArrowDownRight size={15} /></div>
+          <div className="hero-side-note"><span>01 / 04</span><span className="side-note-line" /> СИСТЕМА ДЛЯ ТЕБЯ</div>
+          <div className="hero-scroll" onClick={() => goTo("anatomy")}>ЛИСТАЙ, ЧТОБЫ ИЗУЧИТЬ <ArrowDownRight size={15} /></div>
         </section>
 
         <section className="intro-section section-wrap" id="anatomy">
-          <div className="section-kicker">01 — THE HUMAN BODY</div>
+          <div className="section-kicker">01 — ТЕЛО ЧЕЛОВЕКА</div>
           <div className="intro-grid">
             <div>
-              <h2>Training starts with<br /><em>understanding.</em></h2>
+              <h2>Тренировки starts with<br /><em>понимания.</em></h2>
             </div>
             <div className="intro-copy">
-              <p>Your body is a system. Every movement is a conversation between muscles, joints and the nervous system. MUSCLE MAP helps you see how it all connects.</p>
-              <button className="text-link" onClick={() => notify("Interactive 3D anatomy is in the next development milestone.")}>Discover the anatomy system <ArrowUpRight size={16} /></button>
+              <p>Твоё тело — единая система. В каждом движении работают мышцы, суставы и нервная система. MUSCLE MAP помогает понять, как всё это связано.</p>
+              <button className="text-link" onClick={() => notify("Интерактивная 3D-анатомия — следующий этап разработки.")}>Изучить анатомию <ArrowUpRight size={16} /></button>
             </div>
           </div>
           <div className="anatomy-feature">
             <div className="anatomy-photo">
               <img src={photos.anatomy} alt="Athlete studying muscular anatomy and movement" />
-              <div className="image-label"><span className="pulse-dot" /> ANATOMY / EXPLORER</div>
+              <div className="image-label"><span className="pulse-dot" /> АНАТОМИЯ / ОБЗОР</div>
               <div className="anatomy-overlay">
                 <span className="anatomy-crosshair">+</span>
                 <span className="anatomy-tag tag-one">PECTORALIS MAJOR <b>01</b></span>
@@ -120,19 +120,19 @@ function App() {
               </div>
             </div>
             <div className="anatomy-panel">
-              <div className="panel-top"><span>BODY SYSTEM / 001</span><span className="live-dot">● EXPLORER</span></div>
+              <div className="panel-top"><span>СТРОЕНИЕ ТЕЛА / 001</span><span className="live-dot">● ОБЗОР</span></div>
               <div className="anatomy-panel-content">
-                <div className="mini-overline">SELECT A REGION</div>
-                <h3>{activeMuscle}<br /><em>muscle group</em></h3>
-                <p>{activeMuscle === "Chest" ? "Pushing strength, shoulder control and upper-body movement begin with the muscles of the chest." : activeMuscle === "Back" ? "The back supports posture, pulling strength and control of the shoulder complex." : activeMuscle === "Legs" ? "The lower body creates force, absorbs load and drives almost every athletic movement." : "The shoulder complex connects the arm to the trunk and contributes to a huge range of motion."}</p>
+                <div className="mini-overline">ВЫБЕРИ ГРУППУ МЫШЦ</div>
+                <h3>{activeMuscle}<br /><em>группа мышц</em></h3>
+                <p>{activeMuscle === "Грудь" ? "Мышцы груди участвуют в жимовых движениях, помогают управлять плечевым поясом и двигать руками." : activeMuscle === "Спина" ? "Мышцы спины поддерживают осанку, обеспечивают тяговые движения и стабилизируют плечевой пояс." : activeMuscle === "Ноги" ? "Мышцы ног создают усилие, принимают нагрузку и участвуют почти во всех спортивных движениях." : "Мышцы плечевого пояса обеспечивают широкий диапазон движений рук и помогают стабилизировать суставы."}</p>
                 <div className="muscle-select">
-                  {["Chest", "Back", "Shoulders", "Legs"].map((muscle) => (
+                  {["Грудь", "Спина", "Плечи", "Ноги"].map((muscle) => (
                     <button key={muscle} className={activeMuscle === muscle ? "muscle-chip selected" : "muscle-chip"} onClick={() => setActiveMuscle(muscle)}>
                       {muscle}<ChevronRight size={14} />
                     </button>
                   ))}
                 </div>
-                <div className="panel-foot"><span>ANATOMY DATASET</span><span>PREVIEW 01.0</span></div>
+                <div className="panel-foot"><span>АНАТОМИЧЕСКАЯ БАЗА</span><span>ПРЕДПРОСМОТР 01.0</span></div>
               </div>
             </div>
           </div>
@@ -140,17 +140,17 @@ function App() {
 
         <section className="training-section" id="training">
           <div className="section-wrap">
-            <div className="section-kicker">02 — TRAIN WITH INTENTION</div>
+            <div className="section-kicker">02 — ТРЕНИРУЙСЯ ОСОЗНАННО</div>
             <div className="section-heading-row">
-              <div><h2>Build strength.<br /><em>Build a system.</em></h2></div>
-              <p>Thoughtful training plans that connect exercises, muscle groups and measurable progress. Start with a structure, then make it yours.</p>
+              <div><h2>Развивай силу.<br /><em>Выстрой систему.</em></h2></div>
+              <p>Thoughtful тренировка plans that connect exercises, группа мышцs and measurable progress. Start with a structure, then make it yours.</p>
             </div>
             <div className="plan-grid">
               {plans.map((plan, index) => (
                 <article className="plan-card" key={plan.title}>
-                  <div className="plan-image"><img src={plan.image} alt={plan.title + " training"} /><span className="plan-index">0{index + 1}</span><span className="plan-tag">{plan.tag}</span></div>
+                  <div className="plan-image"><img src={plan.image} alt={plan.title + " тренировка"} /><span className="plan-index">0{index + 1}</span><span className="plan-tag">{plan.tag}</span></div>
                   <div className="plan-info"><div><h3>{plan.title}</h3><p>{plan.meta}</p></div><span className="plan-time">{plan.time}</span></div>
-                  <button className="plan-link" onClick={() => notify(plan.title + " plan preview is coming soon.")}>Explore plan <ArrowUpRight size={16} /></button>
+                  <button className="plan-link" onClick={() => notify(plan.title + "  — подробности скоро появятся.")}>Открыть программу <ArrowUpRight size={16} /></button>
                 </article>
               ))}
             </div>
@@ -158,38 +158,38 @@ function App() {
         </section>
 
         <section className="library-section section-wrap" id="library">
-          <div className="section-kicker">03 — THE EXERCISE INDEX</div>
+          <div className="section-kicker">03 — КАТАЛОГ УПРАЖНЕНИЙ</div>
           <div className="section-heading-row library-heading">
-            <div><h2>Every movement<br /><em>has a purpose.</em></h2></div>
-            <p>Explore the growing exercise catalogue. Search by movement or muscle group and start connecting the dots.</p>
+            <div><h2>Каждое движение<br /><em>имеет цель.</em></h2></div>
+            <p>Explore the growing exercise catalogue. Search by movement or группа мышц and start connecting the dots.</p>
           </div>
           <div className="library-toolbar">
             <div className="filter-row">
               {filters.map((filter) => <button key={filter} className={activeFilter === filter ? "filter active" : "filter"} onClick={() => setActiveFilter(filter)}>{filter}</button>)}
             </div>
-            <label className="search-box"><Search size={17} /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search exercises..." /><kbd>⌘ K</kbd></label>
+            <label className="search-box"><Search size={17} /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Найти упражнение..." /><kbd>⌘ K</kbd></label>
           </div>
           <div className="exercise-grid">
             {filtered.map((exercise, index) => (
               <article className="exercise-card" key={exercise.name}>
-                <div className="exercise-image"><img src={exercise.image} alt={exercise.name} /><span className="exercise-number">0{index + 1}</span><button aria-label={"Open " + exercise.name} onClick={() => notify(exercise.name + " detail view is being built.")}><ArrowUpRight size={17} /></button></div>
+                <div className="exercise-image"><img src={exercise.image} alt={exercise.name} /><span className="exercise-number">0{index + 1}</span><button aria-label={"Открыть " + exercise.name} onClick={() => notify(exercise.name + " — карточка упражнения ещё разрабатывается.")}><ArrowUpRight size={17} /></button></div>
                 <div className="exercise-info"><div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.level}</span></div><h3>{exercise.name}</h3><p>{exercise.detail}</p></div>
               </article>
             ))}
-            {filtered.length === 0 && <div className="no-results">No exercises found. Try another search.</div>}
+            {filtered.length === 0 && <div className="no-results">Ничего не найдено. Попробуй изменить запрос.</div>}
           </div>
-          <div className="library-bottom"><span>SHOWING {filtered.length} OF {exercises.length} FEATURED MOVEMENTS</span><button className="text-link" onClick={() => notify("Full 234-exercise catalogue connection is in progress.")}>View full library <ArrowRight size={16} /></button></div>
+          <div className="library-bottom"><span>ПОКАЗАНО {filtered.length} ИЗ {exercises.length} ПОПУЛЯРНЫХ УПРАЖНЕНИЙ</span><button className="text-link" onClick={() => notify("Подключение полного каталога из 234 упражнений ещё в работе.")}>Открыть весь каталог <ArrowRight size={16} /></button></div>
         </section>
 
         <section className="method-section" id="method">
           <div className="section-wrap method-wrap">
-            <div className="section-kicker">04 — THE MUSCLE MAP METHOD</div>
+            <div className="section-kicker">04 — ПОДХОД MUSCLE MAP</div>
             <div className="method-grid">
-              <div><h2>Less guessing.<br /><em>More knowing.</em></h2><p className="method-lead">We bring anatomy, exercise knowledge and training data into one clear experience.</p><button className="button-primary" onClick={() => notify("The personal workspace is coming soon.")}>Get early access <ArrowRight size={17} /></button></div>
+              <div><h2>Меньше догадок.<br /><em>Больше понимания.</em></h2><p className="method-lead">Мы объединяем анатомию, знания об упражнениях и данные тренировок в одной понятной системе.</p><button className="button-primary" onClick={() => notify("The personal workspace — скоро появится.")}>Получить ранний доступ <ArrowRight size={17} /></button></div>
               <div className="method-points">
-                <div className="method-point"><span>01</span><div><h3>Understand</h3><p>Learn which muscles and structures contribute to each movement.</p></div><Target /></div>
-                <div className="method-point"><span>02</span><div><h3>Train</h3><p>Build sessions around goals, movement patterns and available equipment.</p></div><Dumbbell /></div>
-                <div className="method-point"><span>03</span><div><h3>Measure</h3><p>Track sessions and make progress visible over time.</p></div><BarChart3 /></div>
+                <div className="method-point"><span>01</span><div><h3>Понимай</h3><p>Узнавай, какие мышцы и структуры участвуют в каждом движении.</p></div><Target /></div>
+                <div className="method-point"><span>02</span><div><h3>Тренируйся</h3><p>Составляй тренировки с учётом целей, типов движений и доступного оборудования.</p></div><Dumbbell /></div>
+                <div className="method-point"><span>03</span><div><h3>Отслеживай</h3><p>Записывай занятия и наблюдай за прогрессом.</p></div><BarChart3 /></div>
               </div>
             </div>
           </div>
@@ -197,15 +197,15 @@ function App() {
 
         <section className="bottom-cta section-wrap">
           <div className="cta-mark"><Zap size={24} /></div>
-          <div><div className="section-kicker">YOUR BODY. YOUR BLUEPRINT.</div><h2>Make your next move<br /><em>your best one.</em></h2></div>
-          <button className="button-primary" onClick={() => goTo("training")}>Explore MUSCLE MAP <ArrowUpRight size={17} /></button>
+          <div><div className="section-kicker">ТВОЁ ТЕЛО. ТВОЙ ПЛАН.</div><h2>Сделай следующий шаг<br /><em>лучшим.</em></h2></div>
+          <button className="button-primary" onClick={() => goTo("training")}>Открыть MUSCLE MAP <ArrowUpRight size={17} /></button>
         </section>
       </main>
 
       <footer className="footer">
         <a className="brand" href="#top"><span className="brand-mark"><Activity size={18} /></span><span className="brand-word">MUSCLE<span>MAP</span></span></a>
-        <span className="footer-copy">ANATOMY MEETS TRAINING © 2026</span>
-        <div className="footer-links"><button onClick={() => goTo("anatomy")}>Anatomy</button><button onClick={() => goTo("library")}>Library</button><button onClick={() => goTo("method")}>About</button></div>
+        <span className="footer-copy">АНАТОМИЯ И ТРЕНИРОВКИ © 2026</span>
+        <div className="footer-links"><button onClick={() => goTo("anatomy")}>Анатомия</button><button onClick={() => goTo("library")}>Library</button><button onClick={() => goTo("method")}>О проекте</button></div>
       </footer>
       {toast && <div className="toast"><Check size={16} />{toast}</div>}
     </div>
