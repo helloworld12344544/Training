@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Activity, ArrowLeft, BarChart3, BookOpen, Check, ChevronRight, Dumbbell, Plus, Save, Search, Trash2 } from "lucide-react";
 import { stoppaniExercises } from "../../mobile/src/data/stoppani-exercises";
 import { stoppaniExerciseNotes } from "../../mobile/src/data/stoppani-exercise-notes";
+import { HumanBody, attribution } from "@nirmitee/human-body";
 
 import { stoppaniExerciseAnatomyDraft } from "../../mobile/src/data/stoppani-exercise-anatomy";
 import { anatomyMuscles } from "../../mobile/src/data/anatomy-muscles";
@@ -29,6 +30,8 @@ export default function Workspace() {
   const [workouts, setWorkouts] = useState<Workout[]>(readWorkouts);
   const [region, setRegion] = useState("chest");
   const [muscleId, setMuscleId] = useState("pectoralis_major_clavicular");
+  const [selectedBodyPart, setSelectedBodyPart] = useState<{id:string;name:string;system:string;kind:string;region:string;description?:string}|null>(null);
+  const [bodySex, setBodySex] = useState<"male"|"female">("male");
   const [exerciseSearch, setExerciseSearch] = useState("");
   const [guideSearch, setGuideSearch] = useState("");
   const [guideExerciseId, setGuideExerciseId] = useState(stoppaniExercises[0]?.id ?? "");
@@ -106,6 +109,15 @@ export default function Workspace() {
         {tab==="anatomy" && <>
           <div className="mm-eyebrow">01 / АНАТОМИЯ</div><h1>Изучи <em>структуру.</em></h1><p className="mm-lead">Выбери область и конкретную мышцу. Связанные упражнения берутся из текущей анатомической карты проекта.</p>
           <div className="mm-region-tabs">{regions.map(r=><button key={r.id} className={region===r.id?"active":""} onClick={()=>{setRegion(r.id);const first=anatomyMuscles.find(m=>m.region===r.id);if(first)setMuscleId(first.id);}}>{r.label}</button>)}</div>
+          <section className="mm-panel mm-body-atlas">
+            <div className="mm-panel-head"><div><span>ИНТЕРАКТИВНАЯ 3D-МОДЕЛЬ</span><h2>Выбери структуру тела</h2></div>
+              <div className="mm-body-switch"><button className={bodySex==="male"?"active":""} onClick={()=>setBodySex("male")}>Мужская</button><button className={bodySex==="female"?"active":""} onClick={()=>setBodySex("female")}>Женская</button></div>
+            </div>
+            <div className="mm-body-viewer"><HumanBody sex={bodySex} systems={["muscles","skeleton","skin"]} systemOpacity={{skin:0.12,skeleton:0.28,muscles:1}} selectedIds={selectedBodyPart?[selectedBodyPart.id]:[]} onPartPress={(part)=>setSelectedBodyPart({id:part.id,name:part.name,system:part.system,kind:part.kind,region:part.region,description:part.description})} onError={(error)=>setNotice("Не удалось загрузить 3D-модель: "+error.message)} /></div>
+            <div className="mm-body-help">Вращай модель мышью, приближай колесом и нажимай на отдельные мышцы. Модель загружается с CDN при первом открытии.</div>
+            {selectedBodyPart ? <div className="mm-body-selection"><div><span>ВЫБРАННАЯ СТРУКТУРА</span><h3>{selectedBodyPart.name}</h3><p>{selectedBodyPart.description||"Описание для этой структуры в источнике не предоставлено."}</p><small>{selectedBodyPart.kind} · {selectedBodyPart.region} · FMA: {selectedBodyPart.id}</small></div><button onClick={()=>setSelectedBodyPart(null)}>Сбросить выбор</button></div> : <div className="mm-body-selection mm-body-empty">Нажми на мышцу на 3D-модели, чтобы увидеть её название и анатомические сведения.</div>}
+            <details className="mm-attribution"><summary>Источники и лицензии 3D-модели</summary><p>{attribution}</p><a href="https://github.com/Nirmitee-tech/human-autonomy" target="_blank" rel="noreferrer">Проект и описание модели</a></details>
+          </section>
           <div className="mm-anatomy-grid"><div className="mm-panel mm-muscle-list"><span>АНАТОМИЧЕСКИЕ СТРУКТУРЫ</span>{muscles.map(m=><button key={m.id} className={muscleId===m.id?"active":""} onClick={()=>setMuscleId(m.id)}>{m.name}<ChevronRight size={15}/></button>)}</div>
             <div className="mm-panel mm-muscle-detail">{selectedMuscle ? <><div className="mm-eyebrow">АНАТОМИЧЕСКАЯ КАРТА / {selectedMuscle.region.toUpperCase()}</div><h2>{selectedMuscle.name}</h2><p>{selectedMuscle.functionSummary}</p><div className="mm-caution">Функциональное описание является справочной информацией. Анатомическая карта требует экспертной проверки.</div><div className="mm-mesh-status">3D-МОДЕЛЬ: {selectedMuscle.meshBindingStatus==="planned_no_3d_mesh_yet"?"ГЕОМЕТРИЯ ЕЩЁ НЕ ПОДКЛЮЧЕНА":"ПОДКЛЮЧЕНА"}</div><h3>Связанные упражнения <span>{linkedExercises.length}</span></h3>{linkedExercises.length?linkedExercises.map(e=><div className="mm-linked-exercise" key={e.id}><div><b>{e.name}</b><small>{e.group} · стр. {e.page??"не указана"}</small></div><button onClick={()=>{toggleExercise(e.id);setNotice(selectedIds.includes(e.id)?"Убрано из плана":"Добавлено в план");}}> <Plus size={16}/> В план</button></div>):<div className="mm-empty">В текущей карте пока нет упражнений, связанных с этой мышцей.</div>}</>:<div className="mm-empty">Для этой области пока нет структур.</div>}</div>
           </div>
