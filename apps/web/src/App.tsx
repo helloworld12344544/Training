@@ -75,6 +75,9 @@ const plans = [
 function App() {
   const [activeFilter, setActiveFilter] = useState("Все");
   const [query, setQuery] = useState("");
+  const [equipmentFilter, setEquipmentFilter] = useState("Все");
+  const [catalogPage, setCatalogPage] = useState(1);
+  const catalogPageSize = 24;
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeMuscle, setActiveMuscle] = useState("Грудь");
   const [toast, setToast] = useState("");
@@ -95,11 +98,15 @@ function App() {
     };
   }, [selectedExercise]);
   const filters = ["Все", ...Array.from(new Set(stoppaniExercises.map((item) => item.group)))];
+  const equipmentFilters = ["Все", ...Array.from(new Set(stoppaniExercises.flatMap((item) => item.equipment))).sort()];
   const filtered = useMemo(() => stoppaniExercises.filter((item) => {
     const term = query.trim().toLowerCase();
     return (activeFilter === "Все" || item.group === activeFilter) &&
+      (equipmentFilter === "Все" || item.equipment.includes(equipmentFilter)) &&
       (!term || [item.name, item.group, item.category, ...item.equipment].join(" ").toLowerCase().includes(term));
-  }), [activeFilter, query]);
+  }), [activeFilter, equipmentFilter, query]);
+  const pageCount = Math.max(1, Math.ceil(filtered.length / catalogPageSize));
+  const visibleExercises = filtered.slice((catalogPage - 1) * catalogPageSize, catalogPage * catalogPageSize);
 
   const notify = (message: string) => {
     setToast(message);
@@ -225,14 +232,14 @@ function App() {
           </div>
           <div className="library-toolbar">
             <div className="filter-row">
-              {filters.map((filter) => <button key={filter} className={activeFilter === filter ? "filter active" : "filter"} onClick={() => setActiveFilter(filter)}>{filter}</button>)}
+              {filters.map((filter) => <button key={filter} className={activeFilter === filter ? "filter active" : "filter"} onClick={() => { setActiveFilter(filter); setCatalogPage(1); }}>{filter}</button>)}
             </div>
-            <label className="search-box"><Search size={17} /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Найти упражнение..." /><kbd>⌘ K</kbd></label>
+            <div className="library-tools-right"><label className="equipment-filter"><span>ОБОРУДОВАНИЕ</span><select value={equipmentFilter} onChange={(e) => { setEquipmentFilter(e.target.value); setCatalogPage(1); }} aria-label="Фильтр по оборудованию">{equipmentFilters.map((item) => <option key={item} value={item}>{item === "Все" ? "Любое" : equipmentNames[item] || item}</option>)}</select></label><label className="search-box"><Search size={17} /><input value={query} onChange={(e) => { setQuery(e.target.value); setCatalogPage(1); }} placeholder="Найти упражнение..." /><kbd>⌘ K</kbd></label></div>
           </div>
           <div className="exercise-grid">
-            {filtered.map((exercise, index) => (
+            {visibleExercises.map((exercise, index) => (
               <article className="exercise-card exercise-compact" key={exercise.id}>
-                <div className="exercise-image"><img src={exerciseImage(exercise)} alt={exercise.name} loading="lazy" /><span className="exercise-number">{String(index + 1).padStart(2, "0")}</span></div>
+                <div className="exercise-image"><img src={exerciseImage(exercise)} alt={exercise.name} loading="lazy" /><span className="exercise-number">{String((catalogPage - 1) * catalogPageSize + index + 1).padStart(3, "0")}</span></div>
                 <div className="exercise-info">
                   <div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.category}</span></div>
                   <h3>{exercise.name}</h3>
@@ -243,7 +250,7 @@ function App() {
             ))}
             {filtered.length === 0 && <div className="no-results">Ничего не найдено. Попробуй изменить запрос.</div>}
           </div>
-          <div className="library-bottom"><span>ПОКАЗАНО {filtered.length} ИЗ {stoppaniExercises.length} УПРАЖНЕНИЙ</span><span>КАТАЛОГ ПО МАТЕРИАЛАМ ДЖИМА СТОППАНИ</span></div>
+          <div className="library-bottom"><span>ПОКАЗАНО {visibleExercises.length} ИЗ {filtered.length} · ВСЕГО {stoppaniExercises.length} УПРАЖНЕНИЙ</span><div className="catalog-pagination"><button disabled={catalogPage === 1} onClick={() => setCatalogPage((page) => Math.max(1, page - 1))}>Назад</button><span>{catalogPage} / {pageCount}</span><button disabled={catalogPage === pageCount} onClick={() => setCatalogPage((page) => Math.min(pageCount, page + 1))}>Дальше</button></div><span>12 МЫШЕЧНЫХ ГРУПП</span></div>
         </section>
 
         <section className="method-section" id="method">
