@@ -17,7 +17,8 @@ const regions = [
   { id: "shoulder", label: "Плечи" }, { id: "arm", label: "Руки" },
   { id: "forearm", label: "Предплечья" }, { id: "core", label: "Корпус" },
   { id: "hip", label: "Таз и ягодицы" }, { id: "thigh", label: "Бёдра" },
-  { id: "leg", label: "Голени" }, { id: "torso", label: "Туловище" }
+  { id: "lower_leg", label: "Голени" }, { id: "torso", label: "Туловище" },
+  { id: "hand", label: "Кисть" }, { id: "foot", label: "Стопа" }
 ];
 const formatDate = (date: string) => new Date(date).toLocaleDateString("ru-RU", { day: "numeric", month: "long", year: "numeric" });
 
