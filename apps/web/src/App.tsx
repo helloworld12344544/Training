@@ -24,11 +24,16 @@ const equipmentNames: Record<string, string> = {
   ez_bar: "EZ-гриф", straight_bar: "прямой гриф", kettlebell: "гиря"
 };
 
-const exerciseImage = (group: string) => {
-  if (group === "Грудь") return photos.chest;
-  if (group === "Спина" || group === "Трапециевидные мышцы") return photos.back;
-  if (["Плечи", "Трицепсы", "Бицепсы", "Предплечья"].includes(group)) return photos.strength;
-  return photos.legs;
+const exerciseImage = (exercise: (typeof stoppaniExercises)[number]) => {
+  const bookImages: Record<string, string> = {
+    "chest.жим-на-горизонтальноi-скамье": "/exercises/chest/bench-barbell.jpg",
+    "chest.жим-на-наклонноi-скамье": "/exercises/chest/incline-barbell.jpg",
+  };
+  return bookImages[exercise.id] ?? (
+    exercise.group === "Грудь" ? photos.chest :
+    exercise.group === "Спина" || exercise.group === "Трапециевидные мышцы" ? photos.back :
+    ["Плечи", "Трицепсы", "Бицепсы", "Предплечья"].includes(exercise.group) ? photos.strength : photos.legs
+  );
 };
 
 const plans = [
@@ -198,7 +203,7 @@ function App() {
           <div className="exercise-grid">
             {filtered.map((exercise, index) => (
               <article className="exercise-card exercise-compact" key={exercise.id}>
-                <div className="exercise-image"><img src={exerciseImage(exercise.group)} alt={exercise.name} loading="lazy" /><span className="exercise-number">{String(index + 1).padStart(2, "0")}</span></div>
+                <div className="exercise-image"><img src={exerciseImage(exercise)} alt={exercise.name} loading="lazy" /><span className="exercise-number">{String(index + 1).padStart(2, "0")}</span></div>
                 <div className="exercise-info">
                   <div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.category}</span></div>
                   <h3>{exercise.name}</h3>
@@ -245,6 +250,7 @@ function App() {
             <div className="section-kicker">КАТАЛОГ УПРАЖНЕНИЙ / {selectedExercise.group.toUpperCase()}</div>
             <h2 id="exercise-modal-title">{selectedExercise.name}</h2>
             <p className="exercise-modal-meta">{selectedExercise.category} · стр. {selectedExercise.page ?? "не указана"}</p>
+            <img className="exercise-book-photo" src={exerciseImage(selectedExercise)} alt={selectedExercise.name} />
             <div className="exercise-modal-section">
               <h3>Оборудование</h3>
               <p>{selectedExercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Не указано"}</p>
