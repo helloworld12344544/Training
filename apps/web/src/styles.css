@@ -70,3 +70,10 @@
 .exercise-modal-empty{color:var(--muted)!important}
 .exercise-modal-draft{color:#d4bd80!important;font-size:12px!important}
 @media(max-width:600px){.exercise-modal-backdrop{padding:10px;align-items:flex-end}.exercise-modal{max-height:92vh;padding:26px 20px 24px;border-radius:18px 18px 10px 10px}.exercise-modal h2{max-width:100%;padding-right:34px}}
+
+
+/* Technique guidance inside exercise details */
+.exercise-coaching-note{margin:8px 0 18px;padding:16px 18px;border:1px solid rgba(200,241,105,.28);background:rgba(200,241,105,.055);color:#c4cbbf;font-size:13px;line-height:1.65}
+.exercise-coaching-note strong{display:block;margin-bottom:6px;color:var(--lime);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.exercise-modal-section ul{display:grid;gap:7px}
+@media(max-width:600px){.exercise-coaching-note{font-size:12px;padding:13px}}
