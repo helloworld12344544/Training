@@ -77,3 +77,23 @@
 .exercise-coaching-note strong{display:block;margin-bottom:6px;color:var(--lime);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
 .exercise-modal-section ul{display:grid;gap:7px}
 @media(max-width:600px){.exercise-coaching-note{font-size:12px;padding:13px}}
+
+
+/* Original schematic illustrations for every exercise card and detail view */
+.exercise-diagram{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#263126 0%,#151c17 58%,#101411 100%);border:1px solid #303a31;padding:14px 18px 12px;margin:18px 0 22px}
+.exercise-diagram-head,.exercise-diagram-foot{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#aab5a5;font-size:9px;letter-spacing:1.2px}
+.exercise-diagram-head span:first-child{color:var(--lime);font-weight:800}
+.exercise-diagram svg{display:block;width:100%;height:auto;max-height:270px;margin:4px auto}
+.exercise-diagram-foot{border-top:1px solid #354034;padding-top:10px}
+.exercise-diagram-foot strong{color:#eef2e9;font-size:11px}
+.exercise-diagram-foot span{color:var(--lime);text-align:right;font-size:8px}
+.exercise-diagram small{display:block;margin-top:8px;color:#818b80;font-size:9px;line-height:1.4}
+.exercise-diagram-compact{height:100%;min-height:112px;margin:0;padding:7px 5px 5px;border:0;display:flex;flex-direction:column;justify-content:center}
+.exercise-diagram-compact .exercise-diagram-head{font-size:6px;letter-spacing:.5px;padding:0 3px}
+.exercise-diagram-compact svg{height:65px;max-height:65px;margin:0}
+.exercise-diagram-compact .exercise-diagram-foot{border:0;padding:0 3px;display:block;text-align:center}
+.exercise-diagram-compact .exercise-diagram-foot strong{display:none}
+.exercise-diagram-compact .exercise-diagram-foot span{font-size:6px;display:block;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.exercise-diagram-compact small{display:none}
+.exercise-compact .exercise-image{background:#151c17}
+@media(max-width:600px){.exercise-diagram{padding:10px}.exercise-diagram-foot{align-items:flex-start;flex-direction:column;gap:5px}.exercise-diagram-foot span{text-align:left}.exercise-diagram-compact{padding:5px 3px}.exercise-diagram-compact svg{height:58px}}
