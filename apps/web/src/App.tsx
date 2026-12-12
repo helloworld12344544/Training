@@ -29,11 +29,7 @@ const exerciseImage = (exercise: (typeof stoppaniExercises)[number]) => {
     "chest.жим-на-горизонтальноi-скамье": "/exercises/chest/bench-barbell.jpg",
     "chest.жим-на-наклонноi-скамье": "/exercises/chest/incline-barbell.jpg"
   };
-  return bookImages[exercise.id] ?? (
-    exercise.group === "Грудь" ? photos.chest :
-    exercise.group === "Спина" || exercise.group === "Трапециевидные мышцы" ? photos.back :
-    ["Плечи", "Трицепсы", "Бицепсы", "Предплечья"].includes(exercise.group) ? photos.strength : photos.legs
-  );
+  return bookImages[exercise.id];
 };
 
 const plans = [
@@ -210,7 +206,7 @@ function App() {
           <div className="exercise-grid">
             {visibleExercises.map((exercise, index) => (
               <article className="exercise-card exercise-compact" key={exercise.id}>
-                <div className="exercise-image"><img src={exerciseImage(exercise)} alt={exercise.name} loading="lazy" /><span className="exercise-number">{String((catalogPage - 1) * catalogPageSize + index + 1).padStart(3, "0")}</span></div>
+                <div className="exercise-image">{exerciseImage(exercise) ? <img src={exerciseImage(exercise)} alt={exercise.name} loading="lazy" /> : <div className="exercise-image-pending"><Dumbbell size={25} /><span>ИЛЛЮСТРАЦИЯ ГОТОВИТСЯ</span></div>}<span className="exercise-number">{String((catalogPage - 1) * catalogPageSize + index + 1).padStart(3, "0")}</span></div>
                 <div className="exercise-info">
                   <div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.category}</span></div>
                   <h3>{exercise.name}</h3>
@@ -257,7 +253,7 @@ function App() {
             <div className="section-kicker">КАТАЛОГ УПРАЖНЕНИЙ / {selectedExercise.group.toUpperCase()}</div>
             <h2 id="exercise-modal-title">{selectedExercise.name}</h2>
             <p className="exercise-modal-meta">{selectedExercise.category} · стр. {selectedExercise.page ?? "не указана"}</p>
-            <img className="exercise-book-photo" src={exerciseImage(selectedExercise)} alt={selectedExercise.name} />
+            {exerciseImage(selectedExercise) ? <img className="exercise-book-photo" src={exerciseImage(selectedExercise)} alt={selectedExercise.name} /> : <div className="exercise-book-photo-pending"><Dumbbell size={30} /><span>Индивидуальная иллюстрация для этого упражнения ещё не добавлена</span></div>}
             <div className="exercise-modal-section">
               <h3>Оборудование</h3>
               <p>{selectedExercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Не указано"}</p>
