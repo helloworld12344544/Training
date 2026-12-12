@@ -26,8 +26,37 @@ const equipmentNames: Record<string, string> = {
 
 const exerciseImage = (exercise: (typeof stoppaniExercises)[number]) => {
   const bookImages: Record<string, string> = {
-    "chest.жим-на-горизонтальноi-скамье": "/exercises/chest/bench-barbell.jpg",
-    "chest.жим-на-наклонноi-скамье": "/exercises/chest/incline-barbell.jpg",
+    "chest.жим-на-горизонтальноi-скамье": "/exercises/chest/chest-01-p248.jpg",
+    "chest.жим-на-наклонноi-скамье": "/exercises/chest/chest-02-p249.jpg",
+    "chest.жим-на-скамье-с-обратным-наклоном": "/exercises/chest/chest-03-p249.jpg",
+    "chest.жим-на-горизонтальноi-скамье-в-тренажeре-смита": "/exercises/chest/chest-04-p250.jpg",
+    "chest.жим-на-наклонноi-скамье-в-тренажeре-смита": "/exercises/chest/chest-05-p250.jpg",
+    "chest.жим-на-скамье-с-обратным-наклоном-в-тренажeре-смита": "/exercises/chest/chest-06-p251.jpg",
+    "chest.жим-гантелеi-на-горизонтальноi-скамье": "/exercises/chest/chest-07-p251.jpg",
+    "chest.жим-гантелеi-на-наклонноi-скамье": "/exercises/chest/chest-08-p252.jpg",
+    "chest.жим-гантелеi-на-скамье-с-обратным-наклоном": "/exercises/chest/chest-09-p252.jpg",
+    "chest.жим-гантели-одноi-рукоi-на-скамье": "/exercises/chest/chest-10-p253.jpg",
+    "chest.жим-гантелеi-на-фитболе": "/exercises/chest/chest-11-p253.jpg",
+    "chest.жим-гантелеi-неiтральным-хватом-на-горизонтальноi-скамье": "/exercises/chest/chest-12-p254.jpg",
+    "chest.жим-от-груди-в-тренажeре": "/exercises/chest/chest-13-p254.jpg",
+    "chest.наклонныi-жим-от-груди-в-тренажeре": "/exercises/chest/chest-14-p255.jpg",
+    "chest.жим-на-тросовом-тренажeре-одноi-рукоi": "/exercises/chest/chest-15-p255.jpg",
+    "chest.разведение-гантелеi-на-горизонтальноi-наклонноi-и-обратнонаклонноi-скамье": "/exercises/chest/chest-16-p256.jpg",
+    "chest.разведение-гантелей-на-наклонной-скамье": "/exercises/chest/chest-17-p256.jpg",
+    "chest.разведение-гантелей-на-скамье-с-обратным-наклоном": "/exercises/chest/chest-18-p257.jpg",
+    "chest.разведение-гантелеi-на-фитболе": "/exercises/chest/chest-19-p257.jpg",
+    "chest.разведение-рук-на-тросовом-тренажeре": "/exercises/chest/chest-20-p258.jpg",
+    "chest.скрещивание-рук-на-блоках": "/exercises/chest/chest-21-p258.jpg",
+    "chest.скрещивание-рук-на-нижнем-блоке": "/exercises/chest/chest-22-p259.jpg",
+    "chest.сведение-рук-в-тренажeре-бабочка": "/exercises/chest/chest-23-p259.jpg",
+    "chest.разведение-рук-в-тренажeре": "/exercises/chest/chest-24-p260.jpg",
+    "chest.отжимания-от-пола": "/exercises/chest/chest-25-p260.jpg",
+    "chest.отжимания-в-наклоне": "/exercises/chest/chest-26-p261.jpg",
+    "chest.отжимания-в-обратном-наклоне": "/exercises/chest/chest-27-p261.jpg",
+    "chest.отжимания-на-фитболе": "/exercises/chest/chest-28-p262.jpg",
+    "chest.силовые-отжимания": "/exercises/chest/chest-29-p262.jpg",
+    "chest.отжимания-на-брусьях": "/exercises/chest/chest-30-p263.jpg",
+    "chest.пулловер-с-гантелью": "/exercises/chest/chest-31-p263.jpg"
   };
   return bookImages[exercise.id] ?? (
     exercise.group === "Грудь" ? photos.chest :
