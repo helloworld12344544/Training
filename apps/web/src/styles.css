@@ -90,3 +90,28 @@
 .exercise-compact .exercise-image{display:grid;place-items:center;background:#080b09;overflow:hidden}
 .exercise-compact .exercise-image img{width:100%;height:100%;object-fit:contain;object-position:center;filter:none;padding:4px}
 .exercise-book-photo{width:100%;height:clamp(280px,48vw,520px);max-height:520px;object-fit:contain;object-position:center;background:#080b09;border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px}
+
+
+/* Exercise library: denser cards and practical filters */
+.library-tools-right{display:flex;align-items:flex-end;gap:12px;flex-shrink:0}
+.equipment-filter{display:flex;flex-direction:column;gap:6px;min-width:145px}
+.equipment-filter span{font-size:8px;letter-spacing:1.2px;color:#929b90}
+.equipment-filter select{height:36px;max-width:180px;padding:0 10px;background:#111713;border:1px solid #303831;border-radius:3px;color:#dce3d8;font:10px 'DM Sans';outline:none}
+.equipment-filter select:focus{border-color:var(--lime)}
+.exercise-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.exercise-card.exercise-compact .exercise-image{height:145px}
+.exercise-card.exercise-compact .exercise-info{padding:13px}
+.exercise-card.exercise-compact .exercise-info h3{font-size:14px;line-height:1.4;min-height:39px}
+.exercise-card.exercise-compact .exercise-meta{flex-wrap:wrap;row-gap:5px}
+.exercise-card.exercise-compact .exercise-info p{min-height:26px;line-height:1.5}
+.exercise-details-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:8px 0 0;border:0;border-top:1px solid #303831;background:none;color:var(--lime);font-size:10px}
+.exercise-details-link:hover{color:#e0ffab}
+.catalog-pagination{display:flex;align-items:center;gap:10px}
+.catalog-pagination button{padding:7px 10px;border:1px solid #39443a;background:#151c16;color:#dce3d8;font-size:9px}
+.catalog-pagination button:disabled{opacity:.35;cursor:not-allowed}
+.catalog-pagination span{color:#b4beb0;font-size:9px;white-space:nowrap}
+.library-bottom{gap:15px;flex-wrap:wrap}
+@media(max-width:1100px){.exercise-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.library-tools-right{width:100%;justify-content:space-between}.library-toolbar{align-items:stretch;flex-direction:column}.equipment-filter{min-width:125px}.equipment-filter select{max-width:100%}}
+@media(max-width:650px){.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.exercise-card.exercise-compact .exercise-image{height:120px}.exercise-card.exercise-compact .exercise-info{padding:10px}.exercise-card.exercise-compact .exercise-info h3{font-size:12px}.library-tools-right{align-items:stretch;flex-direction:column}.search-box{min-width:0}.equipment-filter select{width:100%;max-width:none}.library-bottom{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){.exercise-grid{grid-template-columns:1fr}}
