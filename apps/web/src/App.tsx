@@ -126,7 +126,7 @@ function App() {
         </nav>
         <div className="top-actions">
           <button className="login-link" onClick={() => notify("Личный кабинет появится на следующем этапе.")}>Войти</button>
-          <button className="header-cta" onClick={() => goTo("training")}>О платформе <ArrowUpRight size={15} /></button>
+          <button className="header-cta" onClick={() => window.location.assign("/?workspace=1")}>Открыть кабинет <ArrowUpRight size={15} /></button>
         </div>
         <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Открыть меню">
           {mobileOpen ? <X /> : <Menu />}
