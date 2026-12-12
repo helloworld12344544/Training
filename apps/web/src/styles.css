@@ -84,3 +84,9 @@
 /* Original exercise photographs cropped from the user's Stoppani PDF */
 .exercise-book-photo{display:block;width:100%;max-height:430px;object-fit:contain;object-position:center;background:#090b09;border:1px solid var(--line);margin:18px 0 24px}
 .exercise-compact .exercise-image img{width:100%;height:100%;object-fit:cover;object-position:center}
+
+
+/* Book-photo presentation: preserve the complete movement and avoid thumbnail crops. */
+.exercise-compact .exercise-image{display:grid;place-items:center;background:#080b09;overflow:hidden}
+.exercise-compact .exercise-image img{width:100%;height:100%;object-fit:contain;object-position:center;filter:none;padding:4px}
+.exercise-book-photo{width:100%;height:clamp(280px,48vw,520px);max-height:520px;object-fit:contain;object-position:center;background:#080b09;border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:8px}
