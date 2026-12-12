@@ -25,7 +25,7 @@ const regions = [
 const formatDate = (date: string) => new Date(date).toLocaleDateString("ru-RU", { day: "numeric", month: "long", year: "numeric" });
 
 export default function Workspace() {
-  const [tab, setTab] = useState<Tab>("overview");
+  const [tab, setTab] = useState<Tab>("coach");
   const [workouts, setWorkouts] = useState<Workout[]>(readWorkouts);
   const [region, setRegion] = useState("chest");
   const [muscleId, setMuscleId] = useState("pectoralis_major_clavicular");
@@ -113,10 +113,10 @@ export default function Workspace() {
         {tab==="coach" && <>
           <div className="mm-eyebrow">РУКОВОДСТВО / ТЕХНИКА</div>
           <h1>Научись делать <em>правильно.</em></h1>
-          <p className="mm-lead">Выбери упражнение. Здесь показаны исходное положение, последовательность движения и заметки о проверке инструкции. Не нужно угадывать по одному названию.</p>
+          <p className="mm-lead">Начни отсюда. Выбери упражнение слева и повторяй шаги справа. Когда освоишь технику, добавь его в свою тренировку. В карточках честно отмечено, где описание ещё требует проверки.</p>
           <section className="mm-panel mm-guide-panel">
             <label className="mm-search"><Search size={16}/><input value={guideSearch} onChange={e=>setGuideSearch(e.target.value)} placeholder="Найти упражнение, например жим гантелей"/></label>
-            <div className="mm-guide-layout">
+            <div className="mm-guide-start"><b>Как пользоваться</b><span>1. Найди упражнение</span><span>2. Прочитай исходное положение</span><span>3. Разбери движение</span><span>4. Добавь его в план</span></div><div className="mm-guide-layout">
               <div className="mm-guide-results">
                 {stoppaniExercises.filter(e=>!guideSearch.trim()||[e.name,e.group,e.category].join(" ").toLowerCase().includes(guideSearch.toLowerCase())).slice(0,120).map(e=><button key={e.id} className={guideExerciseId===e.id?"active":""} onClick={()=>setGuideExerciseId(e.id)}><span><b>{e.name}</b><small>{e.group} · стр. {e.page??"—"}</small></span><ChevronRight size={15}/></button>)}
               </div>
