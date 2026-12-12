@@ -65,7 +65,7 @@ function ExerciseDiagram({ exercise, compact = false }: { exercise: ExerciseReco
         {isFly ? <path d="M245 125 L190 90 M245 125 L300 90" stroke="#d4d9ce" strokeWidth="12" strokeLinecap="round" fill="none"/> :
           isPull ? <path d="M245 125 L195 155 M245 125 L295 155" stroke="#d4d9ce" strokeWidth="12" strokeLinecap="round" fill="none"/> :
           <path d="M245 125 L205 70 M245 125 L285 70" stroke="#d4d9ce" strokeWidth="12" strokeLinecap="round" fill="none"/>}
-        {isCable ? <><path d="M448 78 L{ }" stroke="none"/><path d="M448 78 L300 90" stroke="#9ba69a" strokeWidth="2" strokeDasharray="5 5"/><circle cx="448" cy="78" r="7" fill="#c8f169"/></> :
+        {isCable ? <><path d="M448 78 L300 90" stroke="#9ba69a" strokeWidth="2" strokeDasharray="5 5"/><circle cx="448" cy="78" r="7" fill="#c8f169"/></> :
           isDumbbell ? <><rect x="176" y="58" width="28" height="9" rx="3" fill="#c8f169"/><rect x="286" y="58" width="28" height="9" rx="3" fill="#c8f169"/></> :
           <path d="M135 55 H365 M150 44 V66 M350 44 V66" stroke="#c8f169" strokeWidth="6" strokeLinecap="round"/>}
         <path d={isFly ? "M170 65 Q245 10 320 65" : isPull ? "M320 45 Q365 100 310 145" : "M175 130 Q130 75 180 35"} stroke="#c8f169" strokeWidth="4" strokeDasharray="7 6" fill="none" markerEnd="url(#movement-arrow)"/>
