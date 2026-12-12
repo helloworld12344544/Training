@@ -1,10 +1,12 @@
 import { useMemo, useState } from "react";
 import { Activity, ArrowLeft, BarChart3, BookOpen, Check, ChevronRight, Dumbbell, Plus, Save, Search, Trash2 } from "lucide-react";
 import { stoppaniExercises } from "../../mobile/src/data/stoppani-exercises";
+import { stoppaniExerciseNotes } from "../../mobile/src/data/stoppani-exercise-notes";
+
 import { stoppaniExerciseAnatomyDraft } from "../../mobile/src/data/stoppani-exercise-anatomy";
 import { anatomyMuscles } from "../../mobile/src/data/anatomy-muscles";
 
-type Tab = "overview" | "anatomy" | "builder" | "history" | "analytics";
+type Tab = "overview" | "anatomy" | "coach" | "builder" | "history" | "analytics";
 type LogSet = { exerciseId: string; exerciseName: string; sets: number; reps: number; weight: number };
 type Workout = { id: string; date: string; title: string; entries: LogSet[] };
 const STORAGE_KEY = "muscle-map-workouts-v1";
@@ -28,6 +30,8 @@ export default function Workspace() {
   const [region, setRegion] = useState("chest");
   const [muscleId, setMuscleId] = useState("pectoralis_major_clavicular");
   const [exerciseSearch, setExerciseSearch] = useState("");
+  const [guideSearch, setGuideSearch] = useState("");
+  const [guideExerciseId, setGuideExerciseId] = useState(stoppaniExercises[0]?.id ?? "");
   const [selectedIds, setSelectedIds] = useState<string[]>([]);
   const [planTitle, setPlanTitle] = useState("Моя тренировка");
   const [draftSets, setDraftSets] = useState<Record<string, { sets: number; reps: number; weight: number }>>({});
@@ -64,7 +68,7 @@ export default function Workspace() {
   };
   const removeWorkout = (id: string) => persist(workouts.filter(w => w.id !== id));
   const nav: { id: Tab; label: string; icon: typeof Activity }[] = [
-    { id: "overview", label: "Обзор", icon: Activity }, { id: "anatomy", label: "Анатомия", icon: BookOpen },
+    { id: "overview", label: "Обзор", icon: Activity }, { id: "anatomy", label: "Анатомия", icon: BookOpen }, { id: "coach", label: "Как выполнять", icon: Activity },
     { id: "builder", label: "Конструктор", icon: Dumbbell }, { id: "history", label: "Журнал", icon: Save },
     { id: "analytics", label: "Аналитика", icon: BarChart3 }
   ];
@@ -105,6 +109,32 @@ export default function Workspace() {
           <div className="mm-anatomy-grid"><div className="mm-panel mm-muscle-list"><span>АНАТОМИЧЕСКИЕ СТРУКТУРЫ</span>{muscles.map(m=><button key={m.id} className={muscleId===m.id?"active":""} onClick={()=>setMuscleId(m.id)}>{m.name}<ChevronRight size={15}/></button>)}</div>
             <div className="mm-panel mm-muscle-detail">{selectedMuscle ? <><div className="mm-eyebrow">АНАТОМИЧЕСКАЯ КАРТА / {selectedMuscle.region.toUpperCase()}</div><h2>{selectedMuscle.name}</h2><p>{selectedMuscle.functionSummary}</p><div className="mm-caution">Функциональное описание является справочной информацией. Анатомическая карта требует экспертной проверки.</div><div className="mm-mesh-status">3D-МОДЕЛЬ: {selectedMuscle.meshBindingStatus==="planned_no_3d_mesh_yet"?"ГЕОМЕТРИЯ ЕЩЁ НЕ ПОДКЛЮЧЕНА":"ПОДКЛЮЧЕНА"}</div><h3>Связанные упражнения <span>{linkedExercises.length}</span></h3>{linkedExercises.length?linkedExercises.map(e=><div className="mm-linked-exercise" key={e.id}><div><b>{e.name}</b><small>{e.group} · стр. {e.page??"не указана"}</small></div><button onClick={()=>{toggleExercise(e.id);setNotice(selectedIds.includes(e.id)?"Убрано из плана":"Добавлено в план");}}> <Plus size={16}/> В план</button></div>):<div className="mm-empty">В текущей карте пока нет упражнений, связанных с этой мышцей.</div>}</>:<div className="mm-empty">Для этой области пока нет структур.</div>}</div>
           </div>
+        </>}
+        {tab==="coach" && <>
+          <div className="mm-eyebrow">РУКОВОДСТВО / ТЕХНИКА</div>
+          <h1>Научись делать <em>правильно.</em></h1>
+          <p className="mm-lead">Выбери упражнение. Здесь показаны исходное положение, последовательность движения и заметки о проверке инструкции. Не нужно угадывать по одному названию.</p>
+          <section className="mm-panel mm-guide-panel">
+            <label className="mm-search"><Search size={16}/><input value={guideSearch} onChange={e=>setGuideSearch(e.target.value)} placeholder="Найти упражнение, например жим гантелей"/></label>
+            <div className="mm-guide-layout">
+              <div className="mm-guide-results">
+                {stoppaniExercises.filter(e=>!guideSearch.trim()||[e.name,e.group,e.category].join(" ").toLowerCase().includes(guideSearch.toLowerCase())).slice(0,120).map(e=><button key={e.id} className={guideExerciseId===e.id?"active":""} onClick={()=>setGuideExerciseId(e.id)}><span><b>{e.name}</b><small>{e.group} · стр. {e.page??"—"}</small></span><ChevronRight size={15}/></button>)}
+              </div>
+              {(() => { const exercise=stoppaniExercises.find(e=>e.id===guideExerciseId); const note=exercise?stoppaniExerciseNotes[exercise.id]:undefined; return <article className="mm-guide-detail">
+                {exercise ? <>
+                  <span className="mm-eyebrow">{exercise.group.toUpperCase()} / {exercise.category.toUpperCase()}</span>
+                  <h2>{exercise.name}</h2>
+                  <div className="mm-guide-visual"><Dumbbell size={34}/><span>Демонстрация движения</span><small>Иллюстрация для этого упражнения ещё не привязана. Не подменяем её случайной картинкой.</small></div>
+                  {note ? <>
+                    <h3>1. Исходное положение</h3><ol>{note.setup.map((line,i)=><li key={i}>{line}</li>)}</ol>
+                    <h3>2. Выполнение</h3><ol>{note.execution.map((line,i)=><li key={i}>{line}</li>)}</ol>
+                    <div className="mm-guide-review"><b>Статус инструкции</b><p>{note.reviewNote}</p><small>Источник: Джим Стоппани, «Мышцы и сила», стр. {note.sourcePage}. Текст проверен по извлечённому тексту; иллюстрация требует отдельной визуальной проверки.</small></div>
+                  </> : <div className="mm-empty">Проверенная пошаговая инструкция для этого упражнения пока не внесена.</div>}
+                  <button className="mm-primary" onClick={()=>{toggleExercise(exercise.id);setNotice(selectedIds.includes(exercise.id)?"Убрано из плана":"Добавлено в план");}}><Plus size={16}/>{selectedIds.includes(exercise.id)?"Убрать из плана":"Добавить в мою тренировку"}</button>
+                </> : <div className="mm-empty">Упражнение не найдено.</div>}
+              </article>; })()}
+            </div>
+          </section>
         </>}
         {tab==="builder" && <>
           <div className="mm-eyebrow">02 / КОНСТРУКТОР</div><h1>Собери свою <em>тренировку.</em></h1><p className="mm-lead">Добавляй упражнения из каталога, задавай подходы, повторения и рабочий вес. Сохранение происходит на этом устройстве.</p>
