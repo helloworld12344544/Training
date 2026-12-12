@@ -38,44 +38,6 @@ const plans = [
 ];
 
 
-type ExerciseRecord = (typeof stoppaniExercises)[number];
-
-function ExerciseDiagram({ exercise, compact = false }: { exercise: ExerciseRecord; compact?: boolean }) {
-  const name = exercise.name.toLowerCase();
-  const isFly = /развед|свед|бабочк|скрещ/.test(name);
-  const isPull = /тяг|подтяг|пуловер/.test(name);
-  const isLeg = /присед|разгибан.*ног|сгибан.*ног|выпад|икр/.test(name);
-  const isCurl = /сгибан.*рук|подъ[её]м.*гантел|бицепс/.test(name);
-  const isCable = exercise.equipment.some((item) => item === "cable");
-  const isDumbbell = exercise.equipment.some((item) => item === "dumbbell");
-  const movement = isFly ? "СВЕДЕНИЕ РУК" : isPull ? "ТЯГОВОЕ ДВИЖЕНИЕ" : isLeg ? "ДВИЖЕНИЕ НОГ" : isCurl ? "СГИБАНИЕ РУК" : "ЖИМОВОЕ ДВИЖЕНИЕ";
-  const equipment = isCable ? "ТРОСОВЫЙ БЛОК" : isDumbbell ? "ГАНТЕЛИ" : exercise.equipment.map((item) => equipmentNames[item] || item).join(" · ").toUpperCase();
-  return (
-    <div className={compact ? "exercise-diagram exercise-diagram-compact" : "exercise-diagram"} aria-label={"Схема упражнения: " + exercise.name}>
-      <div className="exercise-diagram-head"><span>СХЕМА ДВИЖЕНИЯ</span><span>{exercise.group.toUpperCase()}</span></div>
-      <svg viewBox="0 0 520 250" role="img" aria-hidden="true">
-        <defs><marker id="movement-arrow" markerWidth="8" markerHeight="8" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L6,3 z" fill="#c8f169"/></marker></defs>
-        <path d="M30 210 H490" stroke="#39443a" strokeWidth="2"/>
-        <path d="M72 210 V78 M72 78 H448" stroke="#4a554b" strokeWidth="5" strokeLinecap="round" fill="none"/>
-        <path d="M110 185 L165 185 L180 210 M165 185 L155 210" stroke="#657166" strokeWidth="8" strokeLinecap="round" fill="none"/>
-        <circle cx="205" cy="82" r="18" fill="#d4d9ce"/>
-        <path d="M205 102 L244 150 L292 160" stroke="#d4d9ce" strokeWidth="17" strokeLinecap="round" fill="none"/>
-        <path d="M244 150 L222 190 L188 190" stroke="#d4d9ce" strokeWidth="13" strokeLinecap="round" fill="none"/>
-        <path d="M292 160 L330 190" stroke="#d4d9ce" strokeWidth="13" strokeLinecap="round" fill="none"/>
-        {isFly ? <path d="M245 125 L190 90 M245 125 L300 90" stroke="#d4d9ce" strokeWidth="12" strokeLinecap="round" fill="none"/> :
-          isPull ? <path d="M245 125 L195 155 M245 125 L295 155" stroke="#d4d9ce" strokeWidth="12" strokeLinecap="round" fill="none"/> :
-          <path d="M245 125 L205 70 M245 125 L285 70" stroke="#d4d9ce" strokeWidth="12" strokeLinecap="round" fill="none"/>}
-        {isCable ? <><path d="M448 78 L300 90" stroke="#9ba69a" strokeWidth="2" strokeDasharray="5 5"/><circle cx="448" cy="78" r="7" fill="#c8f169"/></> :
-          isDumbbell ? <><rect x="176" y="58" width="28" height="9" rx="3" fill="#c8f169"/><rect x="286" y="58" width="28" height="9" rx="3" fill="#c8f169"/></> :
-          <path d="M135 55 H365 M150 44 V66 M350 44 V66" stroke="#c8f169" strokeWidth="6" strokeLinecap="round"/>}
-        <path d={isFly ? "M170 65 Q245 10 320 65" : isPull ? "M320 45 Q365 100 310 145" : "M175 130 Q130 75 180 35"} stroke="#c8f169" strokeWidth="4" strokeDasharray="7 6" fill="none" markerEnd="url(#movement-arrow)"/>
-      </svg>
-      <div className="exercise-diagram-foot"><strong>{movement}</strong><span>{equipment || "ОБОРУДОВАНИЕ ПО КАРТОЧКЕ"}</span></div>
-      <small>Условная схема. Не заменяет видеоинструкцию и проверку техники.</small>
-    </div>
-  );
-}
-
 function App() {
   const [activeFilter, setActiveFilter] = useState("Все");
   const [query, setQuery] = useState("");
@@ -236,7 +198,7 @@ function App() {
           <div className="exercise-grid">
             {filtered.map((exercise, index) => (
               <article className="exercise-card exercise-compact" key={exercise.id}>
-                <div className="exercise-image"><ExerciseDiagram exercise={exercise} compact /><span className="exercise-number">{String(index + 1).padStart(2, "0")}</span></div>
+                <div className="exercise-image"><img src={exerciseImage(exercise.group)} alt={exercise.name} loading="lazy" /><span className="exercise-number">{String(index + 1).padStart(2, "0")}</span></div>
                 <div className="exercise-info">
                   <div className="exercise-meta"><span>{exercise.group}</span><span>{exercise.category}</span></div>
                   <h3>{exercise.name}</h3>
@@ -283,7 +245,6 @@ function App() {
             <div className="section-kicker">КАТАЛОГ УПРАЖНЕНИЙ / {selectedExercise.group.toUpperCase()}</div>
             <h2 id="exercise-modal-title">{selectedExercise.name}</h2>
             <p className="exercise-modal-meta">{selectedExercise.category} · стр. {selectedExercise.page ?? "не указана"}</p>
-            <ExerciseDiagram exercise={selectedExercise} />
             <div className="exercise-modal-section">
               <h3>Оборудование</h3>
               <p>{selectedExercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Не указано"}</p>
