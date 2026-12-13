@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Activity, ArrowLeft, BarChart3, BookOpen, Check, ChevronRight, Dumbbell, Plus, Save, Search, Trash2 } from "lucide-react";
 import { stoppaniExercises } from "../../mobile/src/data/stoppani-exercises";
 import { stoppaniExerciseNotes } from "../../mobile/src/data/stoppani-exercise-notes";
+import { exerciseImages, exerciseImageMatch } from "./exercise-illustrations";
 import { AnatomyViewer } from "./AnatomyViewer";
 
 import { stoppaniExerciseAnatomyDraft } from "../../mobile/src/data/stoppani-exercise-anatomy";
@@ -135,11 +136,11 @@ export default function Workspace() {
                 {exercise ? <>
                   <span className="mm-eyebrow">{exercise.group.toUpperCase()} / {exercise.category.toUpperCase()}</span>
                   <h2>{exercise.name}</h2>
-                  <div className="mm-guide-visual"><Dumbbell size={34}/><span>Демонстрация движения</span><small>Иллюстрация для этого упражнения ещё не привязана. Не подменяем её случайной картинкой.</small></div>
+                  <div className="mm-guide-visual mm-guide-gallery">{exerciseImages(exercise).length ? <div className="mm-guide-image-pair">{exerciseImages(exercise).map((src,i)=><figure key={src}><img src={src} alt={exercise.name+" — "+(i===0?"исходное положение":"конечное положение")} loading="lazy"/><figcaption>{i===0?"СТАРТ":"ФИНИШ"}</figcaption></figure>)}</div> : <><Dumbbell size={34}/><span>Иллюстрация не найдена</span></>}<small>Иллюстрация-ориентир из CC0-набора: {exerciseImageMatch(exercise)?.name}. Это близкий пример, а не подтверждённая демонстрация точного варианта.</small></div>
                   {note ? <>
                     <h3>1. Исходное положение</h3><ol>{note.setup.map((line,i)=><li key={i}>{line}</li>)}</ol>
                     <h3>2. Выполнение</h3><ol>{note.execution.map((line,i)=><li key={i}>{line}</li>)}</ol>
-                    <div className="mm-guide-review"><b>Статус инструкции</b><p>{note.reviewNote}</p><small>Источник: Джим Стоппани, «Мышцы и сила», стр. {note.sourcePage}. Текст проверен по извлечённому тексту; иллюстрация требует отдельной визуальной проверки.</small></div>
+                    <div className="mm-guide-review"><b>Статус инструкции</b><p>{note.reviewNote}</p><small>Источник: Джим Стоппани, «Мышцы и сила», стр. {note.sourcePage}. Текст проверен по извлечённому тексту; иллюстрация-ориентир взята из открытого набора и требует сверки с точным вариантом.</small></div>
                   </> : <div className="mm-empty">Проверенная пошаговая инструкция для этого упражнения пока не внесена.</div>}
                   <button className="mm-primary" onClick={()=>{toggleExercise(exercise.id);setNotice(selectedIds.includes(exercise.id)?"Убрано из плана":"Добавлено в план");}}><Plus size={16}/>{selectedIds.includes(exercise.id)?"Убрать из плана":"Добавить в мою тренировку"}</button>
                 </> : <div className="mm-empty">Упражнение не найдено.</div>}
