@@ -121,3 +121,5 @@
 .exercise-image-pending span,.exercise-book-photo-pending span{font-size:8px;letter-spacing:1.2px;text-align:center;padding:0 12px}
 .exercise-book-photo-pending{height:320px;min-height:220px;border:1px solid #2a342c;margin:22px 0}
 .exercise-book-photo-pending span{max-width:260px;font-size:10px;line-height:1.6}
+
+.exercise-reference-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 24px}.exercise-reference-gallery figure{margin:0;min-width:0}.exercise-reference-gallery .exercise-book-photo{height:clamp(220px,32vw,360px);margin:0}.exercise-reference-gallery figcaption,.mm-guide-image-pair figcaption{padding:7px 2px;color:var(--lime);font-size:9px;letter-spacing:1px}.exercise-image-credit{grid-column:1/-1;color:#9da79b;font-size:11px;line-height:1.55;margin:4px 0 0}.exercise-image-credit a{color:var(--lime);text-decoration:underline}@media(max-width:600px){.exercise-reference-gallery{gap:7px}.exercise-reference-gallery .exercise-book-photo{height:220px}}
