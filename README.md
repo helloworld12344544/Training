@@ -35,3 +35,8 @@ docs/              # Product and engineering notes
 ## Getting started
 
 See the README inside `apps/mobile` and `apps/backend` for local development instructions.
+
+
+## Exercise illustration credits
+
+The web exercise catalogue uses reference illustrations from [Open Exercise Illustrations](https://github.com/hitmanrepo/open-exercise-illustrations), licensed under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). The source dataset contains AI-generated drawings that have not been validated by a qualified coach or medical professional. Images are matched to the closest available movement by muscle group, equipment and movement pattern; they are visual references, not verified demonstrations of every Stoppani exercise variation. Check the exercise instructions and equipment setup before training.

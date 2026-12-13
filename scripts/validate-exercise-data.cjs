@@ -65,22 +65,24 @@ const notes = no.exports.stoppaniExerciseNotes;
 const anatomy = an.exports.stoppaniExerciseAnatomyDraft;
 const muscles = mu.exports.anatomyMuscles;
 
-check(Array.isArray(exercises) && exercises.length === 256, "exercise index contains 256 rows");
+check(Array.isArray(exercises) && exercises.length === 255, "exercise index contains 255 rows");
 const ids = exercises.map(x => x.id);
 check(new Set(ids).size === ids.length, "exercise IDs are unique");
 
 const canonical = exercises.filter(x => x.status === "source_contents_checked_visual_review_pending");
 const aliases = exercises.filter(x => x.status.startsWith("duplicate_alias_pending_migration"));
-check(canonical.length === 234 && aliases.length === 22, "234 canonical rows and 22 legacy aliases are classified");
+check(canonical.length === 255 && aliases.length === 0, "255 canonical rows and no legacy aliases are classified");
 
 const noteIds = Object.keys(notes);
-check(noteIds.length === 234 && new Set(noteIds).size === noteIds.length, "234 unique technique notes exist");
+check(noteIds.length === 255 && new Set(noteIds).size === noteIds.length, "255 unique technique-note records exist");
 check(canonical.every(x => Object.prototype.hasOwnProperty.call(notes, x.id)), "every canonical exercise has a technique note");
 check(noteIds.every(id => ids.includes(id)), "no technique note points to a missing exercise");
-check(noteIds.every(id => Array.isArray(notes[id].setup) && notes[id].setup.length && Array.isArray(notes[id].execution) && notes[id].execution.length), "every technique note has setup and execution steps");
+check(noteIds.every(id => Number.isInteger(notes[id].sourcePage) && notes[id].sourcePage > 0), "every technique note has a source page");
+check(noteIds.every(id => notes[id].extraction !== "variant_text_pending" && notes[id].setup.length > 0 && notes[id].execution.length > 0), "all exercise variants have source-specific setup and execution notes");
+check(noteIds.every(id => notes[id].extraction === "text_checked_visual_pending" && Array.isArray(notes[id].setup) && notes[id].setup.length > 0 && Array.isArray(notes[id].execution) && notes[id].execution.length > 0), "every technique note has source-checked setup and execution steps");
 
 const anatomyIds = Object.keys(anatomy);
-check(anatomyIds.length === 234 && new Set(anatomyIds).size === anatomyIds.length, "234 unique anatomy mappings exist");
+check(anatomyIds.length === 255 && new Set(anatomyIds).size === anatomyIds.length, "255 unique anatomy mappings exist");
 check(canonical.every(x => Object.prototype.hasOwnProperty.call(anatomy, x.id)), "every canonical exercise has an anatomy mapping");
 check(aliases.every(x => !Object.prototype.hasOwnProperty.call(anatomy, x.id)), "legacy aliases remain unmapped");
 check(anatomyIds.every(id => ids.includes(id)), "no anatomy mapping points to a missing exercise");

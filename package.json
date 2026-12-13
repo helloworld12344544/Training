@@ -10,6 +10,8 @@
     "mobile": "npm run start --workspace @muscle-map/mobile",
     "mobile:ios": "npm run ios --workspace @muscle-map/mobile",
     "mobile:android": "npm run android --workspace @muscle-map/mobile",
+    "web": "npm run dev --workspace @muscle-map/web",
+    "web:build": "npm run build --workspace @muscle-map/web",
     "test:data": "node scripts/validate-exercise-data.cjs",
     "typecheck": "npm run typecheck --workspace @muscle-map/mobile",
     "audit": "npm audit --json",
