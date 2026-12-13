@@ -31,7 +31,6 @@ export default function Workspace() {
   const [region, setRegion] = useState("chest");
   const [muscleId, setMuscleId] = useState("pectoralis_major_clavicular");
   const [selectedBodyPart, setSelectedBodyPart] = useState<{id:string;name:string;system:string;kind:string;region:string;description?:string}|null>(null);
-  const [bodySex, setBodySex] = useState<"male"|"female">("male");
   const [exerciseSearch, setExerciseSearch] = useState("");
   const [guideSearch, setGuideSearch] = useState("");
   const [guideExerciseId, setGuideExerciseId] = useState(stoppaniExercises[0]?.id ?? "");
@@ -113,7 +112,7 @@ export default function Workspace() {
             <div className="mm-panel-head"><div><span>ИНТЕРАКТИВНАЯ 3D-МОДЕЛЬ</span><h2>Выбери структуру тела</h2></div>
               <span className="mm-body-model-label">МУЖСКАЯ МЫШЕЧНАЯ МОДЕЛЬ</span>
             </div>
-            <div className="mm-body-viewer"><AnatomyViewer onSelect={(name)=>setSelectedBodyPart({id:name,name,system:"muscles",kind:"muscle",region:"Анатомическая модель"})} onError={(message)=>setNotice("Не удалось загрузить 3D-модель: "+message)} /></div>
+            <div className="mm-body-viewer"><AnatomyViewer onSelect={(name)=>setSelectedBodyPart({id:name,name,system:"muscles",kind:"muscle",region:"Анатомическая модель"})} /></div>
             <div className="mm-body-help">Вращай модель мышью, приближай колесом и нажимай на отдельные элементы мышечной геометрии. Названия берутся из объектов 3D-файла; связь с каталогом упражнений будет проверяться отдельно.</div>
             {selectedBodyPart ? <div className="mm-body-selection"><div><span>ВЫБРАННАЯ СТРУКТУРА</span><h3>{selectedBodyPart.name}</h3><p>{selectedBodyPart.description||"Описание для этой структуры в источнике не предоставлено."}</p><small>{selectedBodyPart.kind} · {selectedBodyPart.region} · ID объекта: {selectedBodyPart.id}</small></div><button onClick={()=>setSelectedBodyPart(null)}>Сбросить выбор</button></div> : <div className="mm-body-selection mm-body-empty">Нажми на мышцу на 3D-модели, чтобы увидеть её название и анатомические сведения.</div>}
             <details className="mm-attribution"><summary>Источники и лицензии 3D-модели</summary><p>Анатомическая геометрия адаптирована из BodyParts3D (© Database Center for Life Science, CC BY 4.0). Используется GLB-модель мышц из проекта Human Autonomy.</p><a href="https://github.com/Nirmitee-tech/human-autonomy" target="_blank" rel="noreferrer">Исходный проект и полная атрибуция</a></details>
