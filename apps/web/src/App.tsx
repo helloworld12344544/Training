@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { stoppaniExercises } from "../../mobile/src/data/stoppani-exercises";
 import { stoppaniExerciseNotes } from "../../mobile/src/data/stoppani-exercise-notes";
 import { stoppaniExerciseAnatomyDraft } from "../../mobile/src/data/stoppani-exercise-anatomy";
+import illustrationIndex from "./data/exercise-illustration-index.json";
 import {
   Activity, ArrowDownRight, ArrowRight, ArrowUpRight, BarChart3, BookOpen,
   Check, ChevronDown, ChevronRight, CirclePlay, Dumbbell, Menu, Search,
@@ -24,13 +25,61 @@ const equipmentNames: Record<string, string> = {
   ez_bar: "EZ-гриф", straight_bar: "прямой гриф", kettlebell: "гиря"
 };
 
-const exerciseImage = (exercise: (typeof stoppaniExercises)[number]) => {
-  const bookImages: Record<string, string> = {
-    "chest.жим-на-горизонтальноi-скамье": "/exercises/chest/bench-barbell.jpg",
-    "chest.жим-на-наклонноi-скамье": "/exercises/chest/incline-barbell.jpg"
-  };
-  return bookImages[exercise.id];
+type IllustrationRecord = { id:string; name:string; aliases:string[]; equipment:string[]; muscles:string[]; pattern:string; images:Record<string,string> };
+const illustrationRecords = illustrationIndex.exercises as IllustrationRecord[];
+const imageBase = "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/main/";
+const muscleTargets: Record<string,string[]> = {
+  "Грудь":["chest"], "Плечи":["shoulders"], "Спина":["back","lats"], "Трицепсы":["triceps"],
+  "Бицепсы":["biceps"], "Предплечья":["forearms"], "Квадрицепсы":["quads"],
+  "Задняя поверхность бедра и ягодицы":["hamstrings","glutes"], "Икры":["calves"],
+  "Пресс и корпус":["core","obliques"], "Трапециевидные мышцы":["traps","shoulders"],
+  "Всё тело":["quads","glutes","chest","back","shoulders","core"]
 };
+const equipmentTargets: Record<string,string[]> = {
+  barbell:["barbell"], dumbbell:["dumbbell"], cable:["cable","cable-machine"], machine:["machine","cable-machine"],
+  bench:["bench"], smith_machine:["smith-machine","machine"], leg_press_machine:["leg-press-machine","machine"],
+  calf_raise_machine:["machine"], stability_ball:["stability-ball"], stability_ball_or_medicine_ball:["stability-ball","medicine-ball"],
+  bodyweight_station:["pull-up-bar","dip-bars"], t_bar_or_t_bar_machine:["t-bar","machine"], kettlebell:["kettlebell"]
+};
+const patternTargets: Record<string,string[]> = {
+  push:["push"], raise_fly_or_rotation:["raise","fly","shoulder"], shoulder_horizontal_adduction:["fly","crossover","chest"],
+  pull_or_olympic_lift:["row","pull","deadlift"], elbow_extension:["triceps"], elbow_flexion:["curl"],
+  wrist_flexion:["wrist"], wrist_extension:["wrist"], grip_hold:["grip","carry"], loaded_carry:["carry"],
+  squat:["squat"], lunge:["lunge","split-squat"], knee_extension:["leg-extension","squat"],
+  hip_hinge:["deadlift","hinge"], hip_extension:["hip-thrust","glute-bridge"], knee_flexion:["leg-curl"],
+  ankle_plantar_flexion:["calf-raise"], trunk_flexion:["crunch","sit-up"], deadlift:["deadlift"]
+};
+const translatedHints: Record<string,string[]> = {
+  "жим":["bench-press","chest-press","push-up"], "разведение":["fly","reverse-fly","lateral-raise"],
+  "сведение":["fly","crossover"], "отжимания":["push-up","dip"], "тяга":["row","pulldown","pull-up"],
+  "подъём":["raise","curl"], "подъем":["raise","curl"], "сгибание":["curl","leg-curl"],
+  "разгибание":["extension"], "присед":["squat"], "выпад":["lunge"], "становая":["deadlift"],
+  "скручивание":["crunch"], "планка":["plank"], "шраги":["shrug"], "пулловер":["pullover"],
+  "икры":["calf"], "бицепс":["biceps","curl"], "трицепс":["triceps"], "запясть":["wrist"]
+};
+const normalizeText = (value:string) => value.toLowerCase().replace(/ё/g,"е").replace(/[^a-zа-я0-9]+/g," ");
+const exerciseImageMatch = (exercise: (typeof stoppaniExercises)[number]) => {
+  const targets = muscleTargets[exercise.group] || [];
+  const eq = exercise.equipment.flatMap(item=>equipmentTargets[item]||[item.replaceAll("_","-")]);
+  const hints = Object.entries(translatedHints).filter(([word])=>normalizeText(exercise.name).includes(word)).flatMap(([,values])=>values);
+  const pattern = patternTargets[exercise.movementPattern] || [];
+  let best: IllustrationRecord | undefined, bestScore = -1;
+  for (const candidate of illustrationRecords) {
+    const haystack = normalizeText([candidate.id,candidate.name,...candidate.aliases,...candidate.equipment].join(" "));
+    const muscles = candidate.muscles;
+    let score = targets.reduce((n,t)=>n+(muscles.includes(t)?7:0),0);
+    score += eq.reduce((n,t)=>n+(candidate.equipment.includes(t)||haystack.includes(t)?3:0),0);
+    score += hints.reduce((n,t)=>n+(haystack.includes(t)?5:0),0);
+    score += pattern.reduce((n,t)=>n+(haystack.includes(t)?2:0),0);
+    if (candidate.images.start || candidate.images.hold || candidate.images.main) score += 1;
+    if (score > bestScore) { best = candidate; bestScore = score; }
+  }
+  if (!best) return null;
+  const paths = Object.values(best.images).filter(Boolean).slice(0,3);
+  return { name:best.name, score:bestScore, urls:paths.map(path=>imageBase+path) };
+};
+const exerciseImages = (exercise: (typeof stoppaniExercises)[number]) => exerciseImageMatch(exercise)?.urls || [];
+const exerciseImage = (exercise: (typeof stoppaniExercises)[number]) => exerciseImages(exercise)[0];
 
 const plans = [
   { title: "Верх тела", meta: "ГРУДЬ · СПИНА · ПЛЕЧИ", time: "45–55 МИН", image: photos.strength, tag: "СИЛА" },
@@ -253,7 +302,7 @@ function App() {
             <div className="section-kicker">КАТАЛОГ УПРАЖНЕНИЙ / {selectedExercise.group.toUpperCase()}</div>
             <h2 id="exercise-modal-title">{selectedExercise.name}</h2>
             <p className="exercise-modal-meta">{selectedExercise.category} · стр. {selectedExercise.page ?? "не указана"}</p>
-            {exerciseImage(selectedExercise) ? <img className="exercise-book-photo" src={exerciseImage(selectedExercise)} alt={selectedExercise.name} /> : <div className="exercise-book-photo-pending"><Dumbbell size={30} /><span>Индивидуальная иллюстрация для этого упражнения ещё не добавлена</span></div>}
+            {exerciseImages(selectedExercise).length ? <div className="exercise-reference-gallery">{exerciseImages(selectedExercise).map((src,i)=><figure key={src}><img className="exercise-book-photo" src={src} alt={selectedExercise.name+" — "+(i===0?"исходное положение":"конечное положение")} loading="lazy"/><figcaption>{i===0?"ИСХОДНОЕ ПОЛОЖЕНИЕ":i===1?"КОНЕЧНОЕ ПОЛОЖЕНИЕ":"ДОПОЛНИТЕЛЬНЫЙ КАДР"}</figcaption></figure>)}<p className="exercise-image-credit">Иллюстрация-ориентир: {exerciseImageMatch(selectedExercise)?.name}. Это близкий пример из открытого набора, а не подтверждённая фотография именно данного варианта упражнения.</p></div> : <div className="exercise-book-photo-pending"><Dumbbell size={30}/><span>Иллюстрация не найдена</span></div>}
             <div className="exercise-modal-section">
               <h3>Оборудование</h3>
               <p>{selectedExercise.equipment.map((item) => equipmentNames[item] || item).join(" · ") || "Не указано"}</p>
